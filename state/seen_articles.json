@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-11-29",
-  "daily_post_count": 8,
+  "daily_post_count": 13,
   "seen": {
     "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai": {
       "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
@@ -150,6 +150,81 @@
     "https://www.nature.com/articles/s41592-026-03382-6": {
       "title": "Mitigating preferred orientation in cryo-EM with ultrasonic excitation during vitrification",
       "ts": "2026-11-28T23:23:12.152979+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.66224/hjcmed.1.1.4": {
+      "title": "Engineering a Multi-Epitope Vaccine for Leishmania infantum: A combination of traditional immuno-informatic tools and python programming Approaches",
+      "ts": "2026-11-28T23:26:39.739479+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcmUxVTVyRDh0aDVxeVdXdmhYOWJqcjd2UGxyS1lES2tJMGhXOE5KaTYyRDB4d1Vqd3p4bmhZRzJwdDZZT0JkRmQ1NTZQVjdaZFlOQ3V1eU5tZXRiTE9YTVg0OHVIX1JOT2tTUXg5UzlsakF5dTVPU1pGckVDZDFPamtFYTBXTlZxLTZPRWpOQWhHVGxCMjV6eWlhYmU0YnU2WkV2ZXh1Nkc0RHFYX1Jwb3lEUkRZX1lUaUhFWkRtanllQjVuVlo2S2lKZTc2QTNa?oc=5": {
+      "title": "Bioinformatics Analysis Identifies Shared Gene Signatures Between COVID-19 and Gastrointestinal Stromal Tumors",
+      "ts": "2026-11-28T23:26:39.739479+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWWtjbjN3ZEduaU5rT2g4cmoydzgwQnNXYjNCTS1TUnVyUE9pYTh5cGVRRFRWQVM5bEpJUW5yVGN4cEk1bWlONEdNRkJRSGVwS2VGSUM3M2k1UXFSUXNEVF9CV01Cd3I2RTI0aGZkTk95RGF3ZjgxazJwSnBEb0VXQU9RcVpMQUVYNWtHQ3NfVlpxQ0JpMDZFWkNwY0NYOEJyLXhIYlY3cjlSdXlCTlF0N1BR?oc=5": {
+      "title": "Systematic Review Finds Generative AI Advances Bioinformatics but Faces Validation Gaps",
+      "ts": "2026-11-28T23:26:39.739479+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb1dMQXZIampIQVBWVnlKcS1vc0lSQlFSUDk1MmlOOEZPVGZ1RDdIQUhpTk9DaXdsdHU2YXdnMnFic20zdFMybGJTS1JlSXRLaHBPN2xGTHR1YnAtOEpHYmROVkNuSThKaUNCOGdTQzY2c2tfM2JPWU91WDNlMmNLaVRRMWhfa0RLYmpUYjFyU3dyOTRHM3VCdDFn?oc=5": {
+      "title": "Schrödinger Buys Bioinformatics Firm ENPICOM for Roughly €22 Million",
+      "ts": "2026-11-28T23:26:39.739479+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3Vi1lU0s2RENqV2JaNDNGd3F6SGR4aEtpdDVacTNXbUJabk5wSjI2dmswR05SNzFxVEl2UWg3UE5WNUE0VWx6dXZxTjE5TkwyMXJEUzVRU3lJOXE5djZj?oc=5": {
+      "title": "A comprehensive study integrating bioinformatics analysis and experimental results on HROB as a potential biomarker for the prognosis of lung adenocarcinoma",
+      "ts": "2026-11-28T23:26:39.739479+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2hCMF9SM3hrcWxKQzJDdzRBeTlZbTNMYmlkUzlWMWI2VldYbmwwSUlOM3E3bXZ4b1NVQzdSVmxsU3RKT0tBVVAwUEpDNFcxOHQ5aGZFVXIydUVQMWpURnlnVHZpM0JTWUJMVUwyQjFiakVJRWFSYXhHbEpYZTdLYXM4ZklCMjRUTEVsaHgyY1Zvcmtjckcw?oc=5": {
+      "title": "Evaluating Claude’s bioinformatics research capabilities with BioMysteryBench",
+      "ts": "2026-11-28T23:26:39.739479+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sX0RxLWpNZnRXS0JIQjkwc09adnFkVXFLUzN4RFZCVVpUYU1HZ05tdFE5bE9aLTdFdGJ5cTBfYnNNX0M4VW0tbjNBalRhaEpIanZ6S05NdzA3cnc3MlQ4?oc=5": {
+      "title": "Flow matching for generative modelling in bioinformatics and computational biology",
+      "ts": "2026-11-28T23:26:39.739479+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01M0EtNV9PMjhxdDAwRXRoZ2JsRFdSZmp3QkxaaGtlM3E0VmVMcVlUWE1Oa1Rqb05rZWs1T2VZdHl3S0lYME1iRktnZzVIcGVvekdFVC13Yl9kaE9QZFUw?oc=5": {
+      "title": "Bioinformatics for human long-read whole-genome sequencing",
+      "ts": "2026-11-28T23:26:39.739479+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmtxb3RkdkxwSUpkS291TWc2OVp2YUZRa0l2SHN6eE5MUmpLSDlzUHZrVDM3TWlBWXN1bmZLbjhIdjZmbU53UnhhQlVKd25KYTN3NUdYbW1KZDlhZWU3R3hKRmF5VXBWLWVLRGY1RXE1d0s3NnRrQ3Byamcxa1NmdWNlUnZxT0hyVkVTallTSlAxaUVkSFkw?oc=5": {
+      "title": "OBLX: building standardized reference resources for reproducible bioinformatics data analysis",
+      "ts": "2026-11-28T23:26:39.739479+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VVTBGZUlHT015MzE2QzMyLXBJNVpHU3QtdGJodHZUVnZ4dldjSXZNWnJtdlhrbWY3cTVqZ0ZwM0V1Q1F5MWZnRTdOYklxR3p6M3hNSk1DUTg4UGdKcTZB?oc=5": {
+      "title": "Teaching bioinformatics with generative AI: judgment, uncertainty, and responsibility",
+      "ts": "2026-11-28T23:26:39.739479+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYWVJQmJsV2tJQnZUZ2w3ZGlYZjVnZG8xZnRrV1lEUjBZS2FGYXNETzRtN2NWVkx3WnA3XzE0cWVDaktfeDM3cGJwTEZ5ZExybmFrc2Y1WXNlYk8xX2R1TFg5STJraDVOZ3lxUmZiN21VZC0xWWhDQlhkNlFRejlQcWN4SjVadUtWbkh0VXlXNkpTMWlKbS03MHZHX3N6RWF4UHQyU2VVZw?oc=5": {
+      "title": "Beyond the hype: an empirical assessment of quantum computing in bioinformatics",
+      "ts": "2026-11-28T23:26:39.739479+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZXhNODFsZVFEUlk2dVExVW1scFpLRjN1V0s2dDdEZzZndmNCRG9mY1ozXzVGTGU5cExQN3FBUVlhRmEwVTAwY1FiY0ZWMEVTMzZEU1FzalBBeHlVY1FiUW9vZUwtRjBGeVdrVVUtVXZpUUdoOHJCaG9aTlVxZ21zQV9aSTVlNUU?oc=5": {
+      "title": "Clean Cells Acquires Bioinformatics CRO Xegen",
+      "ts": "2026-11-28T23:26:39.739479+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZb3l1ZmY0VzJTVlllRjB3OVdScHRZZlVtNHppMUFRTnY5QW5ZQ2YyYlNSMnNLaWVRaUZEX1RfZXJzU25vWGtjWmVBRTNWanFMLW1LV1QtLTI5ejRFaXcw?oc=5": {
+      "title": "The role of microRNAs in executive functions: a comprehensive review and bioinformatics analysis of human and animal studies | Molecular Psychiatry",
+      "ts": "2026-11-28T23:26:39.739479+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeDd4bnNvS2VlTGpUVkctZmUxcUU3ZmpYdFMzb1ozVVowVFhrUmswbGhNS2J1SllTbXhETlZMQTliMTR5SW03THJReTNBM29vZnI2X1NiUXBoVm5GRXN5SFVjMDZNOEp2TXYyUFFnY1VFNE1jMm5LdlZUZlJWN0JpbThLTlVKQU1md01qWGMtWk9GY2dEN3BILW9fQTBHcTFwX1ZwaGFaVFNxMHdwS25vZEJjalVqcWxna3hTa19YZk9KelU3RnM2eE41RVlXX2MwYzh3VVd5R04wQQ?oc=5": {
+      "title": "Kite Advances Scalable Bioinformatics for Cell Therapy Research in Collaboration with AWS HealthOmics",
+      "ts": "2026-11-28T23:26:39.739479+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS2dwajdXVTdyT0xINFIwZ2NTNHd5WE1lQXhPbWFfZVk1MkhYU0JLX1F2S252NXhXVTlhdXB4WmhQRnFZWEpWaUxfRHRHSjJKcWRuSjNPM3R3MnFUUVd0ZEZHeFFEVi1QNXVBcEdBSXBvTENmWU00VkN5Z2JQRFRDSDd1X2NENjVBZFRyTXRBY2VWUmhmMXR0ZWQtRjh0Y2RLb2lsRnhIQ2gtUGg2RDJJTy1FY2pfbHF4?oc=5": {
+      "title": "Latest News - Rhodes University foregrounds bioinformatics research amid anniversary celebrations",
+      "ts": "2026-11-28T23:26:39.739479+00:00",
       "status": "skipped"
     }
   }
