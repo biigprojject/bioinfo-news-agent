@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-11-29",
-  "daily_post_count": 3,
+  "daily_post_count": 8,
   "seen": {
     "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai": {
       "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
@@ -75,6 +75,81 @@
     "https://www.nature.com/articles/s41467-026-79878-8": {
       "title": "Tailoring diet and temperature to enable sex-aware modelling of MASLD in mice",
       "ts": "2026-11-28T21:53:16.631254+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.27.767303v1": {
+      "title": "Identification of HIV-1 infected cells in single-cell multiome datasets using Kraken2",
+      "ts": "2026-11-28T23:23:12.152979+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.19.767847v1": {
+      "title": "Instrument-specific learning improves de novo peptide sequencing from timsTOF spectra",
+      "ts": "2026-11-28T23:23:12.152979+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.27.769337v1": {
+      "title": "PanPPI: ranking-trained protein embeddings for proteome-scale interaction screening",
+      "ts": "2026-11-28T23:23:12.152979+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.20.768074v1": {
+      "title": "COMPASS: In silico reconstruction of single-cell-resolved spatial atlases via cross-omics distillation and coordinate refinement",
+      "ts": "2026-11-28T23:23:12.152979+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.19.767779v1": {
+      "title": "CubaTrie: A mapper for ultra-short reference sequences",
+      "ts": "2026-11-28T23:23:12.152979+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03387-1": {
+      "title": "Mechanism-grounded RNA velocity: from kinetic models to deep learning and foundation models",
+      "ts": "2026-11-28T23:23:12.152979+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03317-1": {
+      "title": "Large-scale quantitative assessment of tissue preparation and staining conditions for robust multiplexed imaging of FFPE tissue samples",
+      "ts": "2026-11-28T23:23:12.152979+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.16.767195v1": {
+      "title": "Recovering Missing Regulations by Multiplex Graph Aggregation of GRN Predictions (Technical Report)",
+      "ts": "2026-11-28T23:23:12.152979+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.19.767787v1": {
+      "title": "MINet: a microbiome foundation model integrating microbial co-occurrence priors with abundance information",
+      "ts": "2026-11-28T23:23:12.152979+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.26.769339v1": {
+      "title": "Enzymado: Are Protein Language Models Getting Better at Enzyme Tasks?",
+      "ts": "2026-11-28T23:23:12.152979+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.20.768002v1": {
+      "title": "MASLD-Bench evaluating language models on liver omics and fibrosis endpoints",
+      "ts": "2026-11-28T23:23:12.152979+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.22.768403v1": {
+      "title": "StaRFM: Confidence-Aware Adaptation for Medical Image Segmentation Under Acquisition Shift",
+      "ts": "2026-11-28T23:23:12.152979+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.23.762899v1": {
+      "title": "Pangenome-conserved k-mers enable accurate de novo and somatic tandem repeat mutation calling from long reads",
+      "ts": "2026-11-28T23:23:12.152979+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.26.769122v1": {
+      "title": "Computational and structure-based analysis of the conserved 5'-3' exoribonuclease (XRN) family in plant species suggests seven potentially functional amino acid motifs within the N-terminal catalytic core",
+      "ts": "2026-11-28T23:23:12.152979+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03382-6": {
+      "title": "Mitigating preferred orientation in cryo-EM with ultrasonic excitation during vitrification",
+      "ts": "2026-11-28T23:23:12.152979+00:00",
       "status": "skipped"
     }
   }
