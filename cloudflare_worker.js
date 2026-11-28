@@ -29,6 +29,7 @@ export default {
         }
       );
       const data = await tgResp.json();
+      const moradiRef = await loadMoradiVoiceRef(env);
       return new Response(
         JSON.stringify(
           {
@@ -38,6 +39,7 @@ export default {
             groq_configured: Boolean(env.GROQ_API_KEY),
             workers_ai_bound: Boolean(env.AI),
             kv_memory_bound: Boolean(env.CHAT_MEMORY),
+            moradi_voice_samples: moradiRef?.samples?.length || 0,
             telegram: data,
           },
           null,
@@ -60,8 +62,13 @@ export default {
       const update = await request.json();
       const message = update.message || update.edited_message;
       const incomingAudio = extractAudioInfo(message);
+      const docName = String(message?.document?.file_name || "").toLowerCase();
+      const incomingJsonDoc =
+        message?.document?.file_id && (docName.endsWith(".json") || String(message?.document?.mime_type || "").includes("json"))
+          ? message.document
+          : null;
       const rawMsgText = (message?.text || message?.caption || "").trim();
-      if (!message || (!rawMsgText && !incomingAudio)) {
+      if (!message || (!rawMsgText && !incomingAudio && !incomingJsonDoc)) {
         return new Response("OK", { status: 200 });
       }
 
@@ -96,12 +103,12 @@ export default {
         return new Response("OK", { status: 200 });
       }
 
-      // Group gating: respond only if commanded, replied to bot, mentioned, or starts with bot trigger word
-      if (isGroup) {
+      // Group gating: respond automatically to voice/audio (to detect Mr. Moradi or transcribe) OR when commanded, replied to bot, mentioned, or triggered
+      if (isGroup && !incomingAudio) {
         const hasCmd = text.startsWith("/");
         const isReplyToBot = Boolean(message.reply_to_message?.from?.is_bot);
         const hasMention = (message.entities || []).some((e) => e.type === "mention");
-        const startsBotWord = /^(ربات|بات|بازی|سرگرمی|خبر|اخبار|خبرهای|امروز|آموزش|پست)(?=\s|$|[!؟،.])/i.test(text);
+        const startsBotWord = /^(ربات|بات|بازی|سرگرمی|خبر|اخبار|خبرهای|امروز|آموزش|پست|ثبت\s*صدای)(?=\s|$|[!؟،.])/i.test(text);
         if (!hasCmd && !isReplyToBot && !hasMention && !startsBotWord) {
           return new Response("OK", { status: 200 });
         }
@@ -212,6 +219,143 @@ export default {
         return new Response("OK", { status: 200 });
       }
 
+      // Moradi speaker reference registration (/setmoradi, /setvoice, /clearmoradi, or private JSON bundle upload)
+      const repliedJsonDoc =
+        message.reply_to_message?.document?.file_id &&
+        String(message.reply_to_message.document.file_name || "").toLowerCase().endsWith(".json")
+          ? message.reply_to_message.document
+          : null;
+      const autoMoradiJson = Boolean(incomingJsonDoc && docName.includes("moradi") && !isGroup);
+      const isSetMoradiCmd =
+        autoMoradiJson ||
+        /^\/(setmoradi|setvoice)(@\w+)?(?:\s|$)/i.test(text) ||
+        /^(ثبت\s*صدای\s*(?:اقای|آقای)?\s*مرادی|نمونه\s*صدای\s*(?:اقای|آقای)?\s*مرادی)$/i.test(cleanText);
+      if (isSetMoradiCmd) {
+        const jsonDoc = incomingJsonDoc || repliedJsonDoc;
+        if (jsonDoc) {
+          if (isGroup) {
+            await sendTelegram(
+              env.TELEGRAM_BOT_TOKEN,
+              chatId,
+              "🔒 برای حفظ محرمانگی، فایل بسته صدا را فقط در <b>چت خصوصی خود ربات</b> بفرستید (نه داخل گروه)، و بعد از تأیید می‌توانید پیامش را هم پاک کنید.",
+              null,
+              message.message_id
+            );
+            return new Response("OK", { status: 200 });
+          }
+          if (!env.CHAT_MEMORY) {
+            await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, "⚠️ حافظه <code>CHAT_MEMORY</code> (KV) در کلودفلر متصل نیست.");
+            return new Response("OK", { status: 200 });
+          }
+          await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
+          try {
+            const gf = await fetch(
+              `https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/getFile?file_id=${encodeURIComponent(jsonDoc.file_id)}`,
+              { signal: AbortSignal.timeout(8000) }
+            );
+            const gfData = gf.ok ? await gf.json() : null;
+            const fp = gfData?.result?.file_path;
+            if (!fp) throw new Error("دریافت مسیر فایل از تلگرام ناموفق بود.");
+            const dl = await fetch(`https://api.telegram.org/file/bot${env.TELEGRAM_BOT_TOKEN}/${fp}`, { signal: AbortSignal.timeout(15000) });
+            if (!dl.ok) throw new Error(`HTTP ${dl.status}`);
+            const parsed = await dl.json();
+            const validSamples = (Array.isArray(parsed?.samples) ? parsed.samples : [])
+              .filter((s) => s?.b64 && typeof s.b64 === "string")
+              .slice(0, 6);
+            if (!validSamples.length) throw new Error("فایل JSON فاقد نمونه صدای معتبر است.");
+            await env.CHAT_MEMORY.put("voice_ref:moradi", JSON.stringify(validSamples));
+            await sendTelegram(
+              env.TELEGRAM_BOT_TOKEN,
+              chatId,
+              `✅ <b>${toPersianDigits(validSamples.length)} نمونه صدای چندتناژی آقای مرادی با موفقیت و به‌صورت کاملاً خصوصی در حافظه کلودفلر (KV) ذخیره شد!</b>\n\n` +
+                "🔒 هیچ فایل صوتی در گیت‌هاب ذخیره نشده است. برای امنیت بیشتر، الان می‌توانید همین فایل JSON را از تاریخچه چت تلگرام هم پاک (Delete) کنید — ربات صدا را در حافظه خصوصی کلودفلر نگه می‌دارد!\n\n" +
+                "🎙 از این لحظه در چت خصوصی و گروه‌های مجاز، هر وقت ویسی از آقای مرادی ارسال یا فوروارد کنید، خودکار تشخیص داده می‌شود و به دستورش عمل می‌کند."
+            );
+          } catch (e) {
+            await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, `⚠️ خطا در خواندن بسته صدای آقای مرادی:\n<code>${escapeHtml(e?.message || String(e))}</code>`);
+          }
+          return new Response("OK", { status: 200 });
+        }
+
+        const refAudio = incomingAudio || extractAudioInfo(message.reply_to_message);
+        if (!refAudio) {
+          const existingRef = await loadMoradiVoiceRef(env);
+          const count = existingRef?.samples?.length || 0;
+          const statusNote = count
+            ? `\n\n📌 وضعیت فعلی: <b>${toPersianDigits(count)} نمونه صدای چندتناژی آقای مرادی</b> به‌صورت خصوصی در کلودفلر فعال است.`
+            : "";
+          await sendTelegram(
+            env.TELEGRAM_BOT_TOKEN,
+            chatId,
+            "🎙 <b>ثبت نمونه صدای آقای مرادی</b>\n\nفایل خصوصی <code>moradi_voice_refs_PRIVATE.json</code> را مستقیماً در پی‌وی ربات بفرستید، یا روی یک ویس واضح ریپلای بزنید:\n<code>/setmoradi</code>" +
+              statusNote,
+            null,
+            isGroup ? message.message_id : null
+          );
+          return new Response("OK", { status: 200 });
+        }
+        if (!env.CHAT_MEMORY) {
+          await sendTelegram(
+            env.TELEGRAM_BOT_TOKEN,
+            chatId,
+            "⚠️ حافظه <code>CHAT_MEMORY</code> (KV) در کلودفلر متصل نیست و نمی‌توان نمونه صدا را ذخیره کرد.",
+            null,
+            isGroup ? message.message_id : null
+          );
+          return new Response("OK", { status: 200 });
+        }
+        await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
+        const dlRef = await downloadTelegramAudio(env, refAudio);
+        if (!dlRef.ok) {
+          await sendTelegram(
+            env.TELEGRAM_BOT_TOKEN,
+            chatId,
+            `⚠️ خطا در دریافت فایل صوتی نمونه:\n<code>${escapeHtml(dlRef.error)}</code>`,
+            null,
+            isGroup ? message.message_id : null
+          );
+          return new Response("OK", { status: 200 });
+        }
+        if (dlRef.audioBuf.byteLength > 2500000) {
+          await sendTelegram(
+            env.TELEGRAM_BOT_TOKEN,
+            chatId,
+            "⚠️ حجم فایل نمونه بیش از ۲.۵ مگابایت است؛ لطفاً یک ویس کوتاه‌تر (مثلاً ۱۰ تا ۳۰ ثانیه) از آقای مرادی ارسال کنید.",
+            null,
+            isGroup ? message.message_id : null
+          );
+          return new Response("OK", { status: 200 });
+        }
+        const refB64 = arrayBufferToBase64(dlRef.audioBuf);
+        await saveMoradiVoiceRef(env, {
+          label: "نمونه افزوده‌شده در تلگرام",
+          b64: refB64,
+          mimeType: dlRef.mimeType,
+          duration: refAudio.duration || 0,
+          saved_at: new Date().toISOString().slice(0, 10),
+        });
+        await sendTelegram(
+          env.TELEGRAM_BOT_TOKEN,
+          chatId,
+          `✅ <b>نمونه صدای آقای مرادی با موفقیت ثبت شد!</b>\n\nاز این لحظه در چت خصوصی و گروه‌های مجاز، هر وقت ویسی از ایشان بفرستید یا فوروارد کنید:\n۱. خودکار تشخیص داده می‌شود و اعلام می‌کنم: «صدا تشخیص داده شد، این صدای آقای مرادی است.»\n۲. اگر در ویس دستوری باشد همان لحظه انجامش می‌دهم؛ و اگر فقط صحبت باشد، منظورشان را حدس می‌زنم و قبل از اجرا از شما می‌پرسم!\n\n🧹 برای حذف/تغییر نمونه صدا: <code>/clearmoradi</code>`,
+          null,
+          isGroup ? message.message_id : null
+        );
+        return new Response("OK", { status: 200 });
+      }
+
+      if (/^\/clearmoradi(@\w+)?$/i.test(text)) {
+        await clearMoradiVoiceRef(env);
+        await sendTelegram(
+          env.TELEGRAM_BOT_TOKEN,
+          chatId,
+          "🧹 نمونه صدای ثبت‌شده آقای مرادی پاک شد.",
+          null,
+          isGroup ? message.message_id : null
+        );
+        return new Response("OK", { status: 200 });
+      }
+
       // Help / Start
       if (/^\/(start|help)(@\w+)?$/i.test(text) || cleanText === "سلام" || cleanText === "راهنما") {
         const helpMsg =
@@ -222,8 +366,8 @@ export default {
           "🎓 <b>آشنایی کامل با دوره‌ها و اساتید آکادمی:</b>\n" +
           "کل سرفصل‌ها، ساعات، ابزارها و اساتید طرح ملی بیوانفورماتیک را بلدم! کافی بگی: «طبق سرفصل Bulk RNA-Seq دوره خودمون یه پست بساز» یا «ترکیبی از دوره ما و منابع گیت‌هاب بنویس».\n" +
           "• مشاهده فهرست کل سرفصل‌ها: <code>/course</code> | افزودن اطلاعات جدید دوره: <code>/setcourse</code>\n\n" +
-          "🎙 <b>تبدیل ویس و صوت هر زبانی به متن دقیق (رایگان + ۳ موتور هوشمند):</b>\n" +
-          "کافیه هر ویس، فایل صوتی یا ویدئو-نوت به هر زبانی (فارسی، انگلیسی، دو‌زبانه و...) بفرستی تا دقیق و بدون خطا تایپ کنم (حتی می‌تونی بعدش بگی همین رو خلاصه یا ویرایش کن!).\n\n" +
+          "🎙 <b>تبدیل ویس + تشخیص خودکار صدای آقای مرادی:</b>\n" +
+          "هر ویس یا فایل صوتی بفرستی دقیق تایپ می‌کنم. با دستور <code>/setmoradi</code> (ریپلای روی یک ویس نمونه) صدای آقای مرادی را ثبت کن تا از آن به بعد در پی‌وی و گروه خودکار شناسایی شود و دستورات داخل ویس را بی‌وقفه اجرا کنم!\n\n" +
           "📰 <b>اخبار علمی زنده (رصد ۴۰ پایگاه + طراحی تصویر اختصاصی خبر):</b>\n" +
           "بگو: <b>۵ خبر از بیوانفورماتیک بفرست</b> یا <b>/news پاروویروس</b>\n\n" +
           "🧠 بازی فکری: <code>/game</code> | 📡 وضعیت سرور: <code>/status</code>";
@@ -240,12 +384,15 @@ export default {
       const isStatusOrHelp = /^(⏳|✅|🎓 درخواست|📰 درخواست|👋 سلام|🧠|🤖 برای خبر|✨ گفت‌وگو|⛔|🎙 رونوشت)/.test(replyRawText);
       const isContentReply = Boolean(replyRawText && replyRawText.length >= 25 && !isStatusOrHelp);
 
-      // 0.3) Triple-Engine Beast-Mode Voice & Audio Transcription (Groq Whisper v3 + Gemini Audio + CF Workers AI Whisper)
-      const activeAudio = incomingAudio || (replyAudio && /(تایپ|متن|بنویس|رونوشت|ترجمه|خلاصه|تبدیل|transcribe|text)/i.test(rawReqText) ? replyAudio : null);
+      // 0.3) Triple-Engine Voice Transcription + Optional Moradi Speaker Recognition
+      const activeAudio = incomingAudio || (replyAudio && /(تایپ|متن|بنویس|رونوشت|ترجمه|خلاصه|تبدیل|تشخیص|مرادی|transcribe|text)/i.test(rawReqText) ? replyAudio : null);
       if (activeAudio) {
         await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
-        const memVoice = await loadChatMemory(env, chatId);
-        const res = await transcribeVoiceBeastMode(env, activeAudio);
+        const [memVoice, moradiRef] = await Promise.all([
+          loadChatMemory(env, chatId),
+          loadMoradiVoiceRef(env),
+        ]);
+        const res = await transcribeVoiceBeastMode(env, activeAudio, moradiRef);
 
         if (!res.ok) {
           await sendTelegram(
@@ -258,6 +405,151 @@ export default {
           return new Response("OK", { status: 200 });
         }
 
+        // Case A: Mr. Moradi's voice was recognized!
+        if (res.isMoradi) {
+          await sendTelegram(
+            env.TELEGRAM_BOT_TOKEN,
+            chatId,
+            `✅ <b>صدا تشخیص داده شد، این صدای آقای مرادی است.</b>\n\n🎙 <b>متن ویس:</b>\n${escapeHtml(res.transcript)}`,
+            null,
+            isGroup ? message.message_id : null
+          );
+
+          // If the user explicitly typed a specific text command alongside the voice, follow it directly; otherwise act autonomously on Mr. Moradi's voice!
+          const userGaveExplicitTextTask = Boolean(
+            rawReqText && !/^(تایپ|تایپش\s*کن|متن|متنش\s*رو\s*بده|متنشو\s*بده|بنویس|رونوشت|تشخیص|این\s*کیه|مرادی|transcribe)[!؟.\s]*$/i.test(rawReqText)
+          );
+
+          if (userGaveExplicitTextTask) {
+            const [kbVoice, libVoice] = await Promise.all([fetchAcademyCourses(env), fetchBioinfoLibrary(env)]);
+            const resolvedVoice = resolveKnowledgeSources({
+              queryText: rawReqText,
+              contextSeed: res.transcript.slice(0, 600),
+              kb: kbVoice,
+              lib: libVoice,
+            });
+            await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
+            const updatedHist = [
+              ...memVoice.history,
+              { role: "user", text: `[ویس آقای مرادی]: ${res.transcript.slice(0, 1400)}\n[دستور همراه ویس]: ${rawReqText}` },
+            ].slice(-14);
+            const extraOut = await runConversationalCollab({
+              env,
+              userText: rawReqText,
+              history: updatedHist,
+              repliedMessage: res.transcript.slice(0, 3500),
+              matchedRepos: resolvedVoice.matchedRepos,
+              matchedCourseContext: resolvedVoice.courseContext,
+              knowledgeModeTag: resolvedVoice.modeTag,
+            });
+            await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, extraOut, null, isGroup ? message.message_id : null);
+            await saveChatMemory(env, chatId, [...updatedHist, { role: "model", text: extraOut }].slice(-14), extraOut.length >= 120 ? extraOut : res.transcript);
+            return new Response("OK", { status: 200 });
+          }
+
+          // Autonomous analysis of Mr. Moradi's speech
+          await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
+          const intentAnalysis = await analyzeMoradiTranscript(env, res.transcript);
+
+          if (intentAnalysis.intent_type === "news_request") {
+            const newsPrompt = intentAnalysis.execution_prompt_fa || res.transcript;
+            const parsed = await parseNewsRequest(newsPrompt, env);
+            const topicLabel = parsed.persian_topic || parsed.english_topic || "حوزه‌های منتخب";
+            const reqDesc = `📰 طبق دستور آقای مرادی در ویس، درخواست <b>${toPersianDigits(parsed.count)} خبر</b> درباره <b>${escapeHtml(topicLabel)}</b> ثبت شد.`;
+            const statusResp = await sendTelegram(
+              env.TELEGRAM_BOT_TOKEN,
+              chatId,
+              `${reqDesc}\n\n<code>[▓░░░░░░░░░] ۱۰٪</code>\nدر حال بیدار کردن سرور پردازش...`,
+              gameMarkup,
+              isGroup ? message.message_id : null
+            );
+            const statusMsgId = statusResp?.result?.message_id ? String(statusResp.result.message_id) : "";
+            const triggered = await triggerGitHubWorkflow(env, {
+              topic: parsed.english_topic,
+              count: String(parsed.count),
+              custom_query: newsPrompt,
+              on_demand: "true",
+              reply_chat_id: chatId,
+              status_message_id: statusMsgId,
+              game_url: gameUrl,
+              mode: "news",
+              edu_images: "false",
+              reply_context: "",
+              aspect_ratio: "post",
+              design_spec: "",
+            });
+            await finalizeDispatchStatus(env.TELEGRAM_BOT_TOKEN, chatId, statusMsgId, reqDesc, triggered, gameMarkup);
+            const nextHist = [
+              ...memVoice.history,
+              { role: "user", text: `[ویس آقای مرادی — درخواست خبر]: ${res.transcript.slice(0, 1200)}` },
+              { role: "model", text: `درخواست ${parsed.count} خبر درباره ${topicLabel} به سرور ارسال شد.` },
+            ].slice(-14);
+            await saveChatMemory(env, chatId, nextHist, res.transcript);
+            return new Response("OK", { status: 200 });
+          }
+
+          if (intentAnalysis.intent_type === "direct_action") {
+            let courseNoteBanner = "";
+            if (intentAnalysis.should_save_course_note && env.CHAT_MEMORY) {
+              const savedCount = await appendCustomCourseNote(env, res.transcript);
+              courseNoteBanner = `📌 <i>این نکته در حافظه دوره آکادمی هم ذخیره شد (تعداد کل: ${toPersianDigits(savedCount)}).</i>\n\n`;
+            }
+            const [kbVoice, libVoice] = await Promise.all([
+              fetchAcademyCourses(env),
+              /(منابع|منبع|ریپو|گیت[‌ ]?هاب|ابزار|لینک|کتابخانه|سایر|بقیه|خارج|ترکیب)/i.test(res.transcript)
+                ? fetchBioinfoLibrary(env)
+                : Promise.resolve(null),
+            ]);
+            const resolvedVoice = resolveKnowledgeSources({
+              queryText: `${res.transcript} ${intentAnalysis.execution_prompt_fa || ""}`,
+              contextSeed: res.transcript.slice(0, 600),
+              kb: kbVoice,
+              lib: libVoice,
+            });
+            const autoPrompt =
+              `این متن از ویس آقای مرادی (مدیر اتحاد/آکادمی) است. مستقیماً و بدون مقدمه اضافه، دستور داخل ویس را اجرا کن:\n` +
+              `«${res.transcript}»` +
+              (intentAnalysis.execution_prompt_fa ? `\n\nهدف مشخص‌شده: ${intentAnalysis.execution_prompt_fa}` : "");
+            const autoOut = await runConversationalCollab({
+              env,
+              userText: autoPrompt,
+              history: memVoice.history,
+              repliedMessage: "",
+              matchedRepos: resolvedVoice.matchedRepos,
+              matchedCourseContext: resolvedVoice.courseContext,
+              knowledgeModeTag: resolvedVoice.modeTag,
+            });
+            const finalOut = `${courseNoteBanner}${autoOut}`;
+            await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, finalOut, null, isGroup ? message.message_id : null);
+            const nextHist = [
+              ...memVoice.history,
+              { role: "user", text: `[ویس آقای مرادی]: ${res.transcript.slice(0, 1400)}` },
+              { role: "model", text: finalOut },
+            ].slice(-14);
+            await saveChatMemory(env, chatId, nextHist, finalOut.length >= 120 ? finalOut : res.transcript);
+            return new Response("OK", { status: 200 });
+          }
+
+          // Otherwise: conversational_or_implicit — infer Mr. Moradi's intent and ask user before acting!
+          const inferredSummary = intentAnalysis.action_summary_fa || "آماده‌سازی متن یا جمع‌بندی اجرایی بر اساس صحبت‌های آقای مرادی";
+          const askMsg =
+            `🤔 <b>در این ویس دستور مستقیمی نبود، ولی به نظر می‌رسه منظور آقای مرادی این کاره:</b>\n\n` +
+            `🎯 ${escapeHtml(inferredSummary)}\n\n` +
+            `اگه همینو می‌خوای انجام بدم، یه <b>«آره»</b> یا <b>«بریم»</b> بگو تا بریم تو کارش! (یا اگر چیز دیگه‌ای مدنظرته، همونو بگو.)`;
+          await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, askMsg, null, isGroup ? message.message_id : null);
+          const pendingHist = [
+            ...memVoice.history,
+            { role: "user", text: `[ویس آقای مرادی (بدون دستور مستقیم)]: ${res.transcript.slice(0, 1800)}` },
+            {
+              role: "model",
+              text: `${askMsg}\n\n[پیشنهاد اجرایی ذخیره‌شده برای تأیید کاربر: ${intentAnalysis.execution_prompt_fa || inferredSummary}]`,
+            },
+          ].slice(-14);
+          await saveChatMemory(env, chatId, pendingHist, res.transcript);
+          return new Response("OK", { status: 200 });
+        }
+
+        // Case B: Other people's voice (or reference not set) — just transcribe normally like before!
         const langTag = res.language ? ` | 🌍 زبان: <b>${escapeHtml(res.language)}</b>` : "";
         const durTag = res.durationSec ? ` | ⏱ ${toPersianDigits(Math.round(res.durationSec))} ثانیه` : "";
         const engTag = res.enginesUsed?.length ? `\n⚙️ موتور: <code>${escapeHtml(res.enginesUsed.join(" + "))}</code>` : "";
@@ -503,15 +795,13 @@ function extractAudioInfo(msg) {
   return null;
 }
 
-async function transcribeVoiceBeastMode(env, audioInfo) {
+async function downloadTelegramAudio(env, audioInfo) {
   if (!audioInfo?.fileId || !env.TELEGRAM_BOT_TOKEN) {
     return { ok: false, error: "فایل صوتی معتبر پیدا نشد." };
   }
   if (audioInfo.fileSize && audioInfo.fileSize > 20 * 1024 * 1024) {
     return { ok: false, error: "حجم فایل بیشتر از سقف ۲۰ مگابایت تلگرام است؛ لطفاً با حجم کمتر یا در چند بخش بفرستید." };
   }
-
-  let audioBuf = null;
   let ext = audioInfo.ext || "ogg";
   let mimeType = audioInfo.mimeType || "audio/ogg";
   try {
@@ -534,10 +824,159 @@ async function transcribeVoiceBeastMode(env, audioInfo) {
       signal: AbortSignal.timeout(18000),
     });
     if (!dl.ok) return { ok: false, error: `دانلود فایل صوتی ناموفق بود (${dl.status}).` };
-    audioBuf = await dl.arrayBuffer();
+    const audioBuf = await dl.arrayBuffer();
+    return { ok: true, audioBuf, ext, mimeType };
   } catch (e) {
     return { ok: false, error: `خطا در دانلود فایل صوتی: ${e?.message || String(e)}` };
   }
+}
+
+async function loadMoradiVoiceRef(env) {
+  if (!env.CHAT_MEMORY) return null;
+  let kvSamples = [];
+  try {
+    const raw = await env.CHAT_MEMORY.get("voice_ref:moradi");
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) kvSamples = parsed;
+      else if (Array.isArray(parsed?.samples)) kvSamples = parsed.samples;
+      else if (parsed?.b64) kvSamples = [parsed];
+    }
+  } catch (_) {}
+
+  const combined = kvSamples.filter((s) => s?.b64).slice(-6);
+  if (!combined.length) return null;
+  return { samples: combined };
+}
+
+async function saveMoradiVoiceRef(env, refObj) {
+  if (!env.CHAT_MEMORY) return;
+  let existing = [];
+  try {
+    const raw = await env.CHAT_MEMORY.get("voice_ref:moradi");
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) existing = parsed;
+      else if (Array.isArray(parsed?.samples)) existing = parsed.samples;
+      else if (parsed?.b64) existing = [parsed];
+    }
+  } catch (_) {}
+  existing.push(refObj);
+  await env.CHAT_MEMORY.put("voice_ref:moradi", JSON.stringify(existing.slice(-6)));
+}
+
+async function clearMoradiVoiceRef(env) {
+  if (!env.CHAT_MEMORY) return;
+  try {
+    await env.CHAT_MEMORY.delete("voice_ref:moradi");
+  } catch (_) {}
+}
+
+async function verifyMoradiSpeaker(env, moradiRef, mimeType, audioB64) {
+  const samples = Array.isArray(moradiRef?.samples) ? moradiRef.samples.filter((s) => s?.b64).slice(0, 6) : [];
+  if (!samples.length || !audioB64 || !getGeminiKeys(env).length) {
+    return { isMoradi: false, confidence: "low" };
+  }
+  const verifyPrompt =
+    "You are performing strict multi-reference speaker verification.\n" +
+    `The ${samples.length} reference audio clips above are verified voice samples of آقای مرادی (Mr. Moradi) across different tones, pitch levels, and loudness.\n` +
+    "The FINAL audio clip is a newly received voice recording to verify.\n" +
+    "Compare vocal timbre, pitch register, resonance, speaking cadence, articulation, and Persian accent against the reference set.\n" +
+    "Rules:\n" +
+    "- Set is_same_speaker=true ONLY if the speaker in the final incoming audio is clearly the SAME person (آقای مرادی) heard across the reference clips.\n" +
+    "- A person's tone, volume, or speed may vary (calm vs energetic), so match core vocal identity across the multi-tone references.\n" +
+    "- If the final incoming audio is a different person (different gender, noticeably different pitch/timbre/age) or too short/noisy (<1.5s of speech) to verify reliably, set is_same_speaker=false.\n" +
+    "- Be strict against false positives so other speakers are never misidentified as Mr. Moradi.\n" +
+    "Return JSON only.";
+
+  const parts = [];
+  samples.forEach((s, idx) => {
+    parts.push({ text: `Reference Sample ${idx + 1} of آقای مرادی (${s.label || "tone sample"}):` });
+    parts.push({ inline_data: { mime_type: s.mimeType || "audio/ogg", data: s.b64 } });
+  });
+  parts.push({ text: "Target Incoming Audio to verify:" });
+  parts.push({ inline_data: { mime_type: mimeType, data: audioB64 } });
+  parts.push({ text: verifyPrompt });
+
+  const res = await callGeminiMultiKey(
+    env,
+    ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3-flash-preview", "gemini-2.5-flash"],
+    [{ role: "user", parts }],
+    null,
+    {
+      temperature: 0.05,
+      responseMimeType: "application/json",
+      responseSchema: {
+        type: "OBJECT",
+        properties: {
+          is_same_speaker: { type: "BOOLEAN" },
+          confidence: { type: "STRING", enum: ["high", "medium", "low"] },
+          reason: { type: "STRING" },
+        },
+        required: ["is_same_speaker", "confidence"],
+      },
+    },
+    20000
+  );
+  if (res?.text) {
+    try {
+      const p = JSON.parse(res.text);
+      return {
+        isMoradi: Boolean(p.is_same_speaker) && p.confidence !== "low",
+        confidence: p.confidence || "low",
+      };
+    } catch (_) {}
+  }
+  return { isMoradi: false, confidence: "low" };
+}
+
+async function analyzeMoradiTranscript(env, transcript) {
+  const prompt =
+    "Analyze this Persian/English voice transcript spoken by آقای مرادی (the director of Iran Union of Biologists / Iran Bioinformatics Academy).\n" +
+    "Classify what should happen next:\n" +
+    '1. "news_request": ONLY if he explicitly asks to fetch/send scientific news (e.g., "خبرهای جدید ... رو بفرست", "۵ تا خبر از ... بذار").\n' +
+    '2. "direct_action": If he gives a clear, direct actionable instruction or question for the bot/team to produce/answer/save right away (e.g., "یه پست درباره ... بساز", "این متن رو کوتاه کن", "جواب این سؤال رو بنویس", "به بچه‌ها اطلاع بده تاریخ شروع ... است", "این نکته رو به اطلاعات دوره اضافه کن").\n' +
+    '3. "conversational_or_implicit": If it is casual talk, explanation, brainstorming, feedback, or discussion WITHOUT a direct explicit command to the bot. In this case, infer what practical task/content/action Mr. Moradi most likely intends or would benefit from next, and summarize it clearly in Persian so we can ask the user: "اگه همینو می‌خوای بریم تو کارش".\n\n' +
+    `Transcript:\n"""\n${transcript.slice(0, 3000)}\n"""`;
+
+  const res = await callGeminiMultiKey(
+    env,
+    ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
+    [{ role: "user", parts: [{ text: prompt }] }],
+    null,
+    {
+      temperature: 0.2,
+      responseMimeType: "application/json",
+      responseSchema: {
+        type: "OBJECT",
+        properties: {
+          intent_type: { type: "STRING", enum: ["news_request", "direct_action", "conversational_or_implicit"] },
+          action_summary_fa: { type: "STRING" },
+          execution_prompt_fa: { type: "STRING" },
+          should_save_course_note: { type: "BOOLEAN" },
+        },
+        required: ["intent_type", "action_summary_fa", "execution_prompt_fa", "should_save_course_note"],
+      },
+    },
+    14000
+  );
+  if (res?.text) {
+    try {
+      return JSON.parse(res.text);
+    } catch (_) {}
+  }
+  return {
+    intent_type: "conversational_or_implicit",
+    action_summary_fa: "تهیه یک متن یا جمع‌بندی اجرایی بر اساس صحبت‌های آقای مرادی در این ویس",
+    execution_prompt_fa: `بر اساس این صحبت‌های آقای مرادی یک خروجی/پست یا جمع‌بندی کاربردی آماده کن: ${transcript.slice(0, 600)}`,
+    should_save_course_note: false,
+  };
+}
+
+async function transcribeVoiceBeastMode(env, audioInfo, moradiRef = null) {
+  const dl = await downloadTelegramAudio(env, audioInfo);
+  if (!dl.ok) return { ok: false, error: dl.error };
+  const { audioBuf, ext, mimeType } = dl;
 
   const enginesUsed = [];
   const errors = [];
@@ -602,6 +1041,12 @@ async function transcribeVoiceBeastMode(env, audioInfo) {
     }
   }
 
+  // Run speaker verification (if reference saved) in parallel with Gemini Audio verification/transcription
+  const verifyPromise =
+    moradiRef?.samples?.length && canBase64 && getGeminiKeys(env).length
+      ? verifyMoradiSpeaker(env, moradiRef, mimeType, audioB64)
+      : Promise.resolve({ isMoradi: false, confidence: "low" });
+
   // Engine 3: Gemini Multimodal Native Audio — either cross-verifies Whisper draft directly against audio OR transcribes solo
   let finalTranscript = whisperText;
   if (canBase64 && getGeminiKeys(env).length) {
@@ -615,14 +1060,17 @@ async function transcribeVoiceBeastMode(env, audioInfo) {
         "Use accurate Persian half-spaces (نیم‌فاصله) and clean punctuation.\n" +
         "STRICT RULES: Do NOT translate, do NOT summarize, do NOT add any intro/outro text. Output ONLY the clean verbatim transcript.";
 
-    const gemOut = await callGeminiMultiKey(
-      env,
-      ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
-      [{ role: "user", parts: [{ inline_data: { mime_type: mimeType, data: audioB64 } }, { text: audioPrompt }] }],
-      null,
-      { temperature: 0.1, maxOutputTokens: 4096 },
-      22000
-    );
+    const [gemOut, speakerRes] = await Promise.all([
+      callGeminiMultiKey(
+        env,
+        ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
+        [{ role: "user", parts: [{ inline_data: { mime_type: mimeType, data: audioB64 } }, { text: audioPrompt }] }],
+        null,
+        { temperature: 0.1, maxOutputTokens: 4096 },
+        22000
+      ),
+      verifyPromise,
+    ]);
     const gTxt = String(gemOut?.text || "").trim();
     if (gTxt && gTxt.length >= Math.max(4, Math.floor(whisperText.length * 0.45))) {
       finalTranscript = gTxt;
@@ -630,6 +1078,20 @@ async function transcribeVoiceBeastMode(env, audioInfo) {
     } else if (gemOut?.errors?.length) {
       errors.push(gemOut.errors[0]);
     }
+    if (!finalTranscript) {
+      return {
+        ok: false,
+        error: `تمام موتورهای تبدیل صدا ناموفق بودند (${errors.slice(0, 3).join(" | ") || "فایل خیلی بزرگ یا بی‌صدا است"})`,
+      };
+    }
+    return {
+      ok: true,
+      transcript: finalTranscript,
+      language: detectedLang || "تشخیص خودکار",
+      durationSec,
+      enginesUsed,
+      isMoradi: Boolean(speakerRes?.isMoradi),
+    };
   } else if (whisperText) {
     // For huge files >6.5MB where Whisper already succeeded, do a fast text-only punctuation & ZWNJ polish
     const polishRes = await callGeminiMultiKey(
@@ -666,6 +1128,7 @@ async function transcribeVoiceBeastMode(env, audioInfo) {
     language: detectedLang || "تشخیص خودکار",
     durationSec,
     enginesUsed,
+    isMoradi: false,
   };
 }
 
