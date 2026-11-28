@@ -1,5 +1,81 @@
 {
-  "daily_date": "",
-  "daily_post_count": 0,
-  "seen": {}
+  "daily_date": "2026-11-29",
+  "daily_post_count": 3,
+  "seen": {
+    "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai": {
+      "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+      "ts": "2026-11-28T21:53:16.631254+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.24.769026v1": {
+      "title": "OncoVarAgent: An Autonomous Research Agent for Discovering Potential Therapeutic Strategies for Somatic Cancer Variants Lacking Established Guidance",
+      "ts": "2026-11-28T21:53:16.631254+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-79776-z": {
+      "title": "TransRBP unravels m 6 A-RBP interaction and reveals its disease implications",
+      "ts": "2026-11-28T21:53:16.631254+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.18.767106v1": {
+      "title": "NovAST: a deep learning framework for automated label transfer and novel cell type discovery in spatial transcriptomics",
+      "ts": "2026-11-28T21:53:16.631254+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.25.769346v1": {
+      "title": "DASTevolve: Evolving executable protein-design programs with large language models",
+      "ts": "2026-11-28T21:53:16.631254+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.26.769446v1": {
+      "title": "Simultaneous Optimization of Codon Adaptation and Thermodynamic Stability in mRNA Therapeutics via Deep Reinforcement Learning",
+      "ts": "2026-11-28T21:53:16.631254+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.26.769518v1": {
+      "title": "Conditional Dirichlet Flow Matching for exploring the sequence space of protein families",
+      "ts": "2026-11-28T21:53:16.631254+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.26.769492v1": {
+      "title": "Unifying Gene Regulatory Network Inference and Sequence-to-Expression Modeling via Bilinear Sparse Regression for De Novo TF-DNA Interaction Discovery",
+      "ts": "2026-11-28T21:53:16.631254+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ0JDRmRTTXNrVnZzVjdzT2RzVEE5U2laRENSTEtLZXBySzkwQVNpNFhKV2JENllNQm4wcVFNUTU3Z205SjNUVHp6RnpjRGg4b1FNZ0hWc2dYNzA0ek9yYUVkbld0UmdUWHFuLUhRZWk0UGhkSVg2R05OTThUVks2bGVoZ3FaOEZMVVNDOVdPUnVWenFJWWdmVFptM0J6NzZSR0pUbDQ0TjJSejFYRUJrdzU5T1hhM2diNS1xRQ?oc=5": {
+      "title": "Bioinformatics Study Identifies Gene Networks Linking Citrate Plasticizers to Colorectal Cancer",
+      "ts": "2026-11-28T21:53:16.631254+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR1dTWnQwZWd2aGpZdFRNMnQ3UnZfNVNaMXhpZWIwQ1lmanJ4eExIdEJmZWtFb1dONWE2ZTlRMFFvMXhET19JZHM4WHRXREJOTndUbDUtTWJUQkNocV9NRkRTOHhWVWducFhYZkYxOG40Y3FHRkFCaWF1ckJWemRQVXZOUFdqa2ZhQURSWVJiSklHUQ?oc=5": {
+      "title": "AI Just Entered Protein Design. What Happens When Machines Start Creating the Building Blocks of Life?",
+      "ts": "2026-11-28T21:53:16.631254+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJVQW80Vk1pX0tzaEdkTmxIUmZITDZweW5JUEgzdHg5d0R2czE2R1dOWDlGYXZPNTBfNnJJcnJTLVY1NjJJZ2VGeU5vVmhKLVBCMkFUODk4Y2F3ZmJWS25IcnJOZUNYcWF3eTgxdmQ3N0xacUlES2hOSDhqblRCaVNDWFBycXdsMFF6S3AxaU0wazVCQUdRZ0IzWHluT3FCdjJHbzg0TWQtSjJCZFNqV3cxbkxQcmM4MFHSAboBQVVfeXFMUFVsU2Z2V2xQbmhtZTllaFdra0QwV3dhdGxRX1ZTQS1uY1dCUHp4RVdqcjN5eElKY1JvSnFPVU1YclFhNWlqTG1WYjhtTWdiVlhZV2p2Y1VFYmVNWDFGbENwOGNxMHJkLVZ5SFp0NzJ3LXhfMEZQRnZrLXpwYklqMC1hWmJrTTREVnFWS05rZy1lQTZrcVB1UHNSSmstYXExS0M5aXVDUEQzQk9tOFhhTVpsMUNTdzlIMXhB?oc=5": {
+      "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper",
+      "ts": "2026-11-28T21:53:16.631254+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-79743-8": {
+      "title": "A pervasive but uneven loss of global natural forests under multi-risk exposures",
+      "ts": "2026-11-28T21:53:16.631254+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-79739-4": {
+      "title": "Carbon nucleophile-mediated pyridine ring-opening enables Polymethine-functionalized Cyanine 9",
+      "ts": "2026-11-28T21:53:16.631254+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-79666-4": {
+      "title": "Transpiration-driven solvent welding for extendable 3D soft strain sensing modules",
+      "ts": "2026-11-28T21:53:16.631254+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-79878-8": {
+      "title": "Tailoring diet and temperature to enable sex-aware modelling of MASLD in mice",
+      "ts": "2026-11-28T21:53:16.631254+00:00",
+      "status": "skipped"
+    }
+  }
 }
