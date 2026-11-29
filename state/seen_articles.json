@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-11-29",
-  "daily_post_count": 13,
+  "daily_post_count": 18,
   "seen": {
     "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai": {
       "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
@@ -225,6 +225,81 @@
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS2dwajdXVTdyT0xINFIwZ2NTNHd5WE1lQXhPbWFfZVk1MkhYU0JLX1F2S252NXhXVTlhdXB4WmhQRnFZWEpWaUxfRHRHSjJKcWRuSjNPM3R3MnFUUVd0ZEZHeFFEVi1QNXVBcEdBSXBvTENmWU00VkN5Z2JQRFRDSDd1X2NENjVBZFRyTXRBY2VWUmhmMXR0ZWQtRjh0Y2RLb2lsRnhIQ2gtUGg2RDJJTy1FY2pfbHF4?oc=5": {
       "title": "Latest News - Rhodes University foregrounds bioinformatics research amid anniversary celebrations",
       "ts": "2026-11-28T23:26:39.739479+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-11-adhesive-tiny-blood-vessels.html": {
+      "title": "Plant-inspired adhesive joins tiny blood vessels without stitches",
+      "ts": "2026-11-29T14:29:45.877330+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-79074-8": {
+      "title": "Structure-guided mapping identifies a cryptic epitope targeted by synergistic nanobodies against canine parvovirus",
+      "ts": "2026-11-29T14:29:45.877330+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-79778-x": {
+      "title": "EI24 inhibits CD8 T cell aging and age-related disorders through suppressing ER stress and mitochondrial dysfunction",
+      "ts": "2026-11-29T14:29:45.877330+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-79385-w": {
+      "title": "CBX5 lactylation-driven phase separation promotes smooth muscle senescence in diabetic erectile dysfunction",
+      "ts": "2026-11-29T14:29:45.877330+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-79847-1": {
+      "title": "Genomic characterisation of Mycoplasma genitalium in Victoria, Australia, reveals lineage diversification and antimicrobial resistance drivers",
+      "ts": "2026-11-29T14:29:45.877330+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcEg2RE92dWV4QldWZG51UllOWHNzeTI4MmltTU1EVGJEOTc5blU5NVVTekY4TWJpbGVtazNBeGxVSXYzRW5YblhpSENLQ0Z2NV9RQ0YwOC14ZmdXYzlabEFsXzZseDE1MVdKLWJNbUhQMDdZQWUyLS1GUlhIaHFVcW1BV1FFTThCWTB1Y3NOQl9scGFNb3lnZ0t2RXlRZzNjc1BVT0tKNnAxUGpFVnlxZA?oc=5": {
+      "title": "Bioinformatics Identifies KIF26B-MAP4K4 Axis as Prognostic Correlate in Bladder Cancer",
+      "ts": "2026-11-29T14:29:45.877330+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tVktfVGZRb09HbU41OXVOWVN1UldxV2sybEQ2U2FGZnFwMVRzOVh1dWxjR21vV3VWNDZSeDdBaWkzNmktcl90T1RPNVBzR29zUVI3c180TmZjZENZalRCSnUyZ2hleklpd0s4ZkFxX0wzaXRkYVE?oc=5": {
+      "title": "Bide Pharmatech Board Secretary Zhou Yu: AI Drug Discovery Outsourcing Orders Pick Up, Gross Margin Rises Five to Six Percentage Points",
+      "ts": "2026-11-29T14:29:45.877330+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TXRiNUVxd3hiUThsQTJsSWJLZ1N0NFZSbEdyUUNoN21reFZTb0EtUUlBcWkyVDJJZUNqTF81OWhCVkhzSjFuYXd6emNFQy1Sb1VnX2IyMUNIMjVUZlhz?oc=5": {
+      "title": "David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317",
+      "ts": "2026-11-29T14:29:45.877330+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-11-agent-framework-biological-database.html": {
+      "title": "New agent framework facilitates biological database retrieval and integration",
+      "ts": "2026-11-29T14:29:45.877330+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser": {
+      "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+      "ts": "2026-11-29T14:29:45.877330+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-11-snapping-shrimp-helmets-disorientation-blast.html": {
+      "title": "Snapping shrimp without their 'helmets' show signs of disorientation after a blast from a nearby neighbor",
+      "ts": "2026-11-29T14:29:45.877330+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-11-explore-ai-smart-sensors-food.html": {
+      "title": "Researchers explore the use of AI and smart sensors to improve food safety quickly, affordably",
+      "ts": "2026-11-29T14:29:45.877330+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa20wYThJMGZ0OE5BejBkd3k4YlU0T1lFaDB1OG9RWWtfUGdScklDcHJlVEVmWFNWRjMwSHF0ZkpZZHZhSGpRWkdiellYLUdROFFYTFQyRWlIR0J0b05DcmFHd0hEUE1YTlRaMHlGalk1d2ozdTdOVXJNakVJVHYyQ3JJeTZfc2JOazNWZGhOWVNlN0w0eVVwdUdXYTY1YzJFb1E?oc=5": {
+      "title": "Isomorphic Labs clinical trials: funding and next steps",
+      "ts": "2026-11-29T14:29:45.877330+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-11-south-african-citizen-scientists-uncover.html": {
+      "title": "South African citizen scientists uncover hidden urban world with hotels for solitary bees",
+      "ts": "2026-11-29T14:29:45.877330+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-11-traditional-food-knowledge.html": {
+      "title": "How learning on the land is bringing back traditional food knowledge and healing",
+      "ts": "2026-11-29T14:29:45.877330+00:00",
       "status": "skipped"
     }
   }
