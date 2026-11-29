@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-11-29",
-  "daily_post_count": 18,
+  "daily_post_count": 20,
   "seen": {
     "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai": {
       "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
@@ -300,6 +300,81 @@
     "https://phys.org/news/2026-11-traditional-food-knowledge.html": {
       "title": "How learning on the land is bringing back traditional food knowledge and healing",
       "ts": "2026-11-29T14:29:45.877330+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uVzU1UUlwYnl3TGFrMkhLaVBCQzF1RTVJQk5qYThyMzZrSkdnS0dGdkZLMzhNRENiN0ZvdkR1N2RwLUpvY3llTG5vcWpUcGY1bEFPMXk1ZnRibzdNMk12a2ZkaWFuVnpaVlJERUJadjN4RnZwT0tqX3dB?oc=5": {
+      "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+      "ts": "2026-11-29T20:26:32.127468+00:00",
+      "status": "sent"
+    },
+    "https://doi.org/10.58944/yorr4398": {
+      "title": "From Authorship to Accountability - Rethinking Copyright Governance for AI-Generated Art",
+      "ts": "2026-11-29T20:26:32.127468+00:00",
+      "status": "sent"
+    },
+    "https://philpapers.org/rec/HUAAJA": {
+      "title": "Algorithmic Justice and Responsible AI Journalism: A Comparative Communication Policy Perspective in East Asia",
+      "ts": "2026-11-29T20:26:32.127468+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.63447/jimik.v8i1.2137": {
+      "title": "Analisis Wacana Kritis terhadap Kritik Kebijakan Pemotongan Bantuan Sosial Pelaku Judi Online di TikTok",
+      "ts": "2026-11-29T20:26:32.127468+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.61838/kman.isslp.612": {
+      "title": "Challenges in Ascertaining Common Intention in the Interpretation of Contracts Concluded through Algorithmic Systems: The Conflict between Subjective and Objective Will in Light of the Principles of Contract Law",
+      "ts": "2026-11-29T20:26:32.127468+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.51865/jlsl.2026.07": {
+      "title": "Posthuman Motherhood and Uneven Futurity in S.B. Divya’s Machinehood",
+      "ts": "2026-11-29T20:26:32.127468+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZHBuM2dkTzVHeXp5a3RFSWNyOVBsNk9jN2N5ZGdOQWMzU0RaNHFTbVpBanFmaEtrakItS3ZqZFJyd29fdUVCUndNbG5iS3BsMUtKLTlJRjZZVkF6ZFVQMlRqbDdQNGdsMDQ0QklSUkMxcmZvYjA1QlhjTGFzSGhtTDhRNVN5QmlRUjRNVjd1VGtiT2JaSWFBQXlQTVZfN1JXc1Y3aWFaYk1PaVFuN3c?oc=5": {
+      "title": "AI Code Review Tools: $24 a Seat vs $1 a Credit",
+      "ts": "2026-11-29T20:26:32.127468+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjkyb185a2JXaEowLTRsVWl5ay12eTFjcGgtcDBTaHQ3cTNkUUl4NWY5cEZIQ183Z0ZIM3poaHVIMHVqemxzbXAwV014WHpUVXlzMk5ab0J0VW5faEZldUtCdnF5MVZuWFJsVUVEdWdZY0dJQ3hiOVRSYVYtV0VhUTQ5VlZ5N2RrYl8wM0Z0RFpKQ2c5a0szcVgyZ19obGNtRkY4eDRZOA?oc=5": {
+      "title": "Alphabet’s AI Drug Startup Raises $5 Billion, But Can AI Really Beat Biology?",
+      "ts": "2026-11-29T20:26:32.127468+00:00",
+      "status": "skipped"
+    },
+    "https://www.labiotech.eu/trends-news/eit-health-summit-2026-ai-funding-womens-health": {
+      "title": "The challenge of implementing European innovation in healthcare: AI, women’s health, and funding at EIT Health 2026",
+      "ts": "2026-11-29T20:26:32.127468+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models": {
+      "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
+      "ts": "2026-11-29T20:26:32.127468+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0hkU0VCeFFmLUVVZHI0NWNiUm5NSndaZkdsdXR2RTFDTm4wTURjLUVjMW9lOThZZkxackllakE1c1BuakxwdmJKTnRuT1lVV1kwVHBadnhta3B4dUpiUDcxTUtKUFgteWdjNjBBckZBWS13ckh5MDZXSE5JTkJ1NTN0S2dQeFRxRk41RnM3V3dhOVhRb0JxOHVUcDgyWmdZd0VRdWdkOA?oc=5": {
+      "title": "AI’s drug discovery boom faces new test: Proving its medicines work (XBI:NYSEARCA)",
+      "ts": "2026-11-29T20:26:32.127468+00:00",
+      "status": "skipped"
+    },
+    "https://www.labiotech.eu/podcast/perturbai-and-openai-turn-crispr-data-into-drug-targets": {
+      "title": "PerturbAI and OpenAI turn CRISPR data into drug targets",
+      "ts": "2026-11-29T20:26:32.127468+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUkN3Y0piLW10ZENOUFlkSjFUQ2p2T2E1dzhDdDBQRFhNcWlCbHkxc1NEcnpNd0t5OG02ako3Z2tWeUp4R0lTNE1oOC0zN2RuZTJ0SFR5NS1ZMHBMZlNKbHVOX2cxWE55ZXhsTTh2cDFzMWR4ZUlnV0xfbkIzV00tdDJDMmFla3hRcERwNjNFcXFHVms3UnQ3cFpJM2EyOVJzSUYzZlBSU3BEZlJPank0aTNLOTllcHAzU0IzQkhR?oc=5": {
+      "title": "£20m Cambridge hub launches to advance human disease models and AI drug discovery",
+      "ts": "2026-11-29T20:26:32.127468+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter": {
+      "title": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
+      "ts": "2026-11-29T20:26:32.127468+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.1995179": {
+      "title": "Exploring RNA conformational diversity and RNA-ligand interaction using CoDNaS-RNA",
+      "ts": "2026-11-29T20:26:32.127468+00:00",
       "status": "skipped"
     }
   }
