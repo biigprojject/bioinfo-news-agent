@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-11-29",
-  "daily_post_count": 20,
+  "daily_date": "2026-11-30",
+  "daily_post_count": 1,
   "seen": {
     "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai": {
       "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
@@ -375,6 +375,16 @@
     "https://www.frontiersin.org/articles/10.3389/fbinf.2026.1995179": {
       "title": "Exploring RNA conformational diversity and RNA-ligand interaction using CoDNaS-RNA",
       "ts": "2026-11-29T20:26:32.127468+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-11-bumblebee-workers-housed-longer-nestmates.html": {
+      "title": "Bumblebee workers housed alone lived three times longer than their nestmates",
+      "ts": "2026-11-29T21:57:34.985658+00:00",
+      "status": "sent"
+    },
+    "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera": {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "ts": "2026-11-29T21:57:34.985658+00:00",
       "status": "skipped"
     }
   }
