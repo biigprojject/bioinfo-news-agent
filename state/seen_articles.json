@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-11-30",
-  "daily_post_count": 1,
+  "daily_post_count": 6,
   "seen": {
     "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai": {
       "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
@@ -430,6 +430,81 @@
     "https://phys.org/news/2026-11-bacterial-colonies-oxygen-scarce.html": {
       "title": "Bacterial colonies turn themselves inside out when oxygen is scarce",
       "ts": "2026-11-30T01:34:01.114046+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/42861495/": {
+      "title": "From Sequence to Structure: AlphaFold and the AI Revolution in Aquaculture Drug Discovery and Vaccine Design.",
+      "ts": "2026-11-30T01:38:49.503288+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/42968864/": {
+      "title": "Analysis and prediction of anti-Chandipura virus molecules as drug and vaccine candidates.",
+      "ts": "2026-11-30T01:38:49.503288+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVUZrNmx5cVlhZXZTS2VxeXd6NnE0Y25QZHBIQ2JXbGxOeTEtWTItTnpnMXVjVEFOQzhWOWlvblZxZWZETnFPVlk2NU1UVy1CSUFDUGJMS3dSbjlZUkNTbDZoZXU4R2xEQU8xTDhtVVlFa1pGMjNUX2tEN2JjbHBxeVJVVWZZeTBYdThlcnRhTDhuai1WOV9waklUYkRLR1VzZmwxaEZmSk4?oc=5": {
+      "title": "AI Mapping Advances mRNA Vaccine Design",
+      "ts": "2026-11-30T01:38:49.503288+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1POTdIM1g2VEJPUGZXTzhPLVVidEpqMmZzR0o4NTRTZUZfUUZqQW45SWRSdGdBaGJBanVMSXZKa3puVWlEd05pUTdGYTBzbWY1cktKR05GZW1WRmhUXzdR?oc=5": {
+      "title": "B-vac a robust software package for bacterial vaccine design",
+      "ts": "2026-11-30T01:38:49.503288+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iclZ0Y2s5LThsNElLbFdONmtUbmRqZXpWZmtPV3RYQXFBRWhMbXUxZkRRcnBDc3MzMlZCM0RxUzlDd3FGaDN2eXFaTmhVMVFJVHRpZFdleEc0QmRzTTA4?oc=5": {
+      "title": "Novel bioinformatics approaches to design epitope-based vaccine against HIV latency by inquiring CTL epitopes and built-in adjuvants",
+      "ts": "2026-11-30T01:38:49.503288+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wMGNDOGw4R2tKRjlTQjNVbHpNbHV5Y2s1T0FKenZ6REdOTHZKUHVZRWVoamtOc3lOd1gzekJfc3BMT3R6VUNUYlNKNF9SUlRRcTJQdUFFcGhleTB6aENV?oc=5": {
+      "title": "Computational identification of conserved dengue virus envelope protein epitopes for vaccine design and immunodiagnostic platform",
+      "ts": "2026-11-30T01:38:49.503288+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9reXpwTDNXaEJYQm5HMExDSUlMOGdtdkxpX2JiZlVPeWxLbGcwWWxtWkg3WExfbDFEQnhwMVF2dlVEN3g2ZzlHS1lGQzhmM1pVb0E0ZjQ4WnNla0pZRmg4?oc=5": {
+      "title": "Bioinformatics analysis to design a multi-epitope mRNA vaccine against S. agalactiae exploiting pathogenic proteins",
+      "ts": "2026-11-30T01:38:49.503288+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54dVlNemU2TzhGZjFQcGplc2JaV09VTi1zUmpnTUQxU3h2S3ZkQWU4TXRvWDdsLWR3VGc3R3ZidlRpVDJRWllNdWJOYWlOR1NIa2l6ZU1NcGUxMHNIVUIw?oc=5": {
+      "title": "Bioinformatics approach for structure modeling, vaccine design, and molecular docking of Brucella candidate proteins BvrR, OMP25, and OMP31",
+      "ts": "2026-11-30T01:38:49.503288+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1R05KamdBREhRM1NSMDhBNnFtWUN0YWpveFZaOEItVWNjbFByemNfQnZXWnNrVkpOS1luc1FsOWVYekhtZVNvOW5MXzQzQnkzMXFsR25iUkNuY0w2aVVv?oc=5": {
+      "title": "High-throughput in silico multi-epitope reverse vaccine design against hydatidosis",
+      "ts": "2026-11-30T01:38:49.503288+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92UDYzVmduWGJPVFJ4TFZWNmxMTXFOTWNSbnNsQktOcGI0SjItU1Z0VFRxUnJCMnlTZWlGNktZaFJ2eU5wSWJ3a2ZxdHJyb3Z4bjM4S2VUN3FIVkR0RkR3?oc=5": {
+      "title": "Multi-epitope vaccine design against human metapneumovirus via reverse vaccinology and molecular modelling",
+      "ts": "2026-11-30T01:38:49.503288+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFbG5FcnVQeEJvUTZ5S2puOTk2THBUWGw2QXZzemdEaWlOOVRkLU05YW54SVl2TDN0ZnBFUWg5eTdIRVozWTkwN0NscU42cW5RS1Y3U3hRNHd6MFQ3SXBj?oc=5": {
+      "title": "Novel In Silico mRNA vaccine design exploiting proteins of M. tuberculosis that modulates host immune responses by inducing epigenetic modifications",
+      "ts": "2026-11-30T01:38:49.503288+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94QndiZGhtSDZwcmJFbUtzcVk5elJmSjA3Qml2VVZqWk1nT0g4SGNSNDR6U0I4Vk4waU9HLXBOUUZTOWlNcHhMNjNJVHhWNW05WHEtMTZPQzdzXy1IdmNZ?oc=5": {
+      "title": "A multi-epitope vaccine designed against blood-stage of malaria: an immunoinformatic and structural approach",
+      "ts": "2026-11-30T01:38:49.503288+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oV2kyaTY2ZjZ3VFRLYm0tUUpoZW1HVDZQdktmcTdtYTlpdzEyMDIyX1ZzTFAwN2RPdzZSLXNYTk04Zk9oNzB1X1FxOGM4RjJFbjhtYUNGeDM4WGhfZjh3?oc=5": {
+      "title": "Bioinformatics analysis of the in silico engineered protein vaccine with and without Escherichia coli heat labile enterotoxin adjuvant on the model of Klebsiella pneumoniae",
+      "ts": "2026-11-30T01:38:49.503288+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3VHQ4RlFQWURGZjZMdGVMSkxqclNNMDJlVnNNSzhhcy1hQkVCczVZV2xEZEhpSFRaRm85S1NsS05FZzdDVVBfRVAzSmR4TjJiZEFJQjZOclFwTXltYzZF?oc=5": {
+      "title": "Reverse vaccinology-driven construction and bioinformatics validation of a multi-epitope vaccine against Brucella spp.",
+      "ts": "2026-11-30T01:38:49.503288+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuQTFzYzJ5bGhPcU9KaFZRNS0xNlhneEpwa0F3VUh0bnBrUkd4Z1N6LUZEc0UyMWszNk5IdXd1ZmZtR1FvcnhjbWkyT1hLMlM1SkY2cVpaX3B1VWpqN1dn?oc=5": {
+      "title": "Bioinformatics approach for the construction of multiple epitope vaccine against omicron variant of SARS-CoV-2",
+      "ts": "2026-11-30T01:38:49.503288+00:00",
       "status": "skipped"
     }
   }
