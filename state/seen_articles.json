@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-11-30",
-  "daily_post_count": 6,
+  "daily_post_count": 8,
   "seen": {
     "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai": {
       "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
@@ -505,6 +505,81 @@
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuQTFzYzJ5bGhPcU9KaFZRNS0xNlhneEpwa0F3VUh0bnBrUkd4Z1N6LUZEc0UyMWszNk5IdXd1ZmZtR1FvcnhjbWkyT1hLMlM1SkY2cVpaX3B1VWpqN1dn?oc=5": {
       "title": "Bioinformatics approach for the construction of multiple epitope vaccine against omicron variant of SARS-CoV-2",
       "ts": "2026-11-30T01:38:49.503288+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results": {
+      "title": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+      "ts": "2026-11-30T17:18:48.894905+00:00",
+      "status": "sent"
+    },
+    "https://www.genengnews.com/topics/cancer/points-of-attack-lilly-stipple-bio-launch-up-to-5-9b-cancer-collaboration-using-a-platform-that-imitates-art": {
+      "title": "Points of Attack: Lilly, Stipple Bio Launch Up-to-$5.9B Cancer Collaboration, Using a Platform That Imitates Art",
+      "ts": "2026-11-30T17:18:48.894905+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.27.769702v1": {
+      "title": "General-purpose LLMs outperform single-cell language models at cell type annotation when expected types are known",
+      "ts": "2026-11-30T17:18:48.894905+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.24.769037v1": {
+      "title": "FlexBench: In Silico and In Vitro Benchmarking of Structure-Based AI for Small Molecule Drug Design",
+      "ts": "2026-11-30T17:18:48.894905+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02861-y": {
+      "title": "Multiview learning of mutational patterns improves pancancer prediction of homologous recombination deficiency and platinum response",
+      "ts": "2026-11-30T17:18:48.894905+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSkphSHRVU3liQ3JCdkJFdGFtMHpTVVQ1TlhJUTRnQXB5d01LckNCbzY0RnJjY2p2QkQ1ZFRpZURJQWVoM3BNX2t1cy1NamtMQTVZV0Q2VGY1MFBMUy1XVE1yTER3VnV5OTRQSDYtRElQUWN0MHcyUFNBY3Vfak9SRkRYS2YzZ2Rnc2ZHWEtmMmNOc0pFTzU0N2ZGT2tpd0ZWcFU2WFJTLWdpRmtSa2t3QUd3?oc=5": {
+      "title": "AlphaFold-Designed Compound Activates Mutant Insulin Receptors",
+      "ts": "2026-11-30T17:18:48.894905+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.28.769850v1": {
+      "title": "Physics-Guided Generative Modeling Reveals that Steric Conflict Resolution Drives Ligand Specificity and Induced-Fit Adaptation",
+      "ts": "2026-11-30T17:18:48.894905+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02849-8": {
+      "title": "Multi-ancestry genome-wide association study of adolescent-onset depression",
+      "ts": "2026-11-30T17:18:48.894905+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43109737/": {
+      "title": "Learning spatially varying gene-enhancer interactions from spatial multi-modal data with SAVI.",
+      "ts": "2026-11-30T17:18:48.894905+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-03898-z": {
+      "title": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+      "ts": "2026-11-30T17:18:48.894905+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.29.770017v1": {
+      "title": "scPrior: a domain-specific prior boosts single-cell analysis from few labels across studies and species",
+      "ts": "2026-11-30T17:18:48.894905+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43109728/": {
+      "title": "Contrastive Dynamics-Guided 3D Molecular Generation for Structure-Based AI Drug Discovery.",
+      "ts": "2026-11-30T17:18:48.894905+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.24.769011v1": {
+      "title": "Default template search through the ColabFold server supplies OpenFold3 benchmark targets with their own structures: frequency and bounds on the accuracy effect",
+      "ts": "2026-11-30T17:18:48.894905+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.17.767355v1": {
+      "title": "Longitudinal network analysis links multi-omics data with clinical outcomes in Parkinsons disease",
+      "ts": "2026-11-30T17:18:48.894905+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43109754/": {
+      "title": "OvFilter: Unique k-mer guided overlap verification for long-read assembly in repetitive genomic regions.",
+      "ts": "2026-11-30T17:18:48.894905+00:00",
       "status": "skipped"
     }
   }
