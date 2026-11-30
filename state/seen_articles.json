@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-11-30",
-  "daily_post_count": 8,
+  "daily_date": "2026-12-01",
+  "daily_post_count": 5,
   "seen": {
     "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai": {
       "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
@@ -580,6 +580,76 @@
     "https://pubmed.ncbi.nlm.nih.gov/43109754/": {
       "title": "OvFilter: Unique k-mer guided overlap verification for long-read assembly in repetitive genomic regions.",
       "ts": "2026-11-30T17:18:48.894905+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc28xdm5zOXo5dHRhSUFuVlVLNkI5WEVHMk1BZzlxaG1TS2lhMXVMcFJwYmdkc24xbXo0bkg0MExpUk5KcGJCNXZQNERoQWZLb1BBWkxKUW5GTENQckExNnF1RktaRnRsRVJEb2dNVmlpME92LW9veE1fVDdRYlB1ZHdMMnhBWWNSMDVGMk00Nlg?oc=5": {
+      "title": "Competitions Give AI Drug Discovery a Reality Check",
+      "ts": "2026-11-30T21:12:56.006879+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/in-a-first-summit-says-ivonescimab-beat-keytruda-in-global-lung-cancer-trial": {
+      "title": "In a first, Summit says ivonescimab beat Keytruda in global lung cancer trial",
+      "ts": "2026-11-30T21:12:56.006879+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/candel-plunges-as-fda-flags-incomplete-data-for-prostate-cancer-drug": {
+      "title": "Candel plunges as FDA flags 'incomplete' data for prostate cancer drug",
+      "ts": "2026-11-30T21:12:56.006879+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMjJ0SW1QX2NXSmlCdzBJQVBWbUZiek9Gcnd6bzFjQnhtenRIYjJJVE5QeFB6UTl4T3pEdU5jQmVEdm9DS1NBcHNvQUc1Zm53Z083Y0Y5WTY0YTJaM1llbm94Q19jbVhuQlI1VHBOX3EybDRYVi03N1pYSVhuV0xjeFBGekJoZ2pNazZLY0pieDROVjRIbG55WmlGeFg?oc=5": {
+      "title": "New Group B Strep Vaccine Protects Against All Known Strains",
+      "ts": "2026-11-30T21:12:56.006879+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/china-cements-status-as-global-leader-in-clinical-trials": {
+      "title": "China cements status as global leader in clinical trials",
+      "ts": "2026-11-30T21:12:56.006879+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/zenas-reports-ph2-miss-in-lupus-touts-subgroup-results": {
+      "title": "Zenas reports Phase 2 miss in lupus, touts subgroup results",
+      "ts": "2026-11-30T21:12:56.006879+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/biogen-and-metis-lnp-deal-mixed-results-for-novartis-in-skin-disease": {
+      "title": "Biogen and METiS' LNP deal; Mixed results for Novartis in skin disease",
+      "ts": "2026-11-30T21:12:56.006879+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer": {
+      "title": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
+      "ts": "2026-11-30T21:12:56.006879+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRUIxRjBrTEt4VEdlUVRhTWxrbkxGMlRmY1RzTXdWckhnV09OZ1pwNnFhZjhCX0p5V1VQeGNuOHM4amNlWC1IbjlrdndoSXRfTjFDS3QwdXhCQzJkbGxjRmo1T1J0STNRNURwSGNtVURPVjdFTEJ0UWNkZk8wZXhQa0tjQnJ6RmQ2Y09vWDBwR1o4X2Z6RVE?oc=5": {
+      "title": "GSK subs in AZ vet to replace cancer chief heading to BioNTech",
+      "ts": "2026-11-30T21:12:56.006879+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust": {
+      "title": "STAT+: The U.S. wants faster clinical trials. But first, it needs more willing patients",
+      "ts": "2026-11-30T21:12:56.006879+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal": {
+      "title": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+      "ts": "2026-11-30T21:12:56.006879+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMFVXazhySXhTVHVsM3dsd2tUcENoRWF0cGRGYlFKM2EzTkg0SmYxSGZhMVdPbWZ0bVJISVpNU2VwRTd5WGNlQ3dJeXFDQS0tNk1qdUdPdkMtNEFkQ1RKaTlVdFEtdGRQN1drMXdGQjdUcWlFWkhCTzI2UVI1djhOT2VFN1BDQWlLR1dFWHBUMDJZQ09YNS1lTllBeS1UWkUzbWRYT2ZIYw?oc=5": {
+      "title": "FDA dims Candel’s hopes of prostate cancer drug approval, sinking stock",
+      "ts": "2026-11-30T21:12:56.006879+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/how-structure-therapeutics-plans-to-break-into-the-obesity-pill-market": {
+      "title": "How Structure Therapeutics plans to break into the obesity pill market",
+      "ts": "2026-11-30T21:12:56.006879+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise": {
+      "title": "STAT+: Particle accelerator sales on the rise",
+      "ts": "2026-11-30T21:12:56.006879+00:00",
       "status": "skipped"
     }
   }
