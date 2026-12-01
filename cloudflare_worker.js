@@ -31,7 +31,7 @@ export default {
       const data = await tgResp.json();
       const [moradiRef, cmdSync] = await Promise.all([
         loadMoradiVoiceRef(env),
-        registerTelegramCommands(env.TELEGRAM_BOT_TOKEN),
+        registerTelegramCommands(env.TELEGRAM_BOT_TOKEN, env),
       ]);
       return new Response(
         JSON.stringify(
@@ -99,19 +99,21 @@ export default {
       const allowedList = rawAllowed.split(",").map((s) => s.trim()).filter(Boolean);
       const text = rawMsgText;
 
-      // Owner-only /id helper
+      // Owner-only /id helper (sends group ID privately to owner's PV so config never leaks in group)
       if (/^\/id(@\w+)?$/i.test(text)) {
         if (!rawAllowed || rawAllowed === "*" || allowedList.includes(fromId) || allowedList.includes(chatId)) {
           const suggested = allowedList.includes(chatId)
             ? rawAllowed
             : [...new Set([...allowedList, chatId])].join(",");
-          await sendTelegram(
-            env.TELEGRAM_BOT_TOKEN,
-            chatId,
-            `🆔 آیدی این چت: <code>${chatId}</code>\n\nبرای فعال شدن ربات در این گروه، مقدار <b>ALLOWED_CHAT_ID</b> را در کلودفلر به این صورت بگذارید:\n<code>${escapeHtml(suggested)}</code>`,
-            null,
-            message.message_id
-          );
+          const idHtml = `🆔 آیدی این چت: <code>${chatId}</code>\n\nبرای فعال شدن ربات در این گروه، مقدار <b>ALLOWED_CHAT_ID</b> را در کلودفلر به این صورت بگذارید:\n<code>${escapeHtml(suggested)}</code>`;
+          let deliveredPrivately = false;
+          if (isGroup && fromId) {
+            const pvRes = await sendTelegram(env.TELEGRAM_BOT_TOKEN, fromId, idHtml);
+            if (pvRes?.ok) deliveredPrivately = true;
+          }
+          if (!deliveredPrivately && !isGroup) {
+            await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, idHtml, null, message.message_id);
+          }
         }
         return new Response("OK", { status: 200 });
       }
@@ -128,7 +130,7 @@ export default {
         const hasCmd = text.startsWith("/");
         const isReplyToBot = Boolean(message.reply_to_message?.from?.is_bot);
         const hasMention = (message.entities || []).some((e) => e.type === "mention");
-        const startsBotWord = /^(ربات|بات|بازی|سرگرمی|خبر|اخبار|خبرهای|امروز|آموزش|پست|ثبت\s*صدای|همفکر|همفکری|شورا|منو|دستورات|امکانات|راهنما)(?=\s|$|[!؟،.])/i.test(text);
+        const startsBotWord = /^(ربات|بات|بازی|سرگرمی|خبر|اخبار|خبرهای|امروز|آموزش|پست)(?=\s|$|[!؟،.])/i.test(text);
         if (!hasCmd && !isReplyToBot && !hasMention && !startsBotWord) {
           return new Response("OK", { status: 200 });
         }
@@ -187,7 +189,15 @@ export default {
         return new Response("OK", { status: 200 });
       }
 
-      // GitHub Actions live status diagnostic (/status)
+      // STRICT GROUP PRIVACY GUARD: Admin/internal commands, menus, AI status, & course/voice settings work ONLY in private chat (PV)
+      const isPrivateOnlyCmd =
+        /^\/(start|help|menu|commands|status|models|apinex|hamfekr|council|course|setcourse|clearcourse|setmoradi|setvoice|clearmoradi)(@\w+)?(?:\s|$)/i.test(text) ||
+        /^(منو|منوی\s*ربات|دستورات|لیست\s*دستورات|امکانات|راهنما|وضعیت|وضعیت\s*سرور|مدل[‌ ]?ها|لیست\s*مدل|وضعیت\s*مدل[‌ ]?ها|مدل[‌ ]?های\s*همفکر|حالت\s*همفکر\s*(?:روشن|خاموش|فعال|غیرفعال)|همفکر\s*(?:روشن|خاموش)|لیست\s*سرفصل|سرفصل[‌ ]?های\s*دوره|دوره[‌ ]?های\s*آکادمی|ثبت\s*صدای|نمونه\s*صدای)/i.test(cleanText);
+      if (isGroup && isPrivateOnlyCmd) {
+        return new Response("OK", { status: 200 });
+      }
+
+      // GitHub Actions live status diagnostic (/status) — PV only
       if (/^\/status(@\w+)?$/i.test(text) || /^(وضعیت|وضعیت سرور|چرا گیر کرد|تست سرور)[!؟.\s]*$/i.test(cleanText)) {
         await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
         const statusHtml = await checkGitHubActionsStatus(env);
@@ -421,17 +431,20 @@ export default {
         return new Response("OK", { status: 200 });
       }
 
-      // Advanced Interactive Menu & Help (/start, /help, /menu, /commands)
+      // Advanced Interactive Menu & Help (/start, /help, /menu, /commands) — PV ONLY
       if (
-        /^\/(start|help|menu|commands)(@\w+)?$/i.test(text) ||
-        /^(سلام|راهنما|منو|منوی\s*ربات|دستورات|لیست\s*دستورات|امکانات)[!؟.\s]*$/i.test(cleanText)
+        !isGroup &&
+        (
+          /^\/(start|help|menu|commands)(@\w+)?$/i.test(text) ||
+          /^(سلام|راهنما|منو|منوی\s*ربات|دستورات|لیست\s*دستورات|امکانات)[!؟.\s]*$/i.test(cleanText)
+        )
       ) {
         if (env.CHAT_MEMORY) {
           try {
-            const synced = await env.CHAT_MEMORY.get("tg:commands_v2_synced");
+            const synced = await env.CHAT_MEMORY.get("tg:commands_v3_pv_only");
             if (!synced) {
-              const syncRes = await registerTelegramCommands(env.TELEGRAM_BOT_TOKEN);
-              if (syncRes.ok) await env.CHAT_MEMORY.put("tg:commands_v2_synced", "1", { expirationTtl: 604800 });
+              const syncRes = await registerTelegramCommands(env.TELEGRAM_BOT_TOKEN, env);
+              if (syncRes.ok) await env.CHAT_MEMORY.put("tg:commands_v3_pv_only", "1", { expirationTtl: 604800 });
             }
           } catch (_) {}
         }
@@ -441,7 +454,7 @@ export default {
           chatId,
           menuPayload.html,
           menuPayload.replyMarkup,
-          isGroup ? message.message_id : null
+          null
         );
         return new Response("OK", { status: 200 });
       }
@@ -638,7 +651,7 @@ export default {
         // Case B: Other people's voice (or reference not set) — just transcribe normally like before!
         const langTag = res.language ? ` | 🌍 زبان: <b>${escapeHtml(res.language)}</b>` : "";
         const durTag = res.durationSec ? ` | ⏱ ${toPersianDigits(Math.round(res.durationSec))} ثانیه` : "";
-        const engTag = res.enginesUsed?.length ? `\n⚙️ موتور: <code>${escapeHtml(res.enginesUsed.join(" + "))}</code>` : "";
+        const engTag = !isGroup && res.enginesUsed?.length ? `\n⚙️ موتور: <code>${escapeHtml(res.enginesUsed.join(" + "))}</code>` : "";
         const headerHtml = `🎙 <b>رونوشت دقیق ویس</b>${langTag}${durTag}${engTag}\n\n`;
 
         await sendTelegram(
@@ -686,7 +699,7 @@ export default {
 
       const mem = await loadChatMemory(env, chatId);
       const naturalHamfekr = /(با\s*همفکری|همفکری\s*کن|همفکری\s*بگیر|شورای\s*همفکر|نظر\s*چند\s*(?:هوش|مدل)|چند\s*مدل\s*با\s*هم|مشورت\s*مدل)/i.test(rawReqText);
-      const useHamfekr = Boolean(forceHamfekrCmd || isPromptHamfekr || naturalHamfekr || mem.hamfekr_mode);
+      const useHamfekr = !isGroup && Boolean(forceHamfekrCmd || isPromptHamfekr || naturalHamfekr || mem.hamfekr_mode);
 
       // 0.35) Image OCR & Visual Content Analysis (reads Persian/English text inside photos, screenshots, slides & answers questions)
       const activeImage =
@@ -3055,7 +3068,7 @@ async function answerCallbackQuery(botToken, callbackQueryId, text = "", showAle
   } catch (_) {}
 }
 
-async function registerTelegramCommands(botToken) {
+async function registerTelegramCommands(botToken, env = null) {
   if (!botToken) return { ok: false, error: "Missing botToken" };
   const commands = [
     { command: "menu", description: "🎛 منوی پیشرفته و دکمه‌های انتخاب دستورات" },
@@ -3073,19 +3086,38 @@ async function registerTelegramCommands(botToken) {
     { command: "id", description: "🆔 دریافت آیدی عددی چت یا گروه برای دسترسی" },
   ];
   try {
-    const scopes = [undefined, { type: "all_group_chats" }];
+    // Clear commands from default & all groups so NO group or outside chat sees bot commands
+    for (const delScope of [undefined, { type: "all_group_chats" }, { type: "all_private_chats" }]) {
+      const delBody = delScope ? { scope: delScope } : {};
+      await fetch(`https://api.telegram.org/bot${botToken}/deleteMyCommands`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(delBody),
+      }).catch(() => null);
+    }
+
+    // Register commands ONLY for owner's private chat ID(s) in ALLOWED_CHAT_ID (positive numeric IDs), or all_private_chats fallback
+    const rawAllowed = String(env?.ALLOWED_CHAT_ID || "").trim();
+    const privateIds = rawAllowed
+      .split(",")
+      .map((s) => s.trim())
+      .filter((s) => /^\d+$/.test(s));
+
+    const targetScopes = privateIds.length
+      ? privateIds.map((id) => ({ type: "chat", chat_id: Number(id) }))
+      : [{ type: "all_private_chats" }];
+
     let lastOk = false;
-    for (const scope of scopes) {
-      const body = scope ? { commands, scope } : { commands };
+    for (const scope of targetScopes) {
       const r = await fetch(`https://api.telegram.org/bot${botToken}/setMyCommands`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(body),
+        body: JSON.stringify({ commands, scope }),
       });
       const d = await r.json().catch(() => null);
       if (d?.ok) lastOk = true;
     }
-    return { ok: lastOk };
+    return { ok: lastOk, scopes: targetScopes.length };
   } catch (e) {
     return { ok: false, error: e?.message || "err" };
   }
@@ -3195,6 +3227,11 @@ async function handleCallbackQuery(env, cb, gameUrl) {
     return;
   }
 
+  if (isGroup) {
+    await answerCallbackQuery(botToken, cbId, "🔒 این پنل و دستورات فقط در چت خصوصی مدیر فعال است.", true);
+    return;
+  }
+
   const data = String(cb.data || "");
   const gameMarkup = {
     inline_keyboard: [
@@ -3278,7 +3315,7 @@ async function handleCallbackQuery(env, cb, gameUrl) {
   }
 
   if (data === "cb:sync_commands") {
-    const res = await registerTelegramCommands(botToken);
+    const res = await registerTelegramCommands(botToken, env);
     await answerCallbackQuery(
       botToken,
       cbId,
