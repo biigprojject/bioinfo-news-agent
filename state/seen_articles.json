@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-01",
-  "daily_post_count": 18,
+  "daily_post_count": 19,
   "seen": {
     "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai": {
       "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
@@ -840,6 +840,66 @@
     "https://doi.org/10.7717/peerj.21968": {
       "title": "Interactive effects of planting density and fertilization rate on growth, development, photosynthetic characteristics, yield, and quality of summer soybean in the Huang-Huai-Hai region",
       "ts": "2026-12-01T10:29:47.573936+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZzVNbWNxanlWYnppN1kyVnRoMkFfQnpHcjA3UVRQQlBURS11Q1EtREo3V2ktbV9GdDVjdHc5bEI1ZF9QNDFDUlBMdGFvTkJZRmowYXFrcGtFX0tPX25yWnhHVVJfM3VoYlRGcGZQcWlZUHRiWXJFckhHaVBXbDRrVHJadWs2X3pOaFBObTgyS3FEZTkxSmhBeC1zS1A?oc=5": {
+      "title": "Scientists create hybrid animal cells that gains energy from sunlight",
+      "ts": "2026-12-01T10:37:31.817099+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03bkhHU2VfUHNuRi1sYlRxbXhySDZYZmlBeGN4ak9iMjY4N0M1YjBZQUE5R3oyVG9nbE9xTkNjLVVEUHctOTFITU9WSVpZU2xha2RsZkdxMlVYcXJ1WUQ4?oc=5": {
+      "title": "Japanese researchers report world’s first plant–animal hybrid cells",
+      "ts": "2026-12-01T10:37:31.817099+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDltem4tcVVubGZrQkk0Sk1DdmdFV2FQSnlGbEdDRG84Nzl6ZUZLR3BGNzBqSTFqUVowa0N0ejM2ZjVtd1ZCTXpoWFd6V2t6RTBJQ083VzQ2cl9CZ3lPWjk5dDhGNkZEU3lTWV9HS2FRWGQ2V2h2bENUZjdtUldoZkZZdlBNSXNTcnNfcmtOZGJzU0N0X3hoNEdKdzZaaGNjV0I1ZE13ZjI0NGFtdDNpVzk5UWxsX01ocHh2UQ?oc=5": {
+      "title": "Photosynthesis In Animal Cells Achieved For The First Time Using Implanted Chloroplasts",
+      "ts": "2026-12-01T10:37:31.817099+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYzQ1QnF3OHNEXzNpbUtKWTBaWTNNcXYwV1duZWhlU3AyaVVQSzZpQlJhSzJIWV9XNUhya0Q0bUZOSFhXUncxblpPMThRX0dJV0xsdTZLRUtGMDRxam4wLWloMDVKMDM0RGZVeWlTWDBFV2RVT0ZFc0thVkcwX0NGcTBzNFhzeHBZQWNsemF5TTlXZEdtODBMRXRWV3ZWWXhicWUtLUpHQVY5VlJVR2wyOVN5aVZMbC05M3dUZ1g5QmJTLXl4SXlBZUZBUjB4RVB4cVJSRkF4cGlZSzZvM2fSAeMBQVVfeXFMT0NQSkFXbm1McHB6NjRoSkdvdW1tc0thcDNXTy1GN1JRbjd2UFNSZko4bjJPZkFUcFEzMXNXczZoZU0ybW9rNGNvOEpaWV9WMXl0V1d0V1I4NDIyZjg0THpWWlZrMlhnbnEzS2V5UW9tZlYtWWRHbXZhNS1UbDZiV0ZBVXB1dVliYXV6TE1RY3NLYm5VQ3lWeUgzSVJUOF9lWlYzS2xhTTQxcDZiRW45UlhFckUwRnVNM1F3SXQxVVlKNHA5YlZlOFhBMXlVU19FTkRxMm5GVkZLYThWR2ZCak91N3c?oc=5": {
+      "title": "Are animal cells capable of photosynthesis? This is what experts say",
+      "ts": "2026-12-01T10:37:31.817099+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcWl2U0NlU1J5czBkSmNjRWkzNE1NTjVyT3pfaFlucFpxeGJOYk9Da0N3bmxxRVVlcl9Fb2RyTUF5Y014Z1RuSTlLdmdacVoyOFJKQ0MzUFdBTFIwWGEtY2N0bV90RFRSQTg4bUZSd0FsTjhacXdTUlV4Y2RPVC1QS2d0UEM0LUo3Rm9wZXRpSVJtSFROY3BsakNPdGpuRDhndlg1WFZkR1l6Ykc1?oc=5": {
+      "title": "Researchers Give Animal Cells the Ability to Photosynthesize for the First Time",
+      "ts": "2026-12-01T10:37:31.817099+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVllubjdaYzVDd0xDN05MZGVtRlA4WXp5TVZQNTg1XzlURl9UMllBSThqS1FOa2VCSzRJZm1WWDhHR1JHYXNXMFZaLUhWSnZ6Vk1IbzhsNzNqSUNYaXJneGQtazZYZFkwa0VGQ0oxQUpzS2lzRlU1cl9pWDI5aGtzcVJ6Ylo?oc=5": {
+      "title": "Whoa, Scientists Made Animal Cells Do Photosynthesis",
+      "ts": "2026-12-01T10:37:31.817099+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/30166209/": {
+      "title": "Intelligent Image-Activated Cell Sorting.",
+      "ts": "2026-12-01T10:37:31.817099+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/19439085/": {
+      "title": "A single origin of the photosynthetic organelle in different Paulinella lineages.",
+      "ts": "2026-12-01T10:37:31.817099+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhRG1TVWV5VnlvVlVId29YOEUwZzZzSGJCblpfVDR4NnUtVTdxaEtPT0lHd2ZhZHpZUHk5endRbThrZDg1UElYNHlJS19zRTgwa0FwYjhZMlI0Q3RzRHhGMjZmYzJfT3VP?oc=5": {
+      "title": "Solar-powered animal cells | The University of Tokyo",
+      "ts": "2026-12-01T10:37:31.817099+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOalcyNk5CbjJhd2lUNjg5NEdLb0lCbnVBckUtRkNlTGhLalo1WThEYzk1Y2daaXZOYzZ6dkRWbHh1UVVjR2NDNHpXUVRWZkxFYTJuS1N1MzZRR1ZWTzY1RnQ3U19XRUxkQWl3YzJGLV9OUWU5cDJ5QzNHenVYa0xTb0NhSHNveTZDSFhuVm1QLWNCd01tU3d6VU96Y21BckFkSHppbWozM0s3M1NfaHdkcG53?oc=5": {
+      "title": "Breakthrough as scientists make animal cells photosynthesize",
+      "ts": "2026-12-01T10:37:31.817099+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMirgJBVV95cUxPOWd0NUVNWHhDeUdkQVB0dXdfcnlrMEhsYWdBdkNaOEhGLXE1RXhrdk0yWmR0TFJXX2M4UG9CM3lmUFRkX0tPSjJmb1BWZjhWQjlNM19EUTRRbDU4VXNIWlJwOVNYeU41elJFNXEtZVpsU3JvSV9HdEh6Q2xFbktwQWFtWDZqT2dOa2VtV2hxZzVkT3FOQzBNcVFtdXp3VGxnRHVNYnE0RTFLZzBaRm5yUk1zWjM3UklOMllER3drMDFuSWxWWWtZR29wRG14aFd3N3VGblJYV0RkR0FmbGc2ellIQ0hLTFUtSU84MlBoU3plT3JHWmtQT2VkajFsLTNsMG1WY2Y0RVJSaGdkeUQ0MkhUcF91dnRkbEMzS1pLWkxnM3RXT3dkRXZ3UE4zZ9IBswJBVV95cUxOSkhQYWpmZ0NVRW51eWJsaWh1cFFISzRvaHZ5MXlPWW5wdDVzYW81RG1aTjZ6bWRTU1JCSF9aRVp2dVQ5UUhlNlozb2FBZ0pSM21DbXk1a0NUVXBHZlhrSW44cXFTaTAyXzNmWjZQcjVoSXhnZjhIVWoza0h1V1UtSUdGUVVHN0VHdG1saEtsSTB1bWFXeXdSRjdCNkhINmEyNnVteXNCVlpIdi1HVGRPellmaDJfN1VoR3ZDVW1Ld2JXWnNUamdacG53M3dIc1BKMHBES3ZqcEFXTkhzYkphWFFidW9OSUFXOHlsMmIxU285TFRncFZZNzRVczFWbFhQWGctRGlSd3JKenM4YU1MRVNWQ0hNal91bmF6eWh2S3NuTVdSazc2TmExaXktN051dzVN?oc=5": {
+      "title": "Could animals one day photosynthesize? Japanese scientists fuse hamster and algae DNA to create ‘planimals",
+      "ts": "2026-12-01T10:37:31.817099+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.1186/s13104-026-08151-4": {
+      "title": "A potential stress-severity threshold for the decline in leaf proline during soybean drought recovery",
+      "ts": "2026-12-01T10:37:31.817099+00:00",
       "status": "skipped"
     }
   }
