@@ -1,5 +1,5 @@
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const gameUrl = `${url.origin}/game`;
 
@@ -36,6 +36,8 @@ export default {
             webhookUrl,
             gameUrl,
             gemini_keys_configured: getGeminiKeys(env).length,
+            apinex_configured: getApinexKeys(env).length > 0,
+            apinex_keys_count: getApinexKeys(env).length,
             groq_configured: Boolean(env.GROQ_API_KEY),
             workers_ai_bound: Boolean(env.AI),
             kv_memory_bound: Boolean(env.CHAT_MEMORY),
@@ -47,6 +49,14 @@ export default {
         ),
         { headers: { "Content-Type": "application/json; charset=utf-8" } }
       );
+    }
+
+    // 1.5) Non-destructive Webhook diagnostic route
+    if (request.method === "GET" && url.pathname === "/webhookinfo") {
+      if (!env.TELEGRAM_BOT_TOKEN) return new Response("Missing TELEGRAM_BOT_TOKEN", { status: 500 });
+      const infoResp = await fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/getWebhookInfo`);
+      const info = await infoResp.json();
+      return new Response(JSON.stringify(info, null, 2), { headers: { "Content-Type": "application/json; charset=utf-8" } });
     }
 
     if (request.method === "GET") {
@@ -62,13 +72,15 @@ export default {
       const update = await request.json();
       const message = update.message || update.edited_message;
       const incomingAudio = extractAudioInfo(message);
+      const incomingImage = extractImageInfo(message);
+      const fwdInfo = extractForwardInfo(message);
       const docName = String(message?.document?.file_name || "").toLowerCase();
       const incomingJsonDoc =
         message?.document?.file_id && (docName.endsWith(".json") || String(message?.document?.mime_type || "").includes("json"))
           ? message.document
           : null;
       const rawMsgText = (message?.text || message?.caption || "").trim();
-      if (!message || (!rawMsgText && !incomingAudio && !incomingJsonDoc)) {
+      if (!message || (!rawMsgText && !incomingAudio && !incomingImage && !incomingJsonDoc)) {
         return new Response("OK", { status: 200 });
       }
 
@@ -103,12 +115,12 @@ export default {
         return new Response("OK", { status: 200 });
       }
 
-      // Group gating: respond automatically to voice/audio (to detect Mr. Moradi or transcribe) OR when commanded, replied to bot, mentioned, or triggered
-      if (isGroup && !incomingAudio) {
+      // Group gating: respond automatically to voice/audio, images, OR forwarded channel posts OR when commanded, replied to bot, mentioned, or triggered
+      if (isGroup && !incomingAudio && !incomingImage && !fwdInfo?.isChannel) {
         const hasCmd = text.startsWith("/");
         const isReplyToBot = Boolean(message.reply_to_message?.from?.is_bot);
         const hasMention = (message.entities || []).some((e) => e.type === "mention");
-        const startsBotWord = /^(ربات|بات|بازی|سرگرمی|خبر|اخبار|خبرهای|امروز|آموزش|پست|ثبت\s*صدای)(?=\s|$|[!؟،.])/i.test(text);
+        const startsBotWord = /^(ربات|بات|بازی|سرگرمی|خبر|اخبار|خبرهای|امروز|آموزش|پست|ثبت\s*صدای|همفکر|همفکری|شورا)(?=\s|$|[!؟،.])/i.test(text);
         if (!hasCmd && !isReplyToBot && !hasMention && !startsBotWord) {
           return new Response("OK", { status: 200 });
         }
@@ -124,10 +136,11 @@ export default {
 
       const forceNews = /^\/(news|خبر)(?=\s|$)/i.test(text);
       const forceEdu = /^\/(edu|آموزش)(?=\s|$)/i.test(text);
+      const forceHamfekrCmd = /^\/(hamfekr|council|همفکر)(?=\s|$)/i.test(text);
 
       const cleanText = text
         .replace(/@[A-Za-z0-9_]+/g, "")
-        .replace(/^\/(news|edu|ask|خبر|آموزش|new|reset)(?=\s|$)/i, "")
+        .replace(/^\/(news|edu|ask|hamfekr|council|خبر|آموزش|همفکر|new|reset)(?=\s|$)/i, "")
         .replace(/^(ربات|بات)(?=\s|$)\s*/i, "")
         .trim();
 
@@ -171,6 +184,50 @@ export default {
         await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
         const statusHtml = await checkGitHubActionsStatus(env);
         await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, statusHtml, null, isGroup ? message.message_id : null);
+        return new Response("OK", { status: 200 });
+      }
+
+      // APInex & Co-Thinker AI Roster Status (/models, /apinex)
+      if (/^\/(models|apinex)(@\w+)?$/i.test(text) || /^(مدل[‌ ]?ها|لیست\s*مدل|وضعیت\s*مدل[‌ ]?ها|مدل[‌ ]?های\s*همفکر)[!؟.\s]*$/i.test(cleanText)) {
+        await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
+        const rosterHtml = await checkApinexStatusHtml(env, chatId);
+        await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, rosterHtml, null, isGroup ? message.message_id : null);
+        return new Response("OK", { status: 200 });
+      }
+
+      // Co-Thinker Council Toggle (/hamfekr on|off|status)
+      if (
+        (forceHamfekrCmd && /^(on|off|روشن|خاموش|فعال|غیرفعال)?$/i.test(cleanText) && !message.reply_to_message) ||
+        /^(حالت\s*همفکر\s*(?:روشن|خاموش|فعال|غیرفعال)|همفکر\s*(?:روشن|خاموش))[!؟.\s]*$/i.test(cleanText)
+      ) {
+        const memCur = await loadChatMemory(env, chatId);
+        const turnOn = /(on|روشن|فعال)/i.test(cleanText) && !/(off|خاموش|غیرفعال)/i.test(cleanText);
+        const turnOff = /(off|خاموش|غیرفعال)/i.test(cleanText);
+        if (turnOn || turnOff) {
+          await saveChatMemory(env, chatId, memCur.history, memCur.last_draft, turnOn);
+          await sendTelegram(
+            env.TELEGRAM_BOT_TOKEN,
+            chatId,
+            turnOn
+              ? "🤝 <b>حالت «شورای همفکر چندمدله» برای این چت روشن شد!</b>\n\nاز این لحظه هر پیام، سؤال، عکس یا بسته فورواردشده بفرستی، چند هوش مصنوعی (Gemini 4 + DeepSeek V4.1 + GPT 6 + جمع‌بندی Claude 4.6) هم‌زمان با هم همفکری می‌کنند و پخته‌ترین جواب واحد را می‌دهند.\n\n• برای برگشت به حالت سریع: <code>/hamfekr off</code>"
+              : "⚡ <b>حالت همفکری دائمی خاموش شد</b> (حالت سریع با چرخش خودکار روی APInex + Gemini فعال است).\n\nهر وقت برای یک موضوع خاص همفکری چندمدله خواستی، کافی است اول پیام بنویسی <code>/hamfekr</code> یا بگویی «با همفکری ...».",
+            null,
+            isGroup ? message.message_id : null
+          );
+          return new Response("OK", { status: 200 });
+        }
+        const curState = memCur.hamfekr_mode ? "🟢 <b>روشن (همیشه شورای چندمدله)</b>" : "⚪️ <b>خاموش (حالت سریع + همفکری درخواستی)</b>";
+        await sendTelegram(
+          env.TELEGRAM_BOT_TOKEN,
+          chatId,
+          `🤝 <b>شورای همفکر چندمدله (APInex + Gemini)</b>\nوضعیت فعلی این چت: ${curState}\n\n` +
+            "• <code>/hamfekr on</code> — روشن کردن همفکری دائمی برای همه پیام‌ها\n" +
+            "• <code>/hamfekr off</code> — برگشت به حالت سریع تک‌مدل\n" +
+            "• <code>/hamfekr سؤالت...</code> (یا ریپلای روی پیام) — همفکری فوری روی همان مورد\n" +
+            "• <code>/models</code> — مشاهده مدل‌های رایگان فعال APInex",
+          null,
+          isGroup ? message.message_id : null
+        );
         return new Response("OK", { status: 200 });
       }
 
@@ -363,11 +420,20 @@ export default {
           "💬 <b>گفت‌وگو و ساخت محتوای آموزشی (فوری در ۲ ثانیه):</b>\n" +
           "همین‌جا راحت با من صحبت کن، ایده بخواه، اصلاح بده («کوتاه‌ترش کن»، «این تیکه رو بازتر بگو»، «کپشن اینستا بده»، «منابع گیت‌هابشو بده»، «با امضا نهاییش کن»).\n" +
           "• برای شروع بحث تازه: <code>/new</code> یا <b>موضوع جدید</b>\n\n" +
+          "🤝 <b>شورای همفکر چندمدله (Gemini + DeepSeek + GPT + Claude):</b>\n" +
+          "برای اینکه چند هوش مصنوعی با هم همفکری کنند و پخته‌ترین جواب را بدهند:\n" +
+          "• دستور یک‌باره: <code>/hamfekr سؤالت...</code> (یا داخل متن بنویس «با همفکری ...»)\n" +
+          "• روشن/خاموش کردن دائمی: <code>/hamfekr on</code> | <code>/hamfekr off</code>\n" +
+          "• وضعیت و لیست مدل‌های رایگان APInex: <code>/models</code>\n\n" +
           "🎓 <b>آشنایی کامل با دوره‌ها و اساتید آکادمی:</b>\n" +
           "کل سرفصل‌ها، ساعات، ابزارها و اساتید طرح ملی بیوانفورماتیک را بلدم! کافی بگی: «طبق سرفصل Bulk RNA-Seq دوره خودمون یه پست بساز» یا «ترکیبی از دوره ما و منابع گیت‌هاب بنویس».\n" +
           "• مشاهده فهرست کل سرفصل‌ها: <code>/course</code> | افزودن اطلاعات جدید دوره: <code>/setcourse</code>\n\n" +
           "🎙 <b>تبدیل ویس + تشخیص خودکار صدای آقای مرادی:</b>\n" +
           "هر ویس یا فایل صوتی بفرستی دقیق تایپ می‌کنم. با دستور <code>/setmoradi</code> (ریپلای روی یک ویس نمونه) صدای آقای مرادی را ثبت کن تا از آن به بعد در پی‌وی و گروه خودکار شناسایی شود و دستورات داخل ویس را بی‌وقفه اجرا کنم!\n\n" +
+          "🖼 <b>خواندن دقیق متن عکس‌ها و اسکرین‌شات‌ها (OCR):</b>\n" +
+          "هر عکس، اسلاید، صفحه جزوه یا اسکرین‌شاتی بفرستی (با یا بدون سؤال)، تمام متن فارسی/انگلیسی داخلش را دقیق می‌خوانم و تحلیل می‌کنم.\n\n" +
+          "📥 <b>تحلیل یکپارچه پیام‌های فورواردشده:</b>\n" +
+          "حتی ۱۵+ پیام طولانی را هم‌زمان از کانال‌ها فوروارد کن تا همه را با هم تحلیل و جمع‌بندی کنم.\n\n" +
           "📰 <b>اخبار علمی زنده (رصد ۴۰ پایگاه + طراحی تصویر اختصاصی خبر):</b>\n" +
           "بگو: <b>۵ خبر از بیوانفورماتیک بفرست</b> یا <b>/news پاروویروس</b>\n\n" +
           "🧠 بازی فکری: <code>/game</code> | 📡 وضعیت سرور: <code>/status</code>";
@@ -380,8 +446,9 @@ export default {
       // Inspect reply_to_message (ignoring status/help messages)
       const replyMsg = message.reply_to_message;
       const replyAudio = extractAudioInfo(replyMsg);
+      const replyImage = extractImageInfo(replyMsg);
       const replyRawText = (replyMsg?.text || replyMsg?.caption || "").trim();
-      const isStatusOrHelp = /^(⏳|✅|🎓 درخواست|📰 درخواست|👋 سلام|🧠|🤖 برای خبر|✨ گفت‌وگو|⛔|🎙 رونوشت)/.test(replyRawText);
+      const isStatusOrHelp = /^(⏳|✅|🎓 درخواست|📰 درخواست|👋 سلام|🧠|🤖 برای خبر|✨ گفت‌وگو|⛔|🎙 رونوشت|📥|🖼)/.test(replyRawText);
       const isContentReply = Boolean(replyRawText && replyRawText.length >= 25 && !isStatusOrHelp);
 
       // 0.3) Triple-Engine Voice Transcription + Optional Moradi Speaker Recognition
@@ -599,6 +666,126 @@ export default {
       }
 
       const mem = await loadChatMemory(env, chatId);
+      const naturalHamfekr = /(با\s*همفکری|همفکری\s*کن|همفکری\s*بگیر|شورای\s*همفکر|نظر\s*چند\s*(?:هوش|مدل)|چند\s*مدل\s*با\s*هم|مشورت\s*مدل)/i.test(rawReqText);
+      const useHamfekr = Boolean(forceHamfekrCmd || naturalHamfekr || mem.hamfekr_mode);
+
+      // 0.35) Image OCR & Visual Content Analysis (reads Persian/English text inside photos, screenshots, slides & answers questions)
+      const activeImage =
+        incomingImage ||
+        (replyImage && /(بخون|بخوان|متن|تشخیص|چیه|چیست|توضیح|تحلیل|ترجمه|تایپ|خلاصه|بنویس|عکس|تصویر|اسکرین|ocr|read)/i.test(rawReqText)
+          ? replyImage
+          : null);
+      if (activeImage) {
+        await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
+        const kbImg = await fetchAcademyCourses(env);
+        const imgRes = await analyzeImageContent(env, activeImage, rawReqText, mem.history, kbImg, useHamfekr);
+        if (!imgRes.ok) {
+          await sendTelegram(
+            env.TELEGRAM_BOT_TOKEN,
+            chatId,
+            `⚠️ خطا در خواندن تصویر:\n<code>${escapeHtml(imgRes.error || "خطای نامشخص")}</code>`,
+            null,
+            isGroup ? message.message_id : null
+          );
+          return new Response("OK", { status: 200 });
+        }
+        await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, imgRes.text, null, isGroup ? message.message_id : null);
+        const updatedImgHist = [
+          ...mem.history,
+          { role: "user", text: `[تصویر ارسالی کاربر${rawReqText ? ` با پیام: ${rawReqText}` : ""}]` },
+          { role: "model", text: imgRes.text.slice(0, 3500) },
+        ].slice(-14);
+        await saveChatMemory(env, chatId, updatedImgHist, imgRes.text, mem.hamfekr_mode);
+        return new Response("OK", { status: 200 });
+      }
+
+      // 0.4) Forwarded Channel / Long-Batch Collector & Deep Unified Analyzer (handles 1 to 15+ simultaneous forwarded messages!)
+      if (fwdInfo && !incomingAudio && !incomingJsonDoc && rawMsgText && !text.startsWith("/")) {
+        if (!env.CHAT_MEMORY) {
+          await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
+          const kbCourses = await fetchAcademyCourses(env);
+          const singleOut = await runForwardedBatchAnalysis({
+            env,
+            items: [{ msgId: message.message_id, source: fwdInfo.sourceTitle, text: rawMsgText.slice(0, 6000) }],
+            userInstruction: "",
+            history: mem.history,
+            kb: kbCourses,
+          });
+          await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, singleOut, null, isGroup ? message.message_id : null);
+          return new Response("OK", { status: 200 });
+        }
+
+        const itemTs = Date.now();
+        const paddedId = String(message.message_id || itemTs).padStart(12, "0");
+        const nonce = `${message.message_id}-${itemTs}-${Math.random().toString(36).slice(2, 7)}`;
+        await env.CHAT_MEMORY.put(
+          `fwd_item:${chatId}:${paddedId}`,
+          JSON.stringify({
+            msgId: Number(message.message_id) || itemTs,
+            source: fwdInfo.sourceTitle,
+            text: rawMsgText.slice(0, 4500),
+            ts: itemTs,
+          }),
+          { expirationTtl: 1800 }
+        );
+        await env.CHAT_MEMORY.put(
+          `fwd_last:${chatId}`,
+          JSON.stringify({ nonce, msgId: Number(message.message_id) || itemTs, ts: itemTs }),
+          { expirationTtl: 1800 }
+        );
+
+        const settleAndAnalyze = async () => {
+          await new Promise((r) => setTimeout(r, 5500));
+          let latestRaw = null;
+          try {
+            latestRaw = await env.CHAT_MEMORY.get(`fwd_last:${chatId}`);
+          } catch (_) {}
+          let latestObj = null;
+          try { latestObj = latestRaw ? JSON.parse(latestRaw) : null; } catch (_) {}
+          if (!latestObj || latestObj.nonce !== nonce) {
+            return; // Either another forwarded message arrived after me OR user sent a direct instruction
+          }
+          const items = await collectPendingForwardItems(env, chatId);
+          if (!items.length) return;
+          await env.CHAT_MEMORY.put(`fwd_cleared_at:${chatId}`, String(Date.now()), { expirationTtl: 3600 });
+
+          await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
+          await sendTelegram(
+            env.TELEGRAM_BOT_TOKEN,
+            chatId,
+            `📥 <b>${toPersianDigits(items.length)} پیام فورواردشده</b> کامل دریافت شد؛ در حال مطالعه و تحلیل یکپارچه همه موارد...`,
+            null,
+            isGroup ? message.message_id : null
+          );
+          const kbCourses = await fetchAcademyCourses(env);
+          const analysisOut = await runForwardedBatchAnalysis({
+            env,
+            items,
+            userInstruction: "",
+            history: mem.history,
+            kb: kbCourses,
+            useHamfekr,
+          });
+          await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, analysisOut, null, isGroup ? message.message_id : null);
+
+          const digestSummary = items
+            .map((it, idx) => `[پست ${idx + 1} از ${it.source}]: ${it.text.slice(0, 320)}`)
+            .join("\n");
+          const nextHistory = [
+            ...mem.history,
+            { role: "user", text: `[مجموعه ${items.length} پیام فورواردشده از کانال/منابع]:\n${digestSummary.slice(0, 3500)}` },
+            { role: "model", text: analysisOut.slice(0, 3500) },
+          ].slice(-14);
+          await saveChatMemory(env, chatId, nextHistory, analysisOut, mem.hamfekr_mode);
+        };
+
+        if (ctx && typeof ctx.waitUntil === "function") {
+          ctx.waitUntil(settleAndAnalyze());
+        } else {
+          await settleAndAnalyze();
+        }
+        return new Response("OK", { status: 200 });
+      }
 
       // 1) Decide if this goes to GitHub Actions (ONLY News requests — News has image generation)
       const isNewsRequest = !forceEdu && isExplicitNewsIntent(text, rawReqText, forceNews, isContentReply);
@@ -636,8 +823,48 @@ export default {
         return new Response("OK", { status: 200 });
       }
 
-      // 2) Instant 2-Second Conversational Collaborator (Chat + Drafting + Editing + Course/Library Sources)
+      // 2) Instant 2-Second Conversational Collaborator (also consumes any pending forwarded batch immediately if user sent an explicit instruction right after forwarding!)
       await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
+      if (env.CHAT_MEMORY) {
+        try {
+          await env.CHAT_MEMORY.put(
+            `fwd_last:${chatId}`,
+            JSON.stringify({ nonce: `user-override-${Date.now()}`, msgId: Number(message.message_id) || 0, ts: Date.now() }),
+            { expirationTtl: 1800 }
+          );
+        } catch (_) {}
+      }
+      const pendingForwardedItems = env.CHAT_MEMORY ? await collectPendingForwardItems(env, chatId) : [];
+      if (pendingForwardedItems.length > 0 && env.CHAT_MEMORY) {
+        await env.CHAT_MEMORY.put(`fwd_cleared_at:${chatId}`, String(Date.now()), { expirationTtl: 3600 });
+        await sendTelegram(
+          env.TELEGRAM_BOT_TOKEN,
+          chatId,
+          `📥 <b>${toPersianDigits(pendingForwardedItems.length)} پیام فورواردشده</b> دریافت شد؛ در حال بررسی کامل بر اساس دستور شما...`,
+          null,
+          isGroup ? message.message_id : null
+        );
+        const kbCourses = await fetchAcademyCourses(env);
+        const batchReplyOut = await runForwardedBatchAnalysis({
+          env,
+          items: pendingForwardedItems,
+          userInstruction: rawReqText,
+          history: mem.history,
+          kb: kbCourses,
+          useHamfekr,
+        });
+        await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, batchReplyOut, null, isGroup ? message.message_id : null);
+        const digestSummary = pendingForwardedItems
+          .map((it, idx) => `[پست ${idx + 1} از ${it.source}]: ${it.text.slice(0, 320)}`)
+          .join("\n");
+        const nextHistory = [
+          ...mem.history,
+          { role: "user", text: `[مجموعه ${pendingForwardedItems.length} پیام فورواردشده]:\n${digestSummary.slice(0, 3000)}\n\n[دستور کاربر]: ${rawReqText}` },
+          { role: "model", text: batchReplyOut.slice(0, 3500) },
+        ].slice(-14);
+        await saveChatMemory(env, chatId, nextHistory, batchReplyOut, mem.hamfekr_mode);
+        return new Response("OK", { status: 200 });
+      }
       const contextSeed = isContentReply ? replyRawText.slice(0, 400) : (mem.last_draft || "").slice(0, 350);
 
       const [kbCourses, libCourses] = await Promise.all([
@@ -654,14 +881,20 @@ export default {
         lib: libCourses,
       });
 
+      const effectiveCollabText =
+        forceHamfekrCmd && !cleanText && isContentReply
+          ? "با همفکری چند هوش مصنوعی این پیام را بررسی، نقد و بهترین نسخه یا تحلیل ممکن را آماده کن."
+          : rawReqText;
+
       const replyTextOut = await runConversationalCollab({
         env,
-        userText: rawReqText,
+        userText: effectiveCollabText,
         history: mem.history,
         repliedMessage: isContentReply ? replyRawText.slice(0, 3500) : "",
         matchedRepos: resolvedKnowledge.matchedRepos,
         matchedCourseContext: resolvedKnowledge.courseContext,
         knowledgeModeTag: resolvedKnowledge.modeTag,
+        useHamfekr,
       });
 
       await sendTelegram(
@@ -674,15 +907,15 @@ export default {
 
       // Persist conversation memory in Cloudflare KV
       const userEntryText = isContentReply
-        ? `[در پاسخ به پیام: ${replyRawText.slice(0, 500)}]\n${rawReqText}`
-        : rawReqText;
+        ? `[در پاسخ به پیام: ${replyRawText.slice(0, 500)}]\n${effectiveCollabText}`
+        : effectiveCollabText;
       const updatedHistory = [
         ...mem.history,
         { role: "user", text: userEntryText },
         { role: "model", text: replyTextOut },
       ].slice(-14);
       const nextDraft = replyTextOut.length >= 120 ? replyTextOut : mem.last_draft;
-      await saveChatMemory(env, chatId, updatedHistory, nextDraft);
+      await saveChatMemory(env, chatId, updatedHistory, nextDraft, mem.hamfekr_mode);
 
       return new Response("OK", { status: 200 });
     } catch (err) {
@@ -795,6 +1028,225 @@ function extractAudioInfo(msg) {
   return null;
 }
 
+function extractImageInfo(msg) {
+  if (!msg) return null;
+  if (Array.isArray(msg.photo) && msg.photo.length) {
+    const best = msg.photo[msg.photo.length - 1];
+    if (best?.file_id) {
+      return {
+        fileId: best.file_id,
+        mimeType: "image/jpeg",
+        ext: "jpg",
+        fileSize: best.file_size || 0,
+      };
+    }
+  }
+  if (msg.document?.file_id) {
+    const mime = String(msg.document.mime_type || "").toLowerCase();
+    const fname = String(msg.document.file_name || "").toLowerCase();
+    if (mime.startsWith("image/") || /\.(png|jpe?g|webp|gif|bmp)$/.test(fname)) {
+      const ext = (fname.match(/\.([a-z0-9]+)$/)?.[1]) || "jpg";
+      const normMime = ext === "png" ? "image/png" : (ext === "webp" ? "image/webp" : (ext === "gif" ? "image/gif" : (mime || "image/jpeg")));
+      return {
+        fileId: msg.document.file_id,
+        mimeType: normMime,
+        ext,
+        fileSize: msg.document.file_size || 0,
+      };
+    }
+  }
+  return null;
+}
+
+async function analyzeImageContent(env, imgInfo, userPrompt = "", history = [], kb = null, useHamfekr = false) {
+  if (!imgInfo?.fileId || !env.TELEGRAM_BOT_TOKEN) {
+    return { ok: false, error: "تصویر معتبری پیدا نشد." };
+  }
+  if (imgInfo.fileSize && imgInfo.fileSize > 5500000) {
+    return { ok: false, error: "حجم تصویر بیش از ۵.۵ مگابایت است؛ لطفاً تصویر فشرده‌تر یا به‌صورت Photo بفرستید." };
+  }
+
+  let imgBuf = null;
+  let mimeType = imgInfo.mimeType || "image/jpeg";
+  try {
+    const gf = await fetch(
+      `https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/getFile?file_id=${encodeURIComponent(imgInfo.fileId)}`,
+      { signal: AbortSignal.timeout(8000) }
+    );
+    const gfData = gf.ok ? await gf.json() : null;
+    const fp = gfData?.result?.file_path;
+    if (!fp) return { ok: false, error: gfData?.description || "دریافت مسیر تصویر از تلگرام ناموفق بود." };
+    const lowerFp = fp.toLowerCase();
+    if (lowerFp.endsWith(".png")) mimeType = "image/png";
+    else if (lowerFp.endsWith(".webp")) mimeType = "image/webp";
+    else if (lowerFp.endsWith(".gif")) mimeType = "image/gif";
+    else if (lowerFp.endsWith(".jpg") || lowerFp.endsWith(".jpeg")) mimeType = "image/jpeg";
+
+    const dl = await fetch(`https://api.telegram.org/file/bot${env.TELEGRAM_BOT_TOKEN}/${fp}`, {
+      signal: AbortSignal.timeout(15000),
+    });
+    if (!dl.ok) return { ok: false, error: `دانلود تصویر ناموفق بود (${dl.status}).` };
+    imgBuf = await dl.arrayBuffer();
+  } catch (e) {
+    return { ok: false, error: `خطا در دانلود تصویر: ${e?.message || String(e)}` };
+  }
+
+  if (!imgBuf || imgBuf.byteLength > 5500000) {
+    return { ok: false, error: "حجم تصویر بیش از سقف ۵.۵ مگابایت برای پردازش فوری است." };
+  }
+  const imgB64 = arrayBufferToBase64(imgBuf);
+
+  const acHint = kb?.academy?.name ? `\n(در صورت مرتبط بودن تصویر با دوره‌های آموزشی، مجموعه ما: ${kb.academy.name})` : "";
+  const visionPrompt = userPrompt
+    ? `کاربر این تصویر را ارسال کرده و این درخواست/سؤال را نوشته است:\n«${userPrompt}»\n\n` +
+      "۱. ابتدا تمام متن‌های قابل مشاهده داخل تصویر (فارسی، انگلیسی، اعداد، تاریخ‌ها، کدها، لینک‌ها یا جداول) را با دقت کامل بخوان و استخراج کن.\n" +
+      "۲. سپس دقیقاً مطابق درخواست کاربر پاسخ کامل و شفاف بده." + acHint +
+      "\nقالب خروجی: فقط HTML استاندارد تلگرام (<b>، <i>، <code>، <blockquote> — بدون ** یا ### یا <br>)."
+    : "این تصویر را با دقت بالا بررسی کن:\n" +
+      "۱. اگر داخل تصویر هرگونه متن، تیتر، جدول، اسلاید، کد، پیام یا نوشته (فارسی یا انگلیسی) وجود دارد، **همه را کلمه‌به‌کلمه و دقیق** تحت عنوان «📝 <b>متن استخراج‌شده از تصویر:</b>» بنویس (بدون تغییر، حذف یا ترجمه خودسرانه).\n" +
+      "۲. سپس تحت عنوان «🔎 <b>تحلیل و توضیح محتوای تصویر:</b>» به زبان فارسی شفاف و کاربردی توضیح بده محتوای تصویر درباره چیست (اگر نمودار، جدول یا اسکرین‌شات خطاست، دقیق تفسیرش کن).\n" +
+      "۳. اگر تصویر هیچ متنی ندارد، فقط توصیف و تحلیل دقیق محتوای بصری آن را بنویس.\n" +
+      "قالب خروجی: فقط HTML استاندارد تلگرام (<b>، <i>، <code>، <blockquote> — بدون ** یا ### یا <br>)." + acHint;
+
+  const contents = [
+    ...(history || []).slice(-2).map((t) => ({
+      role: t.role === "model" ? "model" : "user",
+      parts: [{ text: t.text }],
+    })),
+    {
+      role: "user",
+      parts: [
+        { inline_data: { mime_type: mimeType, data: imgB64 } },
+        { text: visionPrompt },
+      ],
+    },
+  ];
+
+  const apinexVisionMessages = [
+    ...(history || []).slice(-2).map((t) => ({
+      role: t.role === "model" ? "assistant" : "user",
+      content: t.text,
+    })),
+    {
+      role: "user",
+      content: [
+        { type: "text", text: visionPrompt },
+        { type: "image_url", image_url: { url: `data:${mimeType};base64,${imgB64}` } },
+      ],
+    },
+  ];
+
+  // Co-Thinker Dual Vision mode when hamfekr is active & APInex is configured
+  const hasApinex = getApinexKeys(env).length > 0;
+  if (useHamfekr && hasApinex) {
+    const [gemVis, apxVis] = await Promise.all([
+      callGeminiMultiKey(
+        env,
+        ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
+        contents,
+        null,
+        { temperature: 0.15, maxOutputTokens: 3072 },
+        15000,
+        3
+      ).catch(() => null),
+      callApinexChain(
+        env,
+        ["free/gpt-6-luna", "free/gemini-4-hydrogen", "free/claude-sonnet-4.6"],
+        apinexVisionMessages,
+        { temperature: 0.15, max_tokens: 3072, timeoutMs: 16000 }
+      ).catch(() => null),
+    ]);
+    const gTxt = gemVis?.text ? cleanTelegramHtml(gemVis.text) : "";
+    const aTxt = apxVis?.ok && apxVis.text ? cleanTelegramHtml(apxVis.text) : "";
+    if (gTxt && aTxt) {
+      const mergedVis = await callApinexChain(
+        env,
+        ["free/claude-sonnet-4.6", "free/gemini-4-hydrogen", "free/gpt-6-luna"],
+        [
+          {
+            role: "system",
+            content:
+              "تو سردبیر دقیق OCR و تحلیل تصویر هستی. دو مدل بینایی مستقل این تصویر را خوانده‌اند. " +
+              "اگر هرکدام کلمه، عدد یا جزئیاتی از متن را دقیق‌تر خوانده، با هم ترکیب کن تا کامل‌ترین و بدون‌غلط‌ترین خروجی به HTML تلگرام ساخته شود.",
+          },
+          {
+            role: "user",
+            content: `درخواست کاربر: ${userPrompt || "استخراج کامل متن و تحلیل تصویر"}\n\n[خوانش مدل ۱ — Gemini]:\n${gTxt}\n\n[خوانش مدل ۲ — ${apxVis.model}]:\n${aTxt}`,
+          },
+        ],
+        { temperature: 0.15, max_tokens: 3072, timeoutMs: 14000 }
+      );
+      if (mergedVis?.ok && mergedVis.text) {
+        return {
+          ok: true,
+          text: `${cleanTelegramHtml(mergedVis.text)}\n\n🤝 <i>همفکری بینایی: Gemini + ${escapeHtml(apxVis.model)}</i>`,
+        };
+      }
+      return { ok: true, text: gTxt };
+    }
+    if (gTxt) return { ok: true, text: gTxt };
+    if (aTxt) return { ok: true, text: aTxt };
+  }
+
+  const gemRes = await callGeminiMultiKey(
+    env,
+    [
+      "gemini-3.8-flash",
+      "gemini-3.6-flash",
+      "gemini-3.5-flash-lite",
+      "gemini-3.1-flash-lite",
+      "gemini-2.5-flash-lite",
+      "gemini-2.5-flash",
+    ],
+    contents,
+    null,
+    { temperature: 0.15, maxOutputTokens: 4096 },
+    18000,
+    5
+  );
+  if (gemRes?.text) {
+    return { ok: true, text: cleanTelegramHtml(gemRes.text) };
+  }
+
+  // Fallback 1: APInex Free Vision models (25M daily tokens)
+  if (hasApinex) {
+    const apxVis = await callApinexChain(
+      env,
+      APINEX_FREE_VISION_MODELS,
+      apinexVisionMessages,
+      { temperature: 0.15, max_tokens: 3072, timeoutMs: 18000 }
+    );
+    if (apxVis?.ok && apxVis.text) {
+      return { ok: true, text: cleanTelegramHtml(apxVis.text) };
+    }
+  }
+
+  // Fallback 2: Cloudflare Workers AI Vision if bound
+  if (env.AI) {
+    try {
+      const cfVis = await env.AI.run("@cf/meta/llama-3.2-11b-vision-instruct", {
+        messages: [
+          {
+            role: "user",
+            content: [
+              { type: "text", text: visionPrompt },
+              { type: "image_url", image_url: { url: `data:${mimeType};base64,${imgB64}` } },
+            ],
+          },
+        ],
+        max_tokens: 2048,
+      });
+      const txt = String(cfVis?.response || cfVis?.choices?.[0]?.message?.content || "").trim();
+      if (txt) return { ok: true, text: cleanTelegramHtml(txt) };
+    } catch (_) {}
+  }
+
+  return {
+    ok: false,
+    error: `مدل‌های بینایی در دسترس نبودند (${(gemRes?.errors || []).slice(0, 3).join(" | ") || "API error"})`,
+  };
+}
+
 async function downloadTelegramAudio(env, audioInfo) {
   if (!audioInfo?.fileId || !env.TELEGRAM_BOT_TOKEN) {
     return { ok: false, error: "فایل صوتی معتبر پیدا نشد." };
@@ -900,7 +1352,7 @@ async function verifyMoradiSpeaker(env, moradiRef, mimeType, audioB64) {
 
   const res = await callGeminiMultiKey(
     env,
-    ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3-flash-preview", "gemini-2.5-flash"],
+    ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash-lite", "gemini-2.5-flash"],
     [{ role: "user", parts }],
     null,
     {
@@ -916,7 +1368,8 @@ async function verifyMoradiSpeaker(env, moradiRef, mimeType, audioB64) {
         required: ["is_same_speaker", "confidence"],
       },
     },
-    20000
+    13000,
+    6
   );
   if (res?.text) {
     try {
@@ -941,7 +1394,7 @@ async function analyzeMoradiTranscript(env, transcript) {
 
   const res = await callGeminiMultiKey(
     env,
-    ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
+    ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.8-flash"],
     [{ role: "user", parts: [{ text: prompt }] }],
     null,
     {
@@ -958,12 +1411,33 @@ async function analyzeMoradiTranscript(env, transcript) {
         required: ["intent_type", "action_summary_fa", "execution_prompt_fa", "should_save_course_note"],
       },
     },
-    14000
+    9000,
+    4
   );
   if (res?.text) {
     try {
       return JSON.parse(res.text);
     } catch (_) {}
+  }
+  if (getApinexKeys(env).length) {
+    const apxRes = await callApinexChain(
+      env,
+      ["free/gpt-6-luna", "free/deepseek-v4.1-flash", "free/gemini-4-hydrogen"],
+      [
+        {
+          role: "user",
+          parts: undefined,
+          content:
+            prompt +
+            '\n\nReturn ONLY valid JSON: {"intent_type": "news_request|direct_action|conversational_or_implicit", "action_summary_fa": "...", "execution_prompt_fa": "...", "should_save_course_note": false}',
+        },
+      ].map((m) => ({ role: m.role, content: m.content })),
+      { temperature: 0.2, max_tokens: 700, timeoutMs: 9000, jsonMode: true }
+    );
+    if (apxRes?.ok && apxRes.text) {
+      const parsed = extractJsonSafely(apxRes.text);
+      if (parsed?.intent_type) return parsed;
+    }
   }
   return {
     intent_type: "conversational_or_implicit",
@@ -1041,24 +1515,55 @@ async function transcribeVoiceBeastMode(env, audioInfo, moradiRef = null) {
     }
   }
 
-  // Run speaker verification (if reference saved) in parallel with Gemini Audio verification/transcription
+  // Run speaker verification (if reference saved) in parallel with transcription polish/fallback
   const verifyPromise =
     moradiRef?.samples?.length && canBase64 && getGeminiKeys(env).length
       ? verifyMoradiSpeaker(env, moradiRef, mimeType, audioB64)
       : Promise.resolve({ isMoradi: false, confidence: "low" });
 
-  // Engine 3: Gemini Multimodal Native Audio — either cross-verifies Whisper draft directly against audio OR transcribes solo
   let finalTranscript = whisperText;
+  if (whisperText) {
+    // Whisper already succeeded — do a fast, low-cost text-only punctuation & half-space polish in parallel with speaker verification (saves 3.8-flash quota + avoids Worker subrequest/timeout limits)
+    const polishPromise = getGeminiKeys(env).length
+      ? callGeminiMultiKey(
+          env,
+          ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite"],
+          [{
+            role: "user",
+            parts: [{
+              text:
+                "Clean up ONLY punctuation, paragraph breaks, and Persian half-spaces (نیم‌فاصله) in this verbatim audio transcript without changing, adding, or translating any words. Output ONLY the cleaned text:\n\n" +
+                whisperText,
+            }],
+          }],
+          null,
+          { temperature: 0.05, maxOutputTokens: 4096 },
+          7000,
+          3
+        )
+      : Promise.resolve(null);
+
+    const [polishRes, speakerRes] = await Promise.all([polishPromise, verifyPromise]);
+    if (polishRes?.text && polishRes.text.trim().length >= Math.floor(whisperText.length * 0.6)) {
+      finalTranscript = polishRes.text.trim();
+      enginesUsed.push("Gemini Polish");
+    }
+    return {
+      ok: true,
+      transcript: finalTranscript,
+      language: detectedLang || "تشخیص خودکار",
+      durationSec,
+      enginesUsed,
+      isMoradi: Boolean(speakerRes?.isMoradi),
+    };
+  }
+
+  // Fallback Engine 3: Gemini Multimodal Native Audio (only when Whisper failed/absent)
   if (canBase64 && getGeminiKeys(env).length) {
-    const audioPrompt = whisperText
-      ? "Listen carefully to this audio recording and inspect the automatic Whisper draft below.\n" +
-        "Produce the 100% accurate, verbatim transcript in the exact spoken language(s) (keep mixed Persian + English technical words like CRISPR, Python, RNA-seq as spoken).\n" +
-        "Fix any misheard words, Persian half-spaces (نیم‌فاصله), punctuation, and paragraph breaks.\n" +
-        "STRICT RULES: Do NOT translate, do NOT summarize, do NOT add commentary or intro labels. Output ONLY the clean verbatim transcript text.\n\n" +
-        `Whisper draft:\n"""\n${whisperText}\n"""`
-      : "Listen to this audio recording and transcribe EVERY word verbatim in the exact spoken language(s) (keep mixed Persian + English terms as spoken).\n" +
-        "Use accurate Persian half-spaces (نیم‌فاصله) and clean punctuation.\n" +
-        "STRICT RULES: Do NOT translate, do NOT summarize, do NOT add any intro/outro text. Output ONLY the clean verbatim transcript.";
+    const audioPrompt =
+      "Listen to this audio recording and transcribe EVERY word verbatim in the exact spoken language(s) (keep mixed Persian + English terms as spoken).\n" +
+      "Use accurate Persian half-spaces (نیم‌فاصله) and clean punctuation.\n" +
+      "STRICT RULES: Do NOT translate, do NOT summarize, do NOT add any intro/outro text. Output ONLY the clean verbatim transcript.";
 
     const [gemOut, speakerRes] = await Promise.all([
       callGeminiMultiKey(
@@ -1067,12 +1572,13 @@ async function transcribeVoiceBeastMode(env, audioInfo, moradiRef = null) {
         [{ role: "user", parts: [{ inline_data: { mime_type: mimeType, data: audioB64 } }, { text: audioPrompt }] }],
         null,
         { temperature: 0.1, maxOutputTokens: 4096 },
-        22000
+        15000,
+        5
       ),
       verifyPromise,
     ]);
     const gTxt = String(gemOut?.text || "").trim();
-    if (gTxt && gTxt.length >= Math.max(4, Math.floor(whisperText.length * 0.45))) {
+    if (gTxt) {
       finalTranscript = gTxt;
       enginesUsed.push("Gemini Audio");
     } else if (gemOut?.errors?.length) {
@@ -1092,47 +1598,15 @@ async function transcribeVoiceBeastMode(env, audioInfo, moradiRef = null) {
       enginesUsed,
       isMoradi: Boolean(speakerRes?.isMoradi),
     };
-  } else if (whisperText) {
-    // For huge files >6.5MB where Whisper already succeeded, do a fast text-only punctuation & ZWNJ polish
-    const polishRes = await callGeminiMultiKey(
-      env,
-      ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.8-flash"],
-      [{
-        role: "user",
-        parts: [{
-          text:
-            "Clean up ONLY punctuation, paragraph breaks, and Persian half-spaces (نیم‌فاصله) in this verbatim audio transcript without changing, adding, or translating any words. Output ONLY the cleaned text:\n\n" +
-            whisperText,
-        }],
-      }],
-      null,
-      { temperature: 0.05, maxOutputTokens: 4096 },
-      14000
-    );
-    if (polishRes?.text && polishRes.text.trim().length >= Math.floor(whisperText.length * 0.6)) {
-      finalTranscript = polishRes.text.trim();
-      enginesUsed.push("Gemini Polish");
-    }
-  }
-
-  if (!finalTranscript) {
-    return {
-      ok: false,
-      error: `تمام موتورهای تبدیل صدا ناموفق بودند (${errors.slice(0, 3).join(" | ") || "فایل خیلی بزرگ یا بی‌صدا است"})`,
-    };
   }
 
   return {
-    ok: true,
-    transcript: finalTranscript,
-    language: detectedLang || "تشخیص خودکار",
-    durationSec,
-    enginesUsed,
-    isMoradi: false,
+    ok: false,
+    error: `تمام موتورهای تبدیل صدا ناموفق بودند (${errors.slice(0, 3).join(" | ") || "فایل خیلی بزرگ یا بی‌صدا است"})`,
   };
 }
 
-async function callGeminiMultiKey(env, models, contents, systemInstruction, generationConfig = {}, timeoutMs = 10000) {
+async function callGeminiMultiKey(env, models, contents, systemInstruction, generationConfig = {}, timeoutMs = 10000, maxFetches = 10) {
   const keys = getGeminiKeys(env);
   if (!keys.length) return { text: null, errors: ["No GEMINI_API_KEY configured"] };
 
@@ -1144,9 +1618,9 @@ async function callGeminiMultiKey(env, models, contents, systemInstruction, gene
   for (const model of models) {
     let model503Count = 0;
     const isLite = model.includes("lite");
-    const keysForThisModel = isLite ? orderedKeys : orderedKeys.slice(0, Math.min(3, orderedKeys.length));
+    const keysForThisModel = isLite ? orderedKeys.slice(0, Math.min(3, orderedKeys.length)) : orderedKeys.slice(0, Math.min(2, orderedKeys.length));
     for (let kIdx = 0; kIdx < keysForThisModel.length; kIdx++) {
-      if (totalFetches >= 18) {
+      if (totalFetches >= maxFetches) {
         return { text: null, errors };
       }
       const key = keysForThisModel[kIdx];
@@ -1216,6 +1690,306 @@ async function callGeminiMultiKey(env, models, contents, systemInstruction, gene
   return { text: null, errors };
 }
 
+const APINEX_BASE_URL = "https://api.apinex.bond/v1";
+
+const APINEX_FREE_TEXT_MODELS = [
+  "free/gemini-4-hydrogen",
+  "free/deepseek-v4.1-flash",
+  "free/claude-sonnet-4.6",
+  "free/gpt-6-luna",
+  "free/qwen-3.8-max",
+  "free/glm-5.3-flash",
+  "free/kimi-k3",
+  "free/gemini-3.8-flash",
+  "free/minimax-m3.1-flash",
+];
+
+const APINEX_FREE_VISION_MODELS = [
+  "free/gemini-4-hydrogen",
+  "free/gemini-3.8-flash",
+  "free/gpt-6-luna",
+  "free/claude-sonnet-4.6",
+];
+
+function getApinexKeys(env) {
+  const raw = String(env.APINEX_API_KEY || "").trim();
+  if (!raw) return [];
+  const parts = raw.split(/[,;\s\n]+/).map((s) => s.trim()).filter(Boolean);
+  return [...new Set(parts)];
+}
+
+function extractJsonSafely(raw) {
+  const cleaned = String(raw || "")
+    .replace(/<think>[\s\S]*?<\/think>/gi, "")
+    .replace(/^```(?:json)?\s*|\s*```$/gim, "")
+    .trim();
+  try {
+    return JSON.parse(cleaned);
+  } catch (_) {
+    const m = cleaned.match(/\{[\s\S]*\}/);
+    if (m) {
+      try {
+        return JSON.parse(m[0]);
+      } catch (_) {}
+    }
+  }
+  return null;
+}
+
+function stripThinkTags(text) {
+  return String(text || "").replace(/<think>[\s\S]*?<\/think>/gi, "").trim();
+}
+
+async function callApinexChat(env, model, messages, options = {}) {
+  const keys = getApinexKeys(env);
+  if (!keys.length) return { ok: false, text: null, model, error: "No APINEX_API_KEY configured" };
+
+  const startOffset = Math.floor(Date.now() / 1000) % keys.length;
+  const maxKeys = Math.min(keys.length, options.maxKeys || 2);
+  const timeoutMs = options.timeoutMs || 14000;
+  let lastErr = "APInex error";
+
+  for (let i = 0; i < maxKeys; i++) {
+    const apiKey = keys[(startOffset + i) % keys.length];
+    const body = {
+      model,
+      messages,
+      temperature: options.temperature ?? 0.4,
+      max_tokens: options.max_tokens ?? 2048,
+    };
+    if (options.reasoning_effort) body.reasoning_effort = options.reasoning_effort;
+    if (options.jsonMode) body.response_format = { type: "json_object" };
+
+    try {
+      const resp = await fetch(`${APINEX_BASE_URL}/chat/completions`, {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${apiKey}`,
+          "Content-Type": "application/json",
+        },
+        signal: AbortSignal.timeout(timeoutMs),
+        body: JSON.stringify(body),
+      });
+      if (resp.status === 400 && body.response_format) {
+        delete body.response_format;
+        const retry = await fetch(`${APINEX_BASE_URL}/chat/completions`, {
+          method: "POST",
+          headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
+          signal: AbortSignal.timeout(timeoutMs),
+          body: JSON.stringify(body),
+        });
+        if (retry.ok) {
+          const d = await retry.json();
+          const txt = stripThinkTags(d?.choices?.[0]?.message?.content);
+          if (txt) return { ok: true, text: txt, model, error: null };
+        }
+      }
+      if (!resp.ok) {
+        const errTxt = (await resp.text().catch(() => "")).replace(/\s+/g, " ").slice(0, 100);
+        lastErr = `${model}: HTTP ${resp.status} ${errTxt}`;
+        if (resp.status === 404 || resp.status === 400) break;
+        continue;
+      }
+      const data = await resp.json();
+      const txt = stripThinkTags(data?.choices?.[0]?.message?.content);
+      if (txt) return { ok: true, text: txt, model, error: null };
+      lastErr = `${model}: empty content`;
+    } catch (e) {
+      lastErr = `${model}: ${e?.message || "timeout"}`;
+    }
+  }
+  return { ok: false, text: null, model, error: lastErr };
+}
+
+async function callApinexChain(env, models, messages, options = {}) {
+  const keys = getApinexKeys(env);
+  if (!keys.length) return { ok: false, text: null, model: null, errors: ["No APINEX_API_KEY configured"] };
+  const errors = [];
+  const maxModels = options.maxModels || models.length;
+  for (const model of models.slice(0, maxModels)) {
+    const res = await callApinexChat(env, model, messages, options);
+    if (res.ok && res.text) return { ok: true, text: res.text, model: res.model, errors };
+    if (res.error) errors.push(res.error);
+  }
+  return { ok: false, text: null, model: null, errors };
+}
+
+async function checkApinexStatusHtml(env, chatId) {
+  const apxKeys = getApinexKeys(env);
+  const gemKeys = getGeminiKeys(env);
+  const mem = await loadChatMemory(env, chatId);
+  let liveInfo = "⚪️ <i>کلید <code>APINEX_API_KEY</code> هنوز در Cloudflare تنظیم نشده است.</i>";
+  let modelCountNote = "";
+
+  if (apxKeys.length) {
+    try {
+      const resp = await fetch(`${APINEX_BASE_URL}/models`, {
+        headers: { Authorization: `Bearer ${apxKeys[0]}` },
+        signal: AbortSignal.timeout(7000),
+      });
+      if (resp.ok) {
+        const d = await resp.json();
+        const total = Array.isArray(d?.data) ? d.data.length : 0;
+        const freeModels = (d?.data || []).filter((m) => String(m?.id || "").startsWith("free/")).length;
+        liveInfo = `🟢 <b>متصل و آماده!</b> (${toPersianDigits(apxKeys.length)} کلید APInex فعال)`;
+        if (total) {
+          modelCountNote = `\n📦 مدل‌های شناسایی‌شده در اکانت: <b>${toPersianDigits(total)} مدل</b> (${toPersianDigits(freeModels)} مدل رایگانِ روزانه)`;
+        }
+      } else {
+        const errT = (await resp.text().catch(() => "")).slice(0, 90);
+        liveInfo = `🟡 کلید APInex ثبت شده ولی پاسخ درگاه: <code>HTTP ${resp.status} ${escapeHtml(errT)}</code>`;
+      }
+    } catch (e) {
+      liveInfo = `🟡 خطای موقت در تست اتصال APInex: <code>${escapeHtml(e?.message || "timeout")}</code>`;
+    }
+  }
+
+  const hamfekrStatus = mem.hamfekr_mode ? "🟢 <b>روشن</b>" : "⚪️ <b>خاموش (درخواستی با /hamfekr)</b>";
+  return (
+    `🤖 <b>وضعیت هوش مصنوعی‌ها و شورای همفکر</b>\n\n` +
+    `🔗 <b>APInex (سهمیه ۲۵M توکن روزانه):</b> ${liveInfo}${modelCountNote}\n` +
+    `💎 <b>کلیدهای مستقیم Gemini:</b> ${toPersianDigits(gemKeys.length)} کلید\n` +
+    `⚡ <b>Groq / Cloudflare Workers AI / OpenRouter:</b> ${env.GROQ_API_KEY ? "✅ Groq" : "—"} | ${env.AI ? "✅ CF AI" : "—"} | ${env.OPENROUTER_API_KEY ? "✅ OpenRouter" : "—"}\n` +
+    `🤝 <b>حالت شورای همفکر در این چت:</b> ${hamfekrStatus}\n\n` +
+    `🧠 <b>اعضای رایگان شورای همفکر APInex:</b>\n` +
+    `• <code>free/gemini-4-hydrogen</code> (تحلیل، ساختار و بینایی)\n` +
+    `• <code>free/deepseek-v4.1-flash</code> (استدلال عمیق علمی و منطقی)\n` +
+    `• <code>free/gpt-6-luna</code> (ایده‌پردازی، تیتر و بینایی)\n` +
+    `• <code>free/claude-sonnet-4.6</code> (سردبیر جمع‌بندی‌کننده و بینایی)\n` +
+    `• پشتیبان‌ها: <code>free/qwen-3.8-max</code> · <code>free/glm-5.3-flash</code> · <code>free/kimi-k3</code> · <code>free/minimax-m3.1-flash</code>\n\n` +
+    `💡 دستور: <code>/hamfekr on</code> برای همفکری خودکار همه پیام‌ها، یا <code>/hamfekr سؤالت...</code> برای یک‌بار همفکری.`
+  );
+}
+
+async function runHamfekrCouncil(env, systemPrompt, oaiMessages, geminiContents, maxTokens = 2048) {
+  const hasApinex = getApinexKeys(env).length > 0;
+  const userTurnText = oaiMessages[oaiMessages.length - 1]?.content || "";
+  const baseMsgs = oaiMessages.slice(0, -1);
+
+  const buildMsgs = (roleLens) => [
+    ...baseMsgs,
+    {
+      role: "user",
+      content: `${userTurnText}\n\n[نقش تخصصی تو در شورای همفکر: ${roleLens} — کوتاه، دقیق و کاربردی بنویس.]`,
+    },
+  ];
+
+  let panelists = [];
+  if (hasApinex) {
+    panelists = await Promise.all([
+      callApinexChain(
+        env,
+        ["free/gemini-4-hydrogen", "free/gemini-3.8-flash"],
+        buildMsgs("تحلیل علمی دقیق، ساختار منظم و پوشش کامل جزئیات"),
+        { temperature: 0.35, max_tokens: Math.min(1600, maxTokens), timeoutMs: 14000 }
+      ).then((r) => (r.ok ? { name: r.model, text: r.text } : null)),
+      callApinexChain(
+        env,
+        ["free/deepseek-v4.1-flash", "free/qwen-3.8-max"],
+        buildMsgs("استدلال عمیق، بررسی نقاط کور یا علمی و ارائه زاویه دید انتقادی"),
+        { temperature: 0.35, max_tokens: Math.min(1600, maxTokens), timeoutMs: 14000 }
+      ).then((r) => (r.ok ? { name: r.model, text: r.text } : null)),
+      callApinexChain(
+        env,
+        ["free/gpt-6-luna", "free/glm-5.3-flash"],
+        buildMsgs("نگارش کوبنده، روان، جذاب و ایده‌پردازی خلاقانه برای مخاطب ایرانی"),
+        { temperature: 0.45, max_tokens: Math.min(1600, maxTokens), timeoutMs: 14000 }
+      ).then((r) => (r.ok ? { name: r.model, text: r.text } : null)),
+    ]);
+  } else {
+    // Fallback council using existing providers if APINEX_API_KEY is not yet added
+    panelists = await Promise.all([
+      callGeminiMultiKey(
+        env,
+        ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
+        geminiContents,
+        systemPrompt,
+        { temperature: 0.4, maxOutputTokens: Math.min(1600, maxTokens) },
+        12000,
+        3
+      ).then((r) => (r?.text ? { name: "Gemini", text: r.text } : null)),
+      env.GROQ_API_KEY
+        ? fetch("https://api.groq.com/openai/v1/chat/completions", {
+            method: "POST",
+            headers: { Authorization: `Bearer ${env.GROQ_API_KEY}`, "Content-Type": "application/json" },
+            signal: AbortSignal.timeout(12000),
+            body: JSON.stringify({
+              model: "llama-3.3-70b-versatile",
+              temperature: 0.4,
+              max_tokens: Math.min(1600, maxTokens),
+              messages: buildMsgs("استدلال تحلیلی و بیان شفاف"),
+            }),
+          })
+            .then((r) => (r.ok ? r.json() : null))
+            .then((d) => (d?.choices?.[0]?.message?.content ? { name: "Llama 3.3 (Groq)", text: d.choices[0].message.content } : null))
+            .catch(() => null)
+        : Promise.resolve(null),
+      env.AI
+        ? env.AI.run("@cf/meta/llama-3.3-70b-instruct-fp8-fast", {
+            messages: buildMsgs("بازنگری خلاقانه و تکمیل نکات کاربردی"),
+            max_tokens: Math.min(1600, maxTokens),
+            temperature: 0.4,
+          })
+            .then((d) => {
+              const t = (d?.response || d?.choices?.[0]?.message?.content || "").trim();
+              return t ? { name: "CF Llama 3.3", text: t } : null;
+            })
+            .catch(() => null)
+        : Promise.resolve(null),
+    ]);
+  }
+
+  const valid = panelists.filter((p) => p && p.text && p.text.trim());
+  if (!valid.length) return null;
+  if (valid.length === 1) {
+    return `${cleanTelegramHtml(valid[0].text)}\n\n🤝 <i>پاسخ از: ${escapeHtml(valid[0].name)}</i>`;
+  }
+
+  const synthSystem =
+    `${systemPrompt}\n\n` +
+    "اکنون تو نقش «سردبیر و جمع‌بندی‌کننده نهایی شورای همفکر» را داری. " +
+    "پیشنهادهای چند هوش مصنوعی مختلف را می‌بینی: بهترین ایده‌ها، دقیق‌ترین نکات علمی و قوی‌ترین جملات همه را با هم تلفیق کن، " +
+    "تکرارها و حاشیه‌ها را حذف کن و یک پاسخ واحدِ فوق‌العاده تمیز و پخته به قالب HTML استاندارد تلگرام بساز.";
+
+  const opinionsBlock = valid
+    .map((p, idx) => `=== نظر همفکر ${toPersianDigits(idx + 1)} (${p.name}) ===\n${p.text.slice(0, 2600)}`)
+    .join("\n\n");
+
+  const synthUserMsg = `درخواست اصلی کاربر:\n${userTurnText}\n\nدیدگاه‌های همفکرها:\n${opinionsBlock}\n\nلطفاً نسخه نهایی یکپارچه را بنویس.`;
+  const panelNames = valid.map((v) => v.name.replace(/^free\//, "")).join(" + ");
+
+  if (hasApinex) {
+    const synthRes = await callApinexChain(
+      env,
+      ["free/claude-sonnet-4.6", "free/gemini-4-hydrogen", "free/kimi-k3", "free/gpt-6-luna"],
+      [
+        { role: "system", content: synthSystem },
+        { role: "user", content: synthUserMsg },
+      ],
+      { temperature: 0.35, max_tokens: maxTokens, timeoutMs: 16000 }
+    );
+    if (synthRes?.ok && synthRes.text) {
+      const synthTag = synthRes.model.replace(/^free\//, "");
+      return `${cleanTelegramHtml(synthRes.text)}\n\n🤝 <i>همفکری: ${escapeHtml(panelNames)} | جمع‌بندی: ${escapeHtml(synthTag)}</i>`;
+    }
+  }
+
+  const gemSynth = await callGeminiMultiKey(
+    env,
+    ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
+    [{ role: "user", parts: [{ text: synthUserMsg }] }],
+    synthSystem,
+    { temperature: 0.35, maxOutputTokens: maxTokens },
+    14000,
+    3
+  );
+  if (gemSynth?.text) {
+    return `${cleanTelegramHtml(gemSynth.text)}\n\n🤝 <i>همفکری: ${escapeHtml(panelNames)} | جمع‌بندی: Gemini</i>`;
+  }
+
+  return `${cleanTelegramHtml(valid[0].text)}\n\n🤝 <i>پاسخ از: ${escapeHtml(valid[0].name)}</i>`;
+}
+
 async function parseNewsRequest(text, env) {
   const norm = toEnglishDigits(text).trim();
   const numMatch = norm.match(/\b(10|[1-9])\b/);
@@ -1229,21 +2003,14 @@ async function parseNewsRequest(text, env) {
     .replace(/\s+/g, " ")
     .trim();
 
+  const parsePrompt =
+    `Extract the EXACT news search topic and count from: "${text}".\n` +
+    `Rules: count 1..10 (default 5). english_topic must be exact/specific (NEVER broaden "پاروویروس" to "virus" or "سندرم براون اسکوارد" to "neurology"). Return JSON: {"count": int, "english_topic": str, "persian_topic": str}.`;
+
   const gemRes = await callGeminiMultiKey(
     env,
     ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.8-flash"],
-    [
-      {
-        role: "user",
-        parts: [
-          {
-            text:
-              `Extract the EXACT news search topic and count from: "${text}".\n` +
-              `Rules: count 1..10 (default 5). english_topic must be exact/specific (NEVER broaden "پاروویروس" to "virus" or "سندرم براون اسکوارد" to "neurology"). Return JSON.`,
-          },
-        ],
-      },
-    ],
+    [{ role: "user", parts: [{ text: parsePrompt }] }],
     null,
     {
       temperature: 0.1,
@@ -1266,6 +2033,21 @@ async function parseNewsRequest(text, env) {
       return p;
     } catch (_) {}
   }
+  if (getApinexKeys(env).length) {
+    const apxRes = await callApinexChain(
+      env,
+      ["free/gpt-6-luna", "free/gemini-4-hydrogen", "free/deepseek-v4.1-flash"],
+      [{ role: "user", content: parsePrompt }],
+      { temperature: 0.1, max_tokens: 300, timeoutMs: 8000, jsonMode: true }
+    );
+    if (apxRes?.ok && apxRes.text) {
+      const p = extractJsonSafely(apxRes.text);
+      if (p?.english_topic) {
+        p.count = Math.min(10, Math.max(1, Number(p.count) || fallbackCount));
+        return p;
+      }
+    }
+  }
   return {
     count: fallbackCount,
     english_topic: cleanedTopic || "bioinformatics biology AI",
@@ -1273,7 +2055,7 @@ async function parseNewsRequest(text, env) {
   };
 }
 
-async function runConversationalCollab({ env, userText, history, repliedMessage, matchedRepos, matchedCourseContext, knowledgeModeTag }) {
+async function runConversationalCollab({ env, userText, history, repliedMessage, matchedRepos, matchedCourseContext, knowledgeModeTag, useHamfekr = false }) {
   const systemPrompt = `تو همکار و مشاور محتواسازی «آکادمی بیوانفورماتیک ایران» (به مدیریت معین شیرین‌کام) هستی.
 کاربر مثل یک همکار واقعی با تو گپ می‌زند تا روی ایده، متن آموزشی، اصلاح پست، یا جمع‌بندی نهایی به نتیجه برسد.
 
@@ -1323,7 +2105,19 @@ async function runConversationalCollab({ env, userText, history, repliedMessage,
 
   contents.push({ role: "user", parts: [{ text: currentTurn }] });
 
-  // 1) Try Gemini 3.8 Flash (low thinking) -> 3.6 -> 3.5-lite -> 3.1-lite -> 3-flash-preview -> 2.5-flash-lite
+  const oaiMessages = [
+    { role: "system", content: systemPrompt },
+    ...(history || []).map((t) => ({ role: t.role === "model" ? "assistant" : "user", content: t.text })),
+    { role: "user", content: currentTurn },
+  ];
+
+  // 0) Collaborative Multi-AI Council ("شورای همفکر") when requested or enabled for this chat
+  if (useHamfekr) {
+    const councilOut = await runHamfekrCouncil(env, systemPrompt, oaiMessages, contents, 2048);
+    if (councilOut) return councilOut;
+  }
+
+  // 1) Fast Mode: Try Gemini Direct -> APInex Free Daily-Token Models -> Cloudflare Workers AI -> Groq -> OpenRouter
   const gemRes = await callGeminiMultiKey(
     env,
     [
@@ -1341,14 +2135,19 @@ async function runConversationalCollab({ env, userText, history, repliedMessage,
   );
   if (gemRes?.text) return cleanTelegramHtml(gemRes.text);
 
-  // 2) Failover: Cloudflare Workers AI binding -> REST CF AI -> Groq -> OpenRouter
-  const oaiMessages = [
-    { role: "system", content: systemPrompt },
-    ...(history || []).map((t) => ({ role: t.role === "model" ? "assistant" : "user", content: t.text })),
-    { role: "user", content: currentTurn },
-  ];
-
   const extraErrors = [];
+  if (getApinexKeys(env).length) {
+    const apxRes = await callApinexChain(
+      env,
+      APINEX_FREE_TEXT_MODELS,
+      oaiMessages,
+      { temperature: 0.45, max_tokens: 2048, timeoutMs: 15000, maxModels: 5 }
+    );
+    if (apxRes?.ok && apxRes.text) return cleanTelegramHtml(apxRes.text);
+    if (apxRes?.errors?.length) extraErrors.push(...apxRes.errors.slice(0, 3));
+  }
+
+  // 2) Failover: Cloudflare Workers AI binding -> REST CF AI -> Groq -> OpenRouter
   if (env.AI) {
     for (const cfModel of ["@cf/meta/llama-3.3-70b-instruct-fp8-fast", "@cf/google/gemma-3-12b-it"]) {
       try {
@@ -1413,8 +2212,203 @@ async function runConversationalCollab({ env, userText, history, repliedMessage,
   return `⚠️ خطا در اتصال به کلیدهای هوش مصنوعی.\n\n<code>${diag || "No error detail"}</code>`;
 }
 
+function extractForwardInfo(msg) {
+  if (!msg) return null;
+  const origin = msg.forward_origin;
+  const hasFwd = Boolean(origin || msg.forward_from_chat || msg.forward_from || msg.forward_sender_name || msg.forward_date);
+  if (!hasFwd) return null;
+  const sourceTitle =
+    origin?.chat?.title ||
+    origin?.sender_chat?.title ||
+    msg.forward_from_chat?.title ||
+    origin?.sender_user?.first_name ||
+    msg.forward_from?.first_name ||
+    msg.forward_sender_name ||
+    "کانال / منبع فورواردشده";
+  const isChannel = Boolean(
+    origin?.type === "channel" ||
+    origin?.chat?.type === "channel" ||
+    msg.forward_from_chat?.type === "channel"
+  );
+  return { sourceTitle: String(sourceTitle), isChannel };
+}
+
+async function collectPendingForwardItems(env, chatId) {
+  if (!env.CHAT_MEMORY) return [];
+  try {
+    const [clearedRaw, listed] = await Promise.all([
+      env.CHAT_MEMORY.get(`fwd_cleared_at:${chatId}`),
+      env.CHAT_MEMORY.list({ prefix: `fwd_item:${chatId}:`, limit: 40 }),
+    ]);
+    const clearedAt = Number(clearedRaw || 0);
+    const keys = (listed?.keys || []).map((k) => k.name).slice(0, 25);
+    if (!keys.length) return [];
+    const rawValues = await Promise.all(keys.map((k) => env.CHAT_MEMORY.get(k).catch(() => null)));
+    const items = [];
+    for (const rv of rawValues) {
+      if (!rv) continue;
+      try {
+        const obj = JSON.parse(rv);
+        if (obj?.text && (!clearedAt || Number(obj.ts || 0) > clearedAt)) {
+          items.push(obj);
+        }
+      } catch (_) {}
+    }
+    items.sort((a, b) => Number(a.msgId || 0) - Number(b.msgId || 0));
+    return items;
+  } catch (_) {
+    return [];
+  }
+}
+
+async function runForwardedBatchAnalysis({ env, items, userInstruction = "", history = [], kb = null, useHamfekr = false }) {
+  const totalCount = items.length;
+  const compiledPosts = items
+    .map((it, idx) => {
+      const cap = totalCount > 10 ? 2800 : 4200;
+      return `--- پیام ${toPersianDigits(idx + 1)} (منبع: ${it.source || "نامشخص"}) ---\n${String(it.text || "").slice(0, cap)}`;
+    })
+    .join("\n\n");
+
+  const acSummary = kb?.academy?.name ? `\n(در صورت نیاز به تطبیق با آکادمی، نام مجموعه: ${kb.academy.name})` : "";
+  const systemPrompt = `تو تحلیلگر ارشد محتوا و مشاور علمی «آکادمی بیوانفورماتیک ایران» هستی.
+کاربر ${toPersianDigits(totalCount)} پیام/پست طولانی را از کانال(ها) برای تو فوروارد کرده است تا همه را دقیق بخوانی، تحلیل کنی و یک پاسخ یکپارچه و حرفه‌ای بدهی.${acSummary}
+
+اصول قطعی پاسخ‌گویی:
+1. **پوشش کامل همه پیام‌ها بدون جا انداختن:** تک‌تک ${toPersianDigits(totalCount)} پیام را بررسی کن (یا اگر زیادند با ذکر شماره پیام «پیام ۱»، «پیام ۲»... هیچ موردی را از قلم نینداز).
+2. **ساختار تحلیل جامع (مگر اینکه کاربر دستور خاص دیگری داده باشد):**
+   - 🎯 <b>تصویر کلان و موضوع محوری:</b> این مجموعه پست‌ها روی هم چه پیامی را دنبال می‌کنند؟
+   - 🔎 <b>بررسی و تحلیل موردی پیام‌ها:</b> برای هر پیام (یا خوشه موضوعی با ذکر شماره)، خلاصه دقیق + نکات ارزشمند + نقاط ضعف/ابهام یا ادعاهای نیازمند بررسی را بنویس.
+   - 💡 <b>جمع‌بندی تحلیلی و پیشنهادهای اجرایی:</b> چطور می‌توان از این داده‌ها برای تولید محتوا، نقد علمی، یا بهبود محتوای کانال خودمان استفاده کرد؟
+3. **لحن علمی، دقیق، غیرکلیشه‌ای و ضد زرد:** بدون گزافه‌گویی.
+4. **قالب HTML تلگرام:** فقط تگ‌های <b>، <i>، <u>، <blockquote>، <code> و <a href="..."> را استفاده کن (بدون ** یا ### یا <br>).
+5. در انتها کوتاه بگو که کاربر می‌تواند شماره هر پیام را بگوید تا روی آن کار کنید (مثلاً: «بگو کدوم شماره رو بازتر تحلیل کنم یا تبدیل به پست/کپشن کنم»).`;
+
+  const userPrompt = userInstruction
+    ? `دستور مشخص کاربر روی این ${toPersianDigits(totalCount)} پیام فورواردشده:\n«${userInstruction}»\n\nمتن کامل پیام‌های فورواردشده:\n${compiledPosts}`
+    : `لطفاً تمام این ${toPersianDigits(totalCount)} پیام فورواردشده را با هم به‌صورت کامل و دقیق بررسی و تحلیل کن:\n\n${compiledPosts}`;
+
+  const contents = [
+    ...(history || []).slice(-4).map((t) => ({
+      role: t.role === "model" ? "model" : "user",
+      parts: [{ text: t.text }],
+    })),
+    { role: "user", parts: [{ text: userPrompt }] },
+  ];
+
+  const oaiMessages = [
+    { role: "system", content: systemPrompt },
+    { role: "user", content: userPrompt.slice(0, 28000) },
+  ];
+
+  // If Co-Thinker mode is active (or APInex is available & user asked for hamfekr), run dual-AI collaborative batch review
+  if (useHamfekr && getApinexKeys(env).length) {
+    const [p1, p2] = await Promise.all([
+      callApinexChain(
+        env,
+        ["free/gemini-4-hydrogen", "free/gemini-3.8-flash"],
+        oaiMessages,
+        { temperature: 0.3, max_tokens: 3500, timeoutMs: 18000 }
+      ).then((r) => (r.ok ? { name: r.model, text: r.text } : null)),
+      callApinexChain(
+        env,
+        ["free/deepseek-v4.1-flash", "free/qwen-3.8-max"],
+        [
+          { role: "system", content: systemPrompt },
+          {
+            role: "user",
+            content: `${userPrompt.slice(0, 26000)}\n\n[تمرکز ویژه تو: بررسی انتقادی، کشف تضادها، ادعاهای علمی مشکوک و نکات کلیدی که نباید جا بماند.]`,
+          },
+        ],
+        { temperature: 0.3, max_tokens: 3500, timeoutMs: 18000 }
+      ).then((r) => (r.ok ? { name: r.model, text: r.text } : null)),
+    ]);
+    if (p1 && p2) {
+      const merged = await callApinexChain(
+        env,
+        ["free/claude-sonnet-4.6", "free/gpt-6-luna", "free/gemini-4-hydrogen"],
+        [
+          { role: "system", content: systemPrompt },
+          {
+            role: "user",
+            content:
+              `دو تحلیلگر مختلف این ${toPersianDigits(totalCount)} پیام را بررسی کرده‌اند. بهترین بخش‌های هر دو تحلیل را ترکیب کن تا هیچ پیامی جا نماند و دقیق‌ترین جمع‌بندی به HTML تلگرام ساخته شود:\n\n` +
+              `=== تحلیل ۱ (${p1.name}) ===\n${p1.text.slice(0, 5000)}\n\n` +
+              `=== تحلیل ۲ (${p2.name}) ===\n${p2.text.slice(0, 5000)}`,
+          },
+        ],
+        { temperature: 0.3, max_tokens: 4096, timeoutMs: 18000 }
+      );
+      if (merged?.ok && merged.text) {
+        return `${cleanTelegramHtml(merged.text)}\n\n🤝 <i>همفکری تحلیلی: ${escapeHtml(p1.name.replace(/^free\//, ""))} + ${escapeHtml(p2.name.replace(/^free\//, ""))} (جمع‌بندی: ${escapeHtml(merged.model.replace(/^free\//, ""))})</i>`;
+      }
+      return cleanTelegramHtml(p1.text);
+    }
+    if (p1) return cleanTelegramHtml(p1.text);
+    if (p2) return cleanTelegramHtml(p2.text);
+  }
+
+  const gemRes = await callGeminiMultiKey(
+    env,
+    [
+      "gemini-3.8-flash",
+      "gemini-3.6-flash",
+      "gemini-3.5-flash-lite",
+      "gemini-3.1-flash-lite",
+      "gemini-3-flash-preview",
+      "gemini-2.5-flash",
+    ],
+    contents,
+    systemPrompt,
+    { temperature: 0.35, maxOutputTokens: 4096 },
+    20000,
+    6
+  );
+  if (gemRes?.text) return cleanTelegramHtml(gemRes.text);
+
+  // Failover to APInex -> Groq -> CF Workers AI if Gemini exhausted
+  if (getApinexKeys(env).length) {
+    const apxBatch = await callApinexChain(
+      env,
+      ["free/gemini-4-hydrogen", "free/deepseek-v4.1-flash", "free/claude-sonnet-4.6", "free/gpt-6-luna", "free/qwen-3.8-max"],
+      oaiMessages,
+      { temperature: 0.35, max_tokens: 4096, timeoutMs: 20000 }
+    );
+    if (apxBatch?.ok && apxBatch.text) return cleanTelegramHtml(apxBatch.text);
+  }
+
+  if (env.GROQ_API_KEY) {
+    try {
+      const r = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+        method: "POST",
+        headers: { Authorization: `Bearer ${env.GROQ_API_KEY}`, "Content-Type": "application/json" },
+        signal: AbortSignal.timeout(18000),
+        body: JSON.stringify({ model: "llama-3.3-70b-versatile", temperature: 0.35, max_tokens: 4096, messages: oaiMessages }),
+      });
+      if (r.ok) {
+        const d = await r.json();
+        const txt = d?.choices?.[0]?.message?.content?.trim();
+        if (txt) return cleanTelegramHtml(txt);
+      }
+    } catch (_) {}
+  }
+  if (env.AI) {
+    try {
+      const aiRes = await env.AI.run("@cf/meta/llama-3.3-70b-instruct-fp8-fast", {
+        messages: oaiMessages,
+        max_tokens: 4096,
+        temperature: 0.35,
+      });
+      const txt = (aiRes?.response || aiRes?.choices?.[0]?.message?.content || "").trim();
+      if (txt) return cleanTelegramHtml(txt);
+    } catch (_) {}
+  }
+
+  return `⚠️ خطا در تحلیل پیام‌های فورواردشده:\n<code>${escapeHtml((gemRes?.errors || []).slice(0, 4).join("\n") || "AI unavailable")}</code>`;
+}
+
 async function loadChatMemory(env, chatId) {
-  if (!env.CHAT_MEMORY) return { history: [], last_draft: "" };
+  if (!env.CHAT_MEMORY) return { history: [], last_draft: "", hamfekr_mode: false };
   try {
     const raw = await env.CHAT_MEMORY.get(`chat:${chatId}`);
     if (raw) {
@@ -1422,20 +2416,27 @@ async function loadChatMemory(env, chatId) {
       return {
         history: Array.isArray(parsed.history) ? parsed.history : [],
         last_draft: String(parsed.last_draft || ""),
+        hamfekr_mode: Boolean(parsed.hamfekr_mode),
       };
     }
   } catch (_) {}
-  return { history: [], last_draft: "" };
+  return { history: [], last_draft: "", hamfekr_mode: false };
 }
 
-async function saveChatMemory(env, chatId, history, lastDraft) {
+async function saveChatMemory(env, chatId, history, lastDraft, hamfekrMode = undefined) {
   if (!env.CHAT_MEMORY) return;
   try {
+    let resolvedHamfekr = typeof hamfekrMode === "boolean" ? hamfekrMode : false;
+    if (hamfekrMode === undefined) {
+      const prev = await loadChatMemory(env, chatId);
+      resolvedHamfekr = Boolean(prev.hamfekr_mode);
+    }
     await env.CHAT_MEMORY.put(
       `chat:${chatId}`,
       JSON.stringify({
         history: history.slice(-14),
         last_draft: lastDraft || "",
+        hamfekr_mode: resolvedHamfekr,
       }),
       { expirationTtl: 604800 }
     );

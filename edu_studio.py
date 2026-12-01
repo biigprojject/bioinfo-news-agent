@@ -26,9 +26,20 @@ GEMINI_MODELS = [
     "gemini-3-flash-preview",
 ]
 
+APINEX_ENDPOINT = "https://api.apinex.bond/v1/chat/completions"
+
 
 def get_gemini_keys() -> list[str]:
     raw = os.getenv("GEMINI_API_KEY", "").strip()
+    if not raw:
+        return []
+    keys = [k.strip() for k in re.split(r"[,;\s\n]+", raw) if k.strip()]
+    seen: set[str] = set()
+    return [k for k in keys if not (k in seen or seen.add(k))]
+
+
+def get_apinex_keys() -> list[str]:
+    raw = os.getenv("APINEX_API_KEY", "").strip()
     if not raw:
         return []
     keys = [k.strip() for k in re.split(r"[,;\s\n]+", raw) if k.strip()]
@@ -365,13 +376,17 @@ def call_edu_json_with_failover(
                     last_err = f"{model} key #{k_idx}: {exc}"
                     print(f"[WARN] Edu Gemini failed ({last_err})")
 
-    # Multi-Provider Failover: Groq (fast!) -> Cloudflare Workers AI (with max_tokens=4096) -> OpenRouter
+    # Multi-Provider Failover: APInex Free (25M/day) -> Groq -> Cloudflare Workers AI -> OpenRouter
+    apinex_keys = get_apinex_keys()
     groq_key = os.getenv("GROQ_API_KEY", "").strip()
     cf_acc = os.getenv("CF_ACCOUNT_ID", "").strip()
     cf_tok = os.getenv("CF_AI_TOKEN", "").strip()
     or_key = os.getenv("OPENROUTER_API_KEY", "").strip()
 
     providers = []
+    for apx_key in apinex_keys[:2]:
+        for apx_model in ["free/gemini-4-hydrogen", "free/claude-sonnet-4.6", "free/deepseek-v4.1-flash", "free/gpt-6-luna", "free/qwen-3.8-max"]:
+            providers.append((APINEX_ENDPOINT, apx_key, apx_model, True))
     if groq_key:
         providers.append(("https://api.groq.com/openai/v1/chat/completions", groq_key, "llama-3.3-70b-versatile", True))
         providers.append(("https://api.groq.com/openai/v1/chat/completions", groq_key, "openai/gpt-oss-120b", True))

@@ -42,6 +42,17 @@ GEMINI_FALLBACK_MODELS = [
     "gemini-3-flash-preview",
 ]
 
+APINEX_ENDPOINT = "https://api.apinex.bond/v1/chat/completions"
+APINEX_FREE_MODELS = [
+    "free/gemini-4-hydrogen",
+    "free/claude-sonnet-4.6",
+    "free/deepseek-v4.1-flash",
+    "free/gpt-6-luna",
+    "free/qwen-3.8-max",
+    "free/glm-5.3-flash",
+    "free/kimi-k3",
+]
+
 
 def get_gemini_keys() -> list[str]:
     raw = os.getenv("GEMINI_API_KEY", "").strip()
@@ -49,6 +60,15 @@ def get_gemini_keys() -> list[str]:
         return []
     keys = [k.strip() for k in re.split(r"[,;\s\n]+", raw) if k.strip()]
     # Deduplicate while preserving order
+    seen: set[str] = set()
+    return [k for k in keys if not (k in seen or seen.add(k))]
+
+
+def get_apinex_keys() -> list[str]:
+    raw = os.getenv("APINEX_API_KEY", "").strip()
+    if not raw:
+        return []
+    keys = [k.strip() for k in re.split(r"[,;\s\n]+", raw) if k.strip()]
     seen: set[str] = set()
     return [k for k in keys if not (k in seen or seen.add(k))]
 
@@ -500,6 +520,19 @@ def expand_on_demand_topic(custom_topic: str, custom_query: str) -> dict[str, An
         if res and res.get("primary_en"):
             return res
 
+    for apx_key in get_apinex_keys()[:2]:
+        for apx_model in ["free/gpt-6-luna", "free/gemini-4-hydrogen", "free/deepseek-v4.1-flash"]:
+            res = call_openai_compat_json(
+                APINEX_ENDPOINT,
+                apx_key,
+                apx_model,
+                "Return ONLY valid JSON.",
+                prompt,
+                timeout=14,
+            )
+            if res and res.get("primary_en"):
+                return res
+
     return fallback
 
 
@@ -671,12 +704,13 @@ def run_scout_agent(
     target_keep: int = 15,
     custom_topic: str = "",
 ) -> list[dict[str, Any]]:
-    """Agent 1 (Groq / Cloudflare AI / OpenRouter): Ultra-fast triage of up to 50 headlines."""
+    """Agent 1 (Groq / APInex / Cloudflare AI / OpenRouter): Ultra-fast triage of up to 50 headlines."""
     groq_key = os.getenv("GROQ_API_KEY", "").strip()
+    apinex_keys = get_apinex_keys()
     cf_acc = os.getenv("CF_ACCOUNT_ID", "").strip()
     cf_tok = os.getenv("CF_AI_TOKEN", "").strip()
     or_key = os.getenv("OPENROUTER_API_KEY", "").strip()
-    if (not groq_key and not or_key and not (cf_acc and cf_tok)) or len(candidates) <= target_keep:
+    if (not groq_key and not apinex_keys and not or_key and not (cf_acc and cf_tok)) or len(candidates) <= target_keep:
         return candidates[:target_keep]
 
     short_list = [
@@ -702,6 +736,9 @@ def run_scout_agent(
     if groq_key:
         providers.append(("https://api.groq.com/openai/v1/chat/completions", groq_key, "llama-3.3-70b-versatile", True))
         providers.append(("https://api.groq.com/openai/v1/chat/completions", groq_key, "llama-3.1-8b-instant", True))
+    for apx_key in apinex_keys[:2]:
+        providers.append((APINEX_ENDPOINT, apx_key, "free/deepseek-v4.1-flash", True))
+        providers.append((APINEX_ENDPOINT, apx_key, "free/gpt-6-luna", True))
     if cf_acc and cf_tok:
         cf_ep = f"https://api.cloudflare.com/client/v4/accounts/{cf_acc}/ai/v1/chat/completions"
         providers.append((cf_ep, cf_tok, "@cf/meta/llama-3.3-70b-instruct-fp8-fast", False))
@@ -728,6 +765,77 @@ def run_scout_agent(
 def _strip_leading_emoji(text: str) -> str:
     # Remove accidental duplicate emoji(s) at the very start of hook_title
     return re.sub(r"^[\W_]*[\U0001F300-\U0001FAFF\u2600-\u27BF\uFE0F\u200D\s]+", "", (text or "").strip()).strip()
+
+
+def collaborative_review_news_posts(
+    posts: list[dict[str, Any]],
+    candidates: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Co-Thinker Editorial Review via APInex: checks factual fidelity against source snippets and sharpens hooks/clarity."""
+    apinex_keys = get_apinex_keys()
+    if not apinex_keys or not posts:
+        return posts
+
+    id_map = {idx: item for idx, item in enumerate(candidates)}
+    review_items = []
+    for p in posts:
+        art = id_map.get(p.get("article_id")) or {}
+        review_items.append(
+            {
+                "article_id": p.get("article_id"),
+                "source_title": art.get("title", p.get("raw_title", "")),
+                "source_summary": (art.get("summary") or "")[:700],
+                "draft": {
+                    "title_emoji": p.get("title_emoji", "🧬"),
+                    "hook_title": p.get("hook_title", ""),
+                    "paragraphs": p.get("paragraphs", []),
+                    "quote_box": p.get("quote_box", ""),
+                    "closing_question": p.get("closing_question", ""),
+                },
+            }
+        )
+
+    sys_p = (
+        "تو سردبیر همفکر و ناظر دقت علمی «آکادمی بیوانفورماتیک ایران» هستی. "
+        "پیش‌نویس خبرهای علمی تولیدشده توسط مدل نویسنده را همراه با خلاصه منبع اصلی دریافت می‌کنی.\n"
+        "وظیفه تو در همفکری با نویسنده:\n"
+        "۱. دقت علمی و صداقت: مطمئن شو هیچ عدد، درصد، ادعای آزمایش انسانی یا نام شرکتی خارج از منبع اصلی ساخته نشده باشد.\n"
+        "۲. قلاب و خوانایی: اگر hook_title یا quote_box کسل‌کننده، خشک یا زیادی طولانی است، روان‌تر و کوبنده‌ترش کن (فقط با تگ‌های <b> و <u>؛ کل متن هر پست ترجیحاً ۴۰۰ تا ۶۵۰ کاراکتر).\n"
+        "۳. اگر پیش‌نویس عالی و دقیق است، فقط اصلاحات جزئی انجام بده و اصل ساختار را حفظ کن.\n"
+        'فقط JSON معتبر برگردان: {"reviewed_posts": [{"article_id": int, "title_emoji": str, "hook_title": str, "paragraphs": [str], "quote_box": str, "closing_question": str}]}'
+    )
+    usr_p = json.dumps(review_items, ensure_ascii=False)
+
+    for apx_key in apinex_keys[:2]:
+        for model in ["free/claude-sonnet-4.6", "free/deepseek-v4.1-flash", "free/gpt-6-luna"]:
+            res = call_openai_compat_json(
+                APINEX_ENDPOINT,
+                apx_key,
+                model,
+                sys_p,
+                usr_p,
+                timeout=35,
+                use_json_mode=True,
+            )
+            reviewed = res.get("reviewed_posts") if isinstance(res, dict) else None
+            if isinstance(reviewed, list) and reviewed:
+                rev_by_id = {r.get("article_id"): r for r in reviewed if isinstance(r, dict)}
+                merged: list[dict[str, Any]] = []
+                for orig in posts:
+                    upd = rev_by_id.get(orig.get("article_id"))
+                    if upd and upd.get("hook_title") and isinstance(upd.get("paragraphs"), list) and upd["paragraphs"]:
+                        merged_item = dict(orig)
+                        merged_item["title_emoji"] = upd.get("title_emoji") or orig.get("title_emoji")
+                        merged_item["hook_title"] = upd["hook_title"]
+                        merged_item["paragraphs"] = upd["paragraphs"]
+                        merged_item["quote_box"] = upd.get("quote_box", orig.get("quote_box", ""))
+                        merged_item["closing_question"] = upd.get("closing_question", orig.get("closing_question", ""))
+                        merged.append(merged_item)
+                    else:
+                        merged.append(orig)
+                print(f"[INFO] Co-Thinker Editor ({model}) reviewed {len(merged)} news posts.")
+                return merged
+    return posts
 
 
 def validate_and_polish_posts(posts: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -767,10 +875,11 @@ def call_gemini(
     custom_query: str = "",
 ) -> list[dict[str, Any]]:
     gemini_keys = get_gemini_keys()
+    apinex_keys = get_apinex_keys()
     cf_acc = os.getenv("CF_ACCOUNT_ID", "").strip()
     cf_tok = os.getenv("CF_AI_TOKEN", "").strip()
-    if not gemini_keys and not os.getenv("OPENROUTER_API_KEY") and not os.getenv("GROQ_API_KEY") and not (cf_acc and cf_tok):
-        raise RuntimeError("No AI API key configured (GEMINI_API_KEY / GROQ_API_KEY / OPENROUTER_API_KEY / CF_AI_TOKEN).")
+    if not gemini_keys and not apinex_keys and not os.getenv("OPENROUTER_API_KEY") and not os.getenv("GROQ_API_KEY") and not (cf_acc and cf_tok):
+        raise RuntimeError("No AI API key configured (GEMINI_API_KEY / APINEX_API_KEY / GROQ_API_KEY / OPENROUTER_API_KEY / CF_AI_TOKEN).")
 
     preferred_model = os.getenv("GEMINI_MODEL", "").strip()
     models_to_try = ([preferred_model] if preferred_model else []) + [
@@ -944,8 +1053,11 @@ closing_question: ""
                     print(f"[WARN] Gemini call failed on {model} (key #{k_idx}): {exc}")
                     last_err = str(exc)
 
-    # Automatic Multi-Provider Failover: OpenRouter Free -> Groq -> Cloudflare Workers AI
+    # Automatic Multi-Provider Failover: APInex Free (25M/day) -> OpenRouter Free -> Groq -> Cloudflare Workers AI
     fallback_providers = []
+    for apx_key in apinex_keys[:2]:
+        for apx_model in ["free/gemini-4-hydrogen", "free/claude-sonnet-4.6", "free/deepseek-v4.1-flash", "free/gpt-6-luna", "free/qwen-3.8-max"]:
+            fallback_providers.append((APINEX_ENDPOINT, apx_key, apx_model, True))
     or_key = os.getenv("OPENROUTER_API_KEY", "").strip()
     groq_key = os.getenv("GROQ_API_KEY", "").strip()
     if or_key:
@@ -1487,7 +1599,7 @@ def _run_news_pipeline(
 
     has_any_ai = any(
         os.getenv(k, "").strip()
-        for k in ("GEMINI_API_KEY", "GROQ_API_KEY", "OPENROUTER_API_KEY", "CF_AI_TOKEN")
+        for k in ("GEMINI_API_KEY", "APINEX_API_KEY", "GROQ_API_KEY", "OPENROUTER_API_KEY", "CF_AI_TOKEN")
     )
     if dry_run and not has_any_ai:
         print("[DRY_RUN] No AI API key set; printing top 5 pre-scored candidates:")
@@ -1501,7 +1613,7 @@ def _run_news_pipeline(
             target_chat_ids,
             status_msg_id,
             60,
-            "در حال نگارش قلاب‌دار و علمی خبرها توسط ایجنت نویسنده...",
+            "در حال نگارش قلاب‌دار و همفکری چندمدله برای خبرها...",
         )
 
     selected_posts = call_gemini(
@@ -1511,6 +1623,9 @@ def _run_news_pipeline(
         custom_query=custom_query,
     )
     print(f"[INFO +{time.time() - t_start:.1f}s] Writer Agent produced {len(selected_posts)} posts.")
+
+    if selected_posts and get_apinex_keys():
+        selected_posts = collaborative_review_news_posts(selected_posts, top_candidates)
 
     if selected_posts:
         selected_posts = validate_and_polish_posts(selected_posts)
