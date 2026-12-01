@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-01",
-  "daily_post_count": 15,
+  "daily_post_count": 18,
   "seen": {
     "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai": {
       "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
@@ -780,6 +780,66 @@
     "https://pubmed.ncbi.nlm.nih.gov/43020458/": {
       "title": "Lipidomic remodelling during photosynthesis decline in kleptoplastidic sea slugs: glycolipids and sterols as candidate biomarkers of kleptoplasty.",
       "ts": "2026-12-01T10:26:00.062169+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/42725094/": {
+      "title": "Evolution of complex organelles in ocelloid-bearing dinoflagellates.",
+      "ts": "2026-12-01T10:29:47.573936+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/42847282/": {
+      "title": "Nitrogen-dependent regulation of nitrate reductase in coral symbioses.",
+      "ts": "2026-12-01T10:29:47.573936+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43044846/": {
+      "title": "Stepwise evolution of composite phenotypes underlies the emergence of photo-endosymbiosis.",
+      "ts": "2026-12-01T10:29:47.573936+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/42822425/": {
+      "title": "A high-confidence plant mitochondrial proteome via protein correlation profiling.",
+      "ts": "2026-12-01T10:29:47.573936+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/42704990/": {
+      "title": "Biohybrid microalgae living hydrogel with self-oxygenation and green-synthesized zinc nanoparticles to combat multidrug-resistant infections via transcriptional reprogramming.",
+      "ts": "2026-12-01T10:29:47.573936+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43027835/": {
+      "title": "Trichoderma-Synthesized Iron Oxide Nanoparticles Confer Vanadium Tolerance in Rice Through Multiple Defense Responses.",
+      "ts": "2026-12-01T10:29:47.573936+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43092487/": {
+      "title": "Beyond Urease Activity: Trait-Based Selection of Functional Bacteria for Microbially Induced Calcium Carbonate Precipitation.",
+      "ts": "2026-12-01T10:29:47.573936+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43082104/": {
+      "title": "Bipyridine Quaternary Ammonium Salts as Potential Photosynthesis Inhibitors with Excellent Safety.",
+      "ts": "2026-12-01T10:29:47.573936+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/42955380/": {
+      "title": "Chloroplast dysfunction under engineered nanoparticle stress: consequences for photosynthesis and plant growth.",
+      "ts": "2026-12-01T10:29:47.573936+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/42792880/": {
+      "title": "Developmental Transcriptome Profiling and WGCNA Identify Candidate Genes Associated with Sugar Accumulation and Fruit Enlargement in Lycium ruthenicum.",
+      "ts": "2026-12-01T10:29:47.573936+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/42764757/": {
+      "title": "A miRNA-mediated gene regulatory network supports seasonal plasticity in the temperate coral Astrangia poculata.",
+      "ts": "2026-12-01T10:29:47.573936+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.7717/peerj.21968": {
+      "title": "Interactive effects of planting density and fertilization rate on growth, development, photosynthetic characteristics, yield, and quality of summer soybean in the Huang-Huai-Hai region",
+      "ts": "2026-12-01T10:29:47.573936+00:00",
       "status": "skipped"
     }
   }
