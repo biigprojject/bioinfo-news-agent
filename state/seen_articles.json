@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-01",
-  "daily_post_count": 10,
+  "daily_post_count": 15,
   "seen": {
     "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai": {
       "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
@@ -725,6 +725,61 @@
     "https://www.biorxiv.org/content/10.64898/2026.11.28.769842v1": {
       "title": "Exploring Protein Conformational Pathways through Intrinsic Dynamics: ANM-LD Path, an Anisotropic Network Model with Langevin Dynamics",
       "ts": "2026-12-01T07:52:05.457982+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SVVNuOWFvd1doQUdzczZETUFpZzYxQk5IdHpCQ0wwb082LXd2d01mR2plLWVOekE0NG1QR2pOczMydGVCUGNLM2VLWEQ4UmlSQlU1NklRcGI1aDE1ak4xUVhUWXNidDkxVVlhejlQel85V21XZmc?oc=5": {
+      "title": "University of Tokyo and Others Achieve Fusion of Algae and Animal Cells; \"Planimal Cells\" Proliferate for 150 Generations",
+      "ts": "2026-12-01T10:26:00.062169+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/42962029/": {
+      "title": "Photosynthetic chimeric stem cells function as mitochondrial batteries.",
+      "ts": "2026-12-01T10:26:00.062169+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVXY4dFUwTGM5ZHZJbWxCN2tFQ0tEbldwNHFoWUVvLXJZaF9pQlV5Sjl5V0JyZVVBcUNxU3E4M2cycnhfbk94dGtRUzAyOVdBZWQxU1lPXzAxVGM0SkxtSnBUOHVDYTY0bm0tV3R4OGZRM1ZrcWR2LUREbjUyLVB2QkxtaGU2T3VVcExWQWNHSW1pc0pzUXN2R2d2SXl6SWFzY1FTQkJHazdsVEVjcU1GdU1fU2xNMEV1b0VfMW8zbnc0T2VPZ1JGN01IZ2bSAcwBQVVfeXFMUHRmQ1lfZ3JVLTVsSzNEbFQ2YjZKbEM1cHg0QlZEbEtZdHpqLThDX093UUx2R3JxTFE0SWZTNjhoRE0zaENKRkRYNmp3MWJXX0wtYlNpTmlKbVVsSW42UHplZHM4cGE5QWwzVjhiYUtGWTJnN3J5b1lsZ3oybV91M0wwYU1YZnFhajgzNG9YYzh0VkxqOGp2S2hBZlNvT0hwNDlIc2lMRG02aVc2VmJoSm5mLUlERWloMDJKMHJsNjQxc21YOTAtZ3h3cWVJ?oc=5": {
+      "title": "China team introduced plant-based photosynthesis in sick animals. They recovered",
+      "ts": "2026-12-01T10:26:00.062169+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/42803218/": {
+      "title": "Red light promotes sea slug growth while blue light increases longevity of stolen chloroplasts.",
+      "ts": "2026-12-01T10:26:00.062169+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxObEZDS09FLWJOeVJjbFY0N0lTVlRoSzZKX2tJRGRiSW5MQ3FrRW5LbVBTTGtXTDJ0YnMxUExjNHA0cUxERWdhN1dkd2E5NUUyd3NBNEZsVTB1MDFEU1hxWmZ2dVdwS1RYVC1KbV9IVnV5dFBuU1FTWHp3bHBpTkxEZFVfdjVBb1Y4ZGlrS21iUElxLTJhS2NadWxWM0RTeGlpd2lkUk5WVkZEXzZGNkM4MHNB?oc=5": {
+      "title": "ScienceAdviser: Making mammalian cells ‘photosynthetic’ could treat dry eye | Science | AAAS",
+      "ts": "2026-12-01T10:26:00.062169+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00eTVkbEpqSGxDSkNSMlotMzNwbTd6a1g5T3l0X3J0bVlqT2tPQV9Sc2dTcUt2cnpJR2QybUo3N3pxU3M1dzZuekN3YWYyZXo5RXdXRUtqbkYxNGVf?oc=5": {
+      "title": "Scientists create animal cell containing nearly an entire algal genome",
+      "ts": "2026-12-01T10:26:00.062169+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWHotTURjb2RFY0dXNTVaNDd3U0VTM3pWWVhNWC1QX05KV3JsemJNWUg1TU52TDAzd3dOYXFJaXJuc1RxODRFVWZsYnlkM2E2enN3blV0Q3lxWlMyZWI3N1FwMkcxSlJsOWQ1aE9ZX1dTdXV0Vm82RUM1bzROSDhJZ0RUYjg?oc=5": {
+      "title": "Animal cells stably retain nearly entire algal genome",
+      "ts": "2026-12-01T10:26:00.062169+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxONy05Nk9KcWhrUlJkUzVRM3hPMnczTjFmeE5BRHY1b2Y2ZU5aeGFaRVpjS0lKeUdtVURIcEZ0Qm41bmp5S1MweVVlenpPQmdieEtIc2xYYm9OM2VWYzhHRllMN0tWd3VteVM2WUdFNVVielZveG9McGlUS3pPTUhlSWxZNmJUVlZubUNwNVVB?oc=5": {
+      "title": "Japan team creates ‘planimal’ hybrid plant-animal cells in world first",
+      "ts": "2026-12-01T10:26:00.062169+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ldTMzYmhoOUx4dnVsX3BneUo5ZWFHQk80Z2xIdVBvaDRMd3lKMm16MzdvVGItaU1FNWo5aUVsRHZKYXdCMzBZWnFFN2syeUZpWkpwNDlWcnRzVjM3UGsw?oc=5": {
+      "title": "Natural photosynthetic system for restoring homeostasis of animal organelle interaction network",
+      "ts": "2026-12-01T10:26:00.062169+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVlZYbmQzZ0F2MWFMVWQ1TzJwT1NfdXlLZVdkY2UxRUVtcHp3NzE3Q3JxbzA1cFo4RGxDNWhzcFpKZGl6R1NIcWgxMHlpV0thYVR3N2pYR0czbGppeF9VYVFqWTFRNkNrd1BYbG9aSEo5Vy1nV0F5Z1pDU2pQaHdmSjNUQlhNT1FneWVLVjY5UTVEVkd1X01TLUxvY3lLQmlWbi1N?oc=5": {
+      "title": "Scientists make huge strides in their quest to create photosynthetic animals",
+      "ts": "2026-12-01T10:26:00.062169+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43020458/": {
+      "title": "Lipidomic remodelling during photosynthesis decline in kleptoplastidic sea slugs: glycolipids and sterols as candidate biomarkers of kleptoplasty.",
+      "ts": "2026-12-01T10:26:00.062169+00:00",
       "status": "skipped"
     }
   }
