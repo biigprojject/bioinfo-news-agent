@@ -29,7 +29,10 @@ export default {
         }
       );
       const data = await tgResp.json();
-      const moradiRef = await loadMoradiVoiceRef(env);
+      const [moradiRef, cmdSync] = await Promise.all([
+        loadMoradiVoiceRef(env),
+        registerTelegramCommands(env.TELEGRAM_BOT_TOKEN),
+      ]);
       return new Response(
         JSON.stringify(
           {
@@ -42,6 +45,7 @@ export default {
             workers_ai_bound: Boolean(env.AI),
             kv_memory_bound: Boolean(env.CHAT_MEMORY),
             moradi_voice_samples: moradiRef?.samples?.length || 0,
+            commands_registered: cmdSync.ok,
             telegram: data,
           },
           null,
@@ -70,6 +74,10 @@ export default {
     let chatId = "";
     try {
       const update = await request.json();
+      if (update.callback_query) {
+        await handleCallbackQuery(env, update.callback_query, gameUrl);
+        return new Response("OK", { status: 200 });
+      }
       const message = update.message || update.edited_message;
       const incomingAudio = extractAudioInfo(message);
       const incomingImage = extractImageInfo(message);
@@ -120,7 +128,7 @@ export default {
         const hasCmd = text.startsWith("/");
         const isReplyToBot = Boolean(message.reply_to_message?.from?.is_bot);
         const hasMention = (message.entities || []).some((e) => e.type === "mention");
-        const startsBotWord = /^(ربات|بات|بازی|سرگرمی|خبر|اخبار|خبرهای|امروز|آموزش|پست|ثبت\s*صدای|همفکر|همفکری|شورا)(?=\s|$|[!؟،.])/i.test(text);
+        const startsBotWord = /^(ربات|بات|بازی|سرگرمی|خبر|اخبار|خبرهای|امروز|آموزش|پست|ثبت\s*صدای|همفکر|همفکری|شورا|منو|دستورات|امکانات|راهنما)(?=\s|$|[!؟،.])/i.test(text);
         if (!hasCmd && !isReplyToBot && !hasMention && !startsBotWord) {
           return new Response("OK", { status: 200 });
         }
@@ -413,43 +421,54 @@ export default {
         return new Response("OK", { status: 200 });
       }
 
-      // Help / Start
-      if (/^\/(start|help)(@\w+)?$/i.test(text) || cleanText === "سلام" || cleanText === "راهنما") {
-        const helpMsg =
-          "👋 سلام! اینجا همکار محتواسازی و اخبار <b>آکادمی بیوانفورماتیک ایران</b> است:\n\n" +
-          "💬 <b>گفت‌وگو و ساخت محتوای آموزشی (فوری در ۲ ثانیه):</b>\n" +
-          "همین‌جا راحت با من صحبت کن، ایده بخواه، اصلاح بده («کوتاه‌ترش کن»، «این تیکه رو بازتر بگو»، «کپشن اینستا بده»، «منابع گیت‌هابشو بده»، «با امضا نهاییش کن»).\n" +
-          "• برای شروع بحث تازه: <code>/new</code> یا <b>موضوع جدید</b>\n\n" +
-          "🤝 <b>شورای همفکر چندمدله (Gemini + DeepSeek + GPT + Claude):</b>\n" +
-          "برای اینکه چند هوش مصنوعی با هم همفکری کنند و پخته‌ترین جواب را بدهند:\n" +
-          "• دستور یک‌باره: <code>/hamfekr سؤالت...</code> (یا داخل متن بنویس «با همفکری ...»)\n" +
-          "• روشن/خاموش کردن دائمی: <code>/hamfekr on</code> | <code>/hamfekr off</code>\n" +
-          "• وضعیت و لیست مدل‌های رایگان APInex: <code>/models</code>\n\n" +
-          "🎓 <b>آشنایی کامل با دوره‌ها و اساتید آکادمی:</b>\n" +
-          "کل سرفصل‌ها، ساعات، ابزارها و اساتید طرح ملی بیوانفورماتیک را بلدم! کافی بگی: «طبق سرفصل Bulk RNA-Seq دوره خودمون یه پست بساز» یا «ترکیبی از دوره ما و منابع گیت‌هاب بنویس».\n" +
-          "• مشاهده فهرست کل سرفصل‌ها: <code>/course</code> | افزودن اطلاعات جدید دوره: <code>/setcourse</code>\n\n" +
-          "🎙 <b>تبدیل ویس + تشخیص خودکار صدای آقای مرادی:</b>\n" +
-          "هر ویس یا فایل صوتی بفرستی دقیق تایپ می‌کنم. با دستور <code>/setmoradi</code> (ریپلای روی یک ویس نمونه) صدای آقای مرادی را ثبت کن تا از آن به بعد در پی‌وی و گروه خودکار شناسایی شود و دستورات داخل ویس را بی‌وقفه اجرا کنم!\n\n" +
-          "🖼 <b>خواندن دقیق متن عکس‌ها و اسکرین‌شات‌ها (OCR):</b>\n" +
-          "هر عکس، اسلاید، صفحه جزوه یا اسکرین‌شاتی بفرستی (با یا بدون سؤال)، تمام متن فارسی/انگلیسی داخلش را دقیق می‌خوانم و تحلیل می‌کنم.\n\n" +
-          "📥 <b>تحلیل یکپارچه پیام‌های فورواردشده:</b>\n" +
-          "حتی ۱۵+ پیام طولانی را هم‌زمان از کانال‌ها فوروارد کن تا همه را با هم تحلیل و جمع‌بندی کنم.\n\n" +
-          "📰 <b>اخبار علمی زنده (رصد ۴۰ پایگاه + طراحی تصویر اختصاصی خبر):</b>\n" +
-          "بگو: <b>۵ خبر از بیوانفورماتیک بفرست</b> یا <b>/news پاروویروس</b>\n\n" +
-          "🧠 بازی فکری: <code>/game</code> | 📡 وضعیت سرور: <code>/status</code>";
-        await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, helpMsg, gameMarkup, isGroup ? message.message_id : null);
+      // Advanced Interactive Menu & Help (/start, /help, /menu, /commands)
+      if (
+        /^\/(start|help|menu|commands)(@\w+)?$/i.test(text) ||
+        /^(سلام|راهنما|منو|منوی\s*ربات|دستورات|لیست\s*دستورات|امکانات)[!؟.\s]*$/i.test(cleanText)
+      ) {
+        if (env.CHAT_MEMORY) {
+          try {
+            const synced = await env.CHAT_MEMORY.get("tg:commands_v2_synced");
+            if (!synced) {
+              const syncRes = await registerTelegramCommands(env.TELEGRAM_BOT_TOKEN);
+              if (syncRes.ok) await env.CHAT_MEMORY.put("tg:commands_v2_synced", "1", { expirationTtl: 604800 });
+            }
+          } catch (_) {}
+        }
+        const menuPayload = await buildAdvancedMenuPayload(env, chatId, isGroup, gameUrl, "main");
+        await sendTelegram(
+          env.TELEGRAM_BOT_TOKEN,
+          chatId,
+          menuPayload.html,
+          menuPayload.replyMarkup,
+          isGroup ? message.message_id : null
+        );
         return new Response("OK", { status: 200 });
       }
 
       const rawReqText = cleanText || text;
 
-      // Inspect reply_to_message (ignoring status/help messages)
+      // Inspect reply_to_message (ignoring status/help/menu messages & detecting interactive ForceReply prompts)
       const replyMsg = message.reply_to_message;
       const replyAudio = extractAudioInfo(replyMsg);
       const replyImage = extractImageInfo(replyMsg);
       const replyRawText = (replyMsg?.text || replyMsg?.caption || "").trim();
-      const isStatusOrHelp = /^(⏳|✅|🎓 درخواست|📰 درخواست|👋 سلام|🧠|🤖 برای خبر|✨ گفت‌وگو|⛔|🎙 رونوشت|📥|🖼)/.test(replyRawText);
-      const isContentReply = Boolean(replyRawText && replyRawText.length >= 25 && !isStatusOrHelp);
+      const isPromptHamfekr = replyRawText.startsWith("🤝 سؤال یا ایده برای شورای همفکر") || replyRawText.includes("سؤال یا ایده برای شورای همفکر:");
+      const isPromptNews = replyRawText.startsWith("📰 جست‌وجوی خبر علمی موضوعی") || replyRawText.includes("جست‌وجوی خبر علمی موضوعی:");
+      const isPromptSetCourse = replyRawText.startsWith("📝 ثبت اطلاعات جدید دوره") || replyRawText.includes("ثبت اطلاعات جدید دوره:");
+      if (isPromptSetCourse && rawReqText && rawReqText.length >= 6) {
+        const savedCount = await appendCustomCourseNote(env, rawReqText);
+        await sendTelegram(
+          env.TELEGRAM_BOT_TOKEN,
+          chatId,
+          `✅ <b>اطلاعات جدید دوره در حافظه آکادمی ذخیره شد!</b>\n📚 تعداد یادداشت‌های تکمیلی فعال: <b>${toPersianDigits(savedCount)}</b>`,
+          null,
+          isGroup ? message.message_id : null
+        );
+        return new Response("OK", { status: 200 });
+      }
+      const isStatusOrHelp = /^(⏳|✅|🎓 درخواست|📰 درخواست|📰 جست‌وجوی|📝 ثبت اطلاعات|🤝 سؤال یا ایده|🤖 وضعیت هوش|🎛 منوی|👋 سلام|🧠|🤖 برای خبر|✨ گفت‌وگو|⛔|🎙 رونوشت|📥|🖼)/.test(replyRawText);
+      const isContentReply = Boolean(replyRawText && replyRawText.length >= 25 && !isStatusOrHelp && !isPromptHamfekr && !isPromptNews && !isPromptSetCourse);
 
       // 0.3) Triple-Engine Voice Transcription + Optional Moradi Speaker Recognition
       const activeAudio = incomingAudio || (replyAudio && /(تایپ|متن|بنویس|رونوشت|ترجمه|خلاصه|تبدیل|تشخیص|مرادی|transcribe|text)/i.test(rawReqText) ? replyAudio : null);
@@ -667,7 +686,7 @@ export default {
 
       const mem = await loadChatMemory(env, chatId);
       const naturalHamfekr = /(با\s*همفکری|همفکری\s*کن|همفکری\s*بگیر|شورای\s*همفکر|نظر\s*چند\s*(?:هوش|مدل)|چند\s*مدل\s*با\s*هم|مشورت\s*مدل)/i.test(rawReqText);
-      const useHamfekr = Boolean(forceHamfekrCmd || naturalHamfekr || mem.hamfekr_mode);
+      const useHamfekr = Boolean(forceHamfekrCmd || isPromptHamfekr || naturalHamfekr || mem.hamfekr_mode);
 
       // 0.35) Image OCR & Visual Content Analysis (reads Persian/English text inside photos, screenshots, slides & answers questions)
       const activeImage =
@@ -788,7 +807,7 @@ export default {
       }
 
       // 1) Decide if this goes to GitHub Actions (ONLY News requests — News has image generation)
-      const isNewsRequest = !forceEdu && isExplicitNewsIntent(text, rawReqText, forceNews, isContentReply);
+      const isNewsRequest = !forceEdu && !forceHamfekrCmd && !isPromptHamfekr && (isPromptNews || isExplicitNewsIntent(text, rawReqText, forceNews, isContentReply));
 
       if (isNewsRequest) {
         const parsed = await parseNewsRequest(rawReqText, env);
@@ -3010,13 +3029,349 @@ async function editTelegram(botToken, chatId, messageId, htmlText, replyMarkup =
     message_id: Number(messageId),
     text: htmlText,
     parse_mode: "HTML",
+    disable_web_page_preview: true,
   };
   if (replyMarkup) body.reply_markup = replyMarkup;
-  await fetch(`https://api.telegram.org/bot${botToken}/editMessageText`, {
+  const resp = await fetch(`https://api.telegram.org/bot${botToken}/editMessageText`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(body),
   });
+  try { return await resp.json(); } catch (_) { return null; }
+}
+
+async function answerCallbackQuery(botToken, callbackQueryId, text = "", showAlert = false) {
+  if (!botToken || !callbackQueryId) return;
+  try {
+    await fetch(`https://api.telegram.org/bot${botToken}/answerCallbackQuery`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        callback_query_id: callbackQueryId,
+        text: text ? String(text).slice(0, 190) : undefined,
+        show_alert: Boolean(showAlert),
+      }),
+    });
+  } catch (_) {}
+}
+
+async function registerTelegramCommands(botToken) {
+  if (!botToken) return { ok: false, error: "Missing botToken" };
+  const commands = [
+    { command: "menu", description: "🎛 منوی پیشرفته و دکمه‌های انتخاب دستورات" },
+    { command: "hamfekr", description: "🤝 شورای همفکر چندمدله (روشن/خاموش یا سؤال)" },
+    { command: "models", description: "🤖 وضعیت اتصال APInex و لیست مدل‌های رایگان" },
+    { command: "news", description: "📰 خبر علمی زنده + تصویر خبر (مثلاً /news CRISPR)" },
+    { command: "course", description: "🎓 سرفصل‌ها، ساعات و اساتید رسمی آکادمی" },
+    { command: "setcourse", description: "📝 افزودن نکته یا اطلاعات جدید دوره به حافظه" },
+    { command: "clearcourse", description: "🧹 پاک‌کردن یادداشت‌های سفارشی دوره" },
+    { command: "new", description: "✨ شروع گفت‌وگوی جدید و پاک‌کردن بحث قبلی" },
+    { command: "setmoradi", description: "🎙 ثبت یا بررسی نمونه صدای آقای مرادی" },
+    { command: "clearmoradi", description: "🗑 حذف نمونه صدای ثبت‌شده آقای مرادی" },
+    { command: "game", description: "🧠 بازی فکری تقویت حافظه و تمرکز" },
+    { command: "status", description: "📡 وضعیت زنده سرور خبر در GitHub Actions" },
+    { command: "id", description: "🆔 دریافت آیدی عددی چت یا گروه برای دسترسی" },
+  ];
+  try {
+    const scopes = [undefined, { type: "all_group_chats" }];
+    let lastOk = false;
+    for (const scope of scopes) {
+      const body = scope ? { commands, scope } : { commands };
+      const r = await fetch(`https://api.telegram.org/bot${botToken}/setMyCommands`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+      });
+      const d = await r.json().catch(() => null);
+      if (d?.ok) lastOk = true;
+    }
+    return { ok: lastOk };
+  } catch (e) {
+    return { ok: false, error: e?.message || "err" };
+  }
+}
+
+async function buildAdvancedMenuPayload(env, chatId, isGroup, gameUrl, page = "main") {
+  const mem = await loadChatMemory(env, chatId);
+  const hamfekrOn = Boolean(mem.hamfekr_mode);
+  const apxCount = getApinexKeys(env).length;
+  const gemCount = getGeminiKeys(env).length;
+  const stateLine = `⚡ همفکر دائمی: ${hamfekrOn ? "🟢 <b>روشن</b>" : "⚪️ <b>خاموش</b>"} | 🤖 APInex: ${apxCount ? `🟢 (${toPersianDigits(apxCount)})` : "⚪️"} | 💎 Gemini: ${toPersianDigits(gemCount)}`;
+
+  if (page === "more") {
+    const html =
+      `⚙️ <b>منوی پیشرفته — ابزارهای تخصصی، صدا، عکس و دوره</b>\n${stateLine}\n\n` +
+      `<b>فهرست دستورات تخصصی و توضیح کاربرد هرکدام:</b>\n\n` +
+      `• <code>/setcourse</code> — <b>ثبت اطلاعات جدید دوره:</b> افزودن تاریخ شروع، کد تخفیف یا تغییر استاد به حافظه دائمی آکادمی.\n` +
+      `• <code>/clearcourse</code> — <b>بازنشانی نکات دوره:</b> پاک‌کردن یادداشت‌های سفارشی و بازگشت به کاتالوگ رسمی.\n` +
+      `• <code>/setmoradi</code> — <b>ثبت/بررسی صدای آقای مرادی:</b> ارسال فایل محرمانه در پی‌وی یا ریپلای روی ویس برای تشخیص خودکار ایشان.\n` +
+      `• <code>/clearmoradi</code> — <b>حذف نمونه صدا:</b> پاک‌کردن صدای آقای مرادی از حافظه کلودفلر.\n` +
+      `• <code>/status</code> — <b>وضعیت سرور خبر:</b> مشاهده آخرین اجراهای GitHub Actions و خطای احتمالی.\n` +
+      `• <code>/game</code> — <b>بازی تقویت حافظه:</b> ۳ بازی فکری علمی تا آماده شدن خبرها.\n` +
+      `• <code>/id</code> — <b>دریافت آیدی چت:</b> پیدا کردن آیدی گروه یا پی‌وی برای اضافه کردن به دسترسی ربات.\n\n` +
+      `<b>قابلیت‌های خودکار (بدون نیاز به دستور):</b>\n` +
+      `• 🖼 <b>ارسال عکس/اسکرین‌شات:</b> استخراج دقیق متن فارسی/انگلیسی (OCR) و تحلیل تصویر.\n` +
+      `• 🎙 <b>ارسال ویس:</b> تبدیل خودکار به متن + تشخیص آقای مرادی و اجرای دستورات ویس.\n` +
+      `• 📥 <b>فوروارد دسته‌ای:</b> فوروارد هم‌زمان تا ۱۵+ پست کانال برای تحلیل و جمع‌بندی یکپارچه.\n\n` +
+      `👇 <i>یکی از گزینه‌های زیر را انتخاب کنید:</i>`;
+
+    const replyMarkup = {
+      inline_keyboard: [
+        [
+          { text: "📝 افزودن نکته دوره", callback_data: "cb:prompt_setcourse" },
+          { text: "🎙 وضعیت صدای آقای مرادی", callback_data: "cb:moradi_status" },
+        ],
+        [
+          { text: "🖼 راهنمای خواندن عکس (OCR)", callback_data: "cb:guide_ocr" },
+          { text: "📥 راهنمای فوروارد دسته‌ای", callback_data: "cb:guide_batch" },
+        ],
+        [
+          { text: "📡 وضعیت سرور خبر", callback_data: "cb:status" },
+          isGroup
+            ? { text: "🧠 بازی تقویت حافظه", url: gameUrl }
+            : { text: "🧠 بازی تقویت حافظه", web_app: { url: gameUrl } },
+        ],
+        [
+          { text: "🔄 ثبت دستورات در دکمه Menu /", callback_data: "cb:sync_commands" },
+          { text: "◂ بازگشت به منوی اصلی", callback_data: "cb:menu_main" },
+        ],
+      ],
+    };
+    return { html, replyMarkup };
+  }
+
+  const html =
+    `🎛 <b>منوی پیشرفته ربات آکادمی بیوانفورماتیک ایران</b>\n${stateLine}\n\n` +
+    `<b>دستورات اصلی (با توضیح کاربرد هر دستور):</b>\n\n` +
+    `• <code>/hamfekr</code> — <b>شورای همفکر چندمدله:</b> چند هوش مصنوعی (Gemini 4 + DeepSeek V4.1 + GPT 6 + جمع‌بندی Claude 4.6) هم‌زمان همفکری می‌کنند و پخته‌ترین جواب را می‌دهند.\n` +
+    `• <code>/models</code> — <b>وضعیت هوش مصنوعی‌ها:</b> تست زنده کلید APInex (۲۵M توکن روزانه) و لیست مدل‌های رایگان فعال.\n` +
+    `• <code>/news</code> — <b>دریافت خبر علمی زنده:</b> رصد ۴۰ پایگاه معتبر و ساخت خبر قلاب‌دار + تصویر اختصاصی (مثلاً <code>/news پاروویروس</code>).\n` +
+    `• <code>/course</code> — <b>سرفصل‌ها و اساتید آکادمی:</b> نمایش کامل دوره‌های گام اول تا سوم، ساعات و اساتید طرح ملی.\n` +
+    `• <code>/new</code> — <b>شروع گفت‌وگوی تازه:</b> پاک‌کردن حافظه بحث قبلی برای شروع موضوع جدید.\n\n` +
+    `💡 <i>نکته: هم می‌توانید همین‌جا دکمه‌های زیر را بزنید، هم کنار کادر تایپ روی دکمه <b>Menu (/)</b> بزنید تا لیست دستورات بالا بیاید!</i>`;
+
+  const replyMarkup = {
+    inline_keyboard: [
+      [
+        {
+          text: hamfekrOn ? "🟢 همفکر دائمی: روشن (کلیک = خاموش)" : "⚪️ همفکر دائمی: خاموش (کلیک = روشن)",
+          callback_data: "cb:hamfekr_toggle",
+        },
+      ],
+      [
+        { text: "🤝 پرسش از شورای همفکر", callback_data: "cb:prompt_hamfekr" },
+        { text: "🤖 وضعیت مدل‌های AI", callback_data: "cb:models" },
+      ],
+      [
+        { text: "📰 ۵ خبر علمی فوری", callback_data: "cb:news_5" },
+        { text: "🔍 خبر موضوعی دلخواه", callback_data: "cb:prompt_news" },
+      ],
+      [
+        { text: "🎓 سرفصل‌های آکادمی", callback_data: "cb:course" },
+        { text: "✨ شروع بحث جدید", callback_data: "cb:new_chat" },
+      ],
+      [
+        { text: "⚙️ ابزارهای پیشرفته (صدا، عکس، دوره، سرور) ▸", callback_data: "cb:menu_more" },
+      ],
+    ],
+  };
+  return { html, replyMarkup };
+}
+
+async function handleCallbackQuery(env, cb, gameUrl) {
+  const botToken = env.TELEGRAM_BOT_TOKEN;
+  const cbId = cb?.id;
+  const msg = cb?.message;
+  if (!botToken || !cbId || !msg?.chat?.id) return;
+
+  const chatId = String(msg.chat.id);
+  const messageId = msg.message_id;
+  const isGroup = msg.chat.type === "group" || msg.chat.type === "supergroup";
+  const rawAllowed = String(env.ALLOWED_CHAT_ID || "").trim();
+  const allowedList = rawAllowed.split(",").map((s) => s.trim()).filter(Boolean);
+
+  if (rawAllowed && rawAllowed !== "*" && !allowedList.includes(chatId)) {
+    await answerCallbackQuery(botToken, cbId, "⛔ این ربات خصوصی است.", true);
+    return;
+  }
+
+  const data = String(cb.data || "");
+  const gameMarkup = {
+    inline_keyboard: [
+      [
+        isGroup
+          ? { text: "🧠 بازی تقویت حافظه تا آماده شدن خبرها", url: gameUrl }
+          : { text: "🧠 بازی تقویت حافظه تا آماده شدن خبرها", web_app: { url: gameUrl } },
+      ],
+    ],
+  };
+
+  if (data === "cb:menu_main" || data === "cb:menu_more") {
+    await answerCallbackQuery(botToken, cbId);
+    const menu = await buildAdvancedMenuPayload(env, chatId, isGroup, gameUrl, data === "cb:menu_more" ? "more" : "main");
+    await editTelegram(botToken, chatId, messageId, menu.html, menu.replyMarkup);
+    return;
+  }
+
+  if (data === "cb:hamfekr_toggle") {
+    const memCur = await loadChatMemory(env, chatId);
+    const nextState = !memCur.hamfekr_mode;
+    await saveChatMemory(env, chatId, memCur.history, memCur.last_draft, nextState);
+    await answerCallbackQuery(
+      botToken,
+      cbId,
+      nextState ? "🟢 شورای همفکر دائمی روشن شد!" : "⚪️ حالت همفکر دائمی خاموش شد.",
+      false
+    );
+    const menu = await buildAdvancedMenuPayload(env, chatId, isGroup, gameUrl, "main");
+    await editTelegram(botToken, chatId, messageId, menu.html, menu.replyMarkup);
+    return;
+  }
+
+  if (data === "cb:models") {
+    await answerCallbackQuery(botToken, cbId, "در حال بررسی مدل‌ها...");
+    await sendTyping(botToken, chatId);
+    const rosterHtml = await checkApinexStatusHtml(env, chatId);
+    await sendTelegram(botToken, chatId, rosterHtml);
+    return;
+  }
+
+  if (data === "cb:course") {
+    await answerCallbackQuery(botToken, cbId, "در حال بارگذاری سرفصل‌ها...");
+    await sendTyping(botToken, chatId);
+    const kb = await fetchAcademyCourses(env);
+    await sendTelegram(botToken, chatId, formatAcademyOverviewHtml(kb));
+    return;
+  }
+
+  if (data === "cb:new_chat") {
+    await clearChatMemory(env, chatId);
+    await answerCallbackQuery(botToken, cbId, "✨ گفت‌وگوی جدید باز شد!");
+    await sendTelegram(
+      botToken,
+      chatId,
+      "✨ گفت‌وگوی جدید باز شد!\nموضوع یا ایده‌ای که می‌خوای رویش کار کنیم رو بفرست تا با هم بسازیمش."
+    );
+    return;
+  }
+
+  if (data === "cb:status") {
+    await answerCallbackQuery(botToken, cbId, "در حال استعلام از گیت‌هاب...");
+    await sendTyping(botToken, chatId);
+    const statusHtml = await checkGitHubActionsStatus(env);
+    await sendTelegram(botToken, chatId, statusHtml);
+    return;
+  }
+
+  if (data === "cb:moradi_status") {
+    const existingRef = await loadMoradiVoiceRef(env);
+    const count = existingRef?.samples?.length || 0;
+    await answerCallbackQuery(botToken, cbId);
+    await sendTelegram(
+      botToken,
+      chatId,
+      count
+        ? `🎙 <b>وضعیت صدای آقای مرادی:</b> 🟢 فعال (${toPersianDigits(count)} نمونه چندتناژی به‌صورت محرمانه در کلودفلر ذخیره است).\n\nهر ویسی از ایشان در پی‌وی یا گروه بفرستید خودکار تشخیص داده می‌شود.\n• حذف نمونه صدا: <code>/clearmoradi</code>`
+        : "🎙 <b>وضعیت صدای آقای مرادی:</b> ⚪️ هنوز نمونه‌ای ثبت نشده است.\n\nفایل خصوصی <code>moradi_voice_refs_PRIVATE.json</code> را در پی‌وی بفرستید یا روی یک ویس واضح ریپلای بزنید و بنویسید <code>/setmoradi</code>."
+    );
+    return;
+  }
+
+  if (data === "cb:sync_commands") {
+    const res = await registerTelegramCommands(botToken);
+    await answerCallbackQuery(
+      botToken,
+      cbId,
+      res.ok ? "✅ لیست دستورات در دکمه Menu / تلگرام ثبت شد!" : "⚠️ خطا در ثبت منوی تلگرام.",
+      true
+    );
+    return;
+  }
+
+  if (data === "cb:news_5") {
+    await answerCallbackQuery(botToken, cbId, "📰 در حال ثبت درخواست ۵ خبر علمی...");
+    const parsed = await parseNewsRequest("۵ خبر علمی داغ و مهم بفرست", env);
+    const topicLabel = parsed.persian_topic || parsed.english_topic || "حوزه‌های منتخب";
+    const reqDesc = `📰 درخواست <b>${toPersianDigits(parsed.count)} خبر</b> درباره <b>${escapeHtml(topicLabel)}</b> ثبت شد.`;
+    const statusResp = await sendTelegram(
+      botToken,
+      chatId,
+      `${reqDesc}\n\n<code>[▓░░░░░░░░░] ۱۰٪</code>\nدر حال بیدار کردن سرور پردازش...`,
+      gameMarkup
+    );
+    const statusMsgId = statusResp?.result?.message_id ? String(statusResp.result.message_id) : "";
+    const triggered = await triggerGitHubWorkflow(env, {
+      topic: parsed.english_topic,
+      count: String(parsed.count),
+      custom_query: "۵ خبر علمی داغ و مهم بفرست",
+      on_demand: "true",
+      reply_chat_id: chatId,
+      status_message_id: statusMsgId,
+      game_url: gameUrl,
+      mode: "news",
+      edu_images: "false",
+      reply_context: "",
+      aspect_ratio: "post",
+      design_spec: "",
+    });
+    await finalizeDispatchStatus(botToken, chatId, statusMsgId, reqDesc, triggered, gameMarkup);
+    return;
+  }
+
+  if (data === "cb:prompt_hamfekr") {
+    await answerCallbackQuery(botToken, cbId);
+    await sendTelegram(
+      botToken,
+      chatId,
+      "🤝 <b>سؤال یا ایده برای شورای همفکر:</b>\nهمین پیام را ریپلای کن و سؤالت یا متنت را بنویس تا چند هوش مصنوعی هم‌زمان همفکری کنند.",
+      { force_reply: true, selective: true, input_field_placeholder: "سؤال یا ایده را اینجا بنویس..." }
+    );
+    return;
+  }
+
+  if (data === "cb:prompt_news") {
+    await answerCallbackQuery(botToken, cbId);
+    await sendTelegram(
+      botToken,
+      chatId,
+      "📰 <b>جست‌وجوی خبر علمی موضوعی:</b>\nموضوع و تعداد خبر را همین‌جا بنویس (مثلاً: <code>۳ خبر از CRISPR</code> یا <code>پاروویروس</code>):",
+      { force_reply: true, selective: true, input_field_placeholder: "مثلاً: ۳ خبر از طراحی دارو با AI" }
+    );
+    return;
+  }
+
+  if (data === "cb:prompt_setcourse") {
+    await answerCallbackQuery(botToken, cbId);
+    await sendTelegram(
+      botToken,
+      chatId,
+      "📝 <b>ثبت اطلاعات جدید دوره:</b>\nمتن نکته جدید، تاریخ شروع یا کد تخفیف را همین‌جا بنویس تا در حافظه آکادمی ذخیره شود:",
+      { force_reply: true, selective: true, input_field_placeholder: "مثلاً: شروع گام جدید ۱۵ آذر با ۲۰٪ تخفیف..." }
+    );
+    return;
+  }
+
+  if (data === "cb:guide_ocr") {
+    await answerCallbackQuery(botToken, cbId);
+    await sendTelegram(
+      botToken,
+      chatId,
+      "🖼 <b>راهنمای خواندن عکس و اسکرین‌شات (OCR):</b>\nکافی است عکس، اسلاید یا اسکرین‌شات را مستقیماً در چت (یا به‌صورت فایل تصویر) بفرستی. بدون نیاز به دستور، تمام متن فارسی/انگلیسی داخل تصویر استخراج و تحلیل می‌شود (اگر سؤالی هم توی کپشن بنویسی دقیق به همان جواب می‌دهد)."
+    );
+    return;
+  }
+
+  if (data === "cb:guide_batch") {
+    await answerCallbackQuery(botToken, cbId);
+    await sendTelegram(
+      botToken,
+      chatId,
+      "📥 <b>راهنمای تحلیل دسته‌ای پیام‌های فورواردشده:</b>\nمی‌توانی هم‌زمان حتی ۱۵ تا ۲۰ پست طولانی از کانال‌های مختلف را فوروارد کنی. ربات چند ثانیه صبر می‌کند تا همه برسند، سپس یک تحلیل جامع و شماره‌گذاری‌شده از تمام پیام‌ها ارائه می‌دهد."
+    );
+    return;
+  }
+
+  await answerCallbackQuery(botToken, cbId);
 }
 
 function getBrainGameHtml() {
