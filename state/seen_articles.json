@@ -1,5 +1,81 @@
 {
-  "daily_date": "",
-  "daily_post_count": 0,
-  "seen": {}
+  "daily_date": "2026-12-01",
+  "daily_post_count": 2,
+  "seen": {
+    "https://www.nature.com/articles/s41592-026-03332-2": {
+      "title": "Tissue reconstruction with generative AI",
+      "ts": "2026-12-01T15:47:27.115475+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.30.770199v1": {
+      "title": "fastmixture2: Scalable genetic ancestry estimation for biobank-scale cohorts and beyond",
+      "ts": "2026-12-01T15:47:27.115475+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.30.770306v1": {
+      "title": "COMET: Inferring Cell-State Transitions and Gene Regulatory Networks from Unpaired Single-Cell Multiomics",
+      "ts": "2026-12-01T15:47:27.115475+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2611.40569v1": {
+      "title": "Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models",
+      "ts": "2026-12-01T15:47:27.115475+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxORDFwTEFUWndKLW1DY3YwVkFLSzdDdlQ2RzVjUVR2N3RQLUExZW9uTnFGRDF3M2ZjLWhxOHN5V1d0cS1FTXN1MkdwTmFwWHdmeEpPbDR5QWRuZ21aRng0OU04UFZIU3FoSjVxS2Q4dlJVdU1NRS1KdmwtdVluTmx6YWRyMGFZcW8zYlJVMjBzNktfN1U3cHF4ZVI3SQ?oc=5": {
+      "title": "OpenAI launches exam for AI drug discovery models",
+      "ts": "2026-12-01T15:47:27.115475+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.28.769865v1": {
+      "title": "DNA Methylation Signatures of Substance Use in People with HIV: A Cross-Cohort Analysis",
+      "ts": "2026-12-01T15:47:27.115475+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.29.769972v1": {
+      "title": "CreatiPhage-1.5: An improved DNA language model for bacteriophages",
+      "ts": "2026-12-01T15:47:27.115475+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.29.770075v1": {
+      "title": "AMORA: a controlled AI agent for traceable multi-omics analysis",
+      "ts": "2026-12-01T15:47:27.115475+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.24.769054v1": {
+      "title": "Does the BioEmu2 Preview Improve on BioEmu-1 for Protein Conformational Ensembles?",
+      "ts": "2026-12-01T15:47:27.115475+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03328-y": {
+      "title": "Key determinants of T cell epitope recognition revealed by TCR specificity profiles",
+      "ts": "2026-12-01T15:47:27.115475+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03311-7": {
+      "title": "SLAy-ing oversplitting errors in high-density electrophysiology spike sorting",
+      "ts": "2026-12-01T15:47:27.115475+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03248-x": {
+      "title": "Physics-based, data-driven cell-scale membrane simulations with HMFF",
+      "ts": "2026-12-01T15:47:27.115475+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.29.769981v1": {
+      "title": "CreatiPhage-Prot: Towards modular phage genome design with a fill-in-the-middle protein language model",
+      "ts": "2026-12-01T15:47:27.115475+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.29.769963v1": {
+      "title": "Memory-guided soft clustering for efficient single-cell integrationwith HarmonyEMA",
+      "ts": "2026-12-01T15:47:27.115475+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.29.769971v1": {
+      "title": "Condensin I preserves the linear order of human mitotic chromosomes by restraining condensin II and topoisomerase IIα",
+      "ts": "2026-12-01T15:47:27.115475+00:00",
+      "status": "skipped"
+    }
+  }
 }
