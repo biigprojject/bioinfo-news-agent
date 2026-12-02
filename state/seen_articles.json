@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-02",
-  "daily_post_count": 3,
+  "daily_post_count": 5,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -150,6 +150,81 @@
     "https://www.genengnews.com/topics/bioprocessing/new-technology-strategy-opens-new-opportunities-for-milliporesigma": {
       "title": "New Technology Strategy Opens New Opportunities for MilliporeSigma",
       "ts": "2026-12-02T06:01:36.697657+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXdwcXAtMHdYQUh3SHhWbTA0RkFGakI0Z3U0VlVWMXN6SWNDcXZYb2l0NnhBS1pkWEVhSlQxQWt0VU1ZcV9qWGNNU2t2cG1hSEt5TThGZ2JoUEFOY2dESkdnQUpWVVpwcDRSMW9KVklKYXVuUW9XVGc3d25VTTdDWXlGdHNJdnBLWFRzMGlVUXRjQVV5Sm5CMEh1VzlEZ3EwLXM2Z0ExRUxoMDZGdU5rTURqMTRDZnpCQzkzbTluYjBqN2VpamM3RQ?oc=5": {
+      "title": "Google DeepMind launches lightweight CellGemma model to accelerate cancer treatment research",
+      "ts": "2026-12-02T12:29:30.780543+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVWhMWTRmdnJZRlVBZzRNLWhQUENQTXp5ZDJTd09vMGpSWHgyQXBWWUk2RUhQR1JCZ19UZEFnOWlGTW4wTzNtanZEeGQwd0dVMjBFRXJ3MkVRNkZNOUZhZHk5NTVxWFVMUkRkZXkwbjJvVS16dEZwdDlHNUxFelNDd1BrQ2ZKdzgtdktWU0I2clhNR0d1eGYwMWtHVkdqWHJJMDAxblFKbTMxUG1DYjZRZXZZQUhGazRHTkVLdEVWRnlxM3RGbTFCak8xMjdWN25RYWFIOXpJZkhEaG5LUHBKeEpoY1lIY28wZEtaRFZjVUM?oc=5": {
+      "title": "CellGemma: Google DeepMind’s New AI Model Identifies Drugs That Help CAR T-Cells Fight Resistant Cancer",
+      "ts": "2026-12-02T12:29:30.780543+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkJnX0YwNnRzcnhKRDFDcG5za3UzMDhPb2poeG85V2ZKYWtKLUtnalctSFMzTUJ2c1lsQm0xQ05oZUMzRTBYUWxBQUgxQjFRZ1l6OV9jYVpINnpmNXN3cEtaSUFtakR5V2dicEgxN0o1T3RpM3puUEF2NGFGc2RTaFJ5US02ajIyYXNaSmdYNkNDUEhzVGfSAZYBQVVfeXFMUDJCZ19GMDZ0c3J4SkQxQ3Buc2t1MzA4T29qaHhvOVdmSmFrSi1LZ2pXLUhTM01CdnNZbEJtMUNOaGVDM0UwWFFsQUFIMUIxUWdZejlfY2FaSDZ6ZjVzd3BLWklBbWpEeVdnYnBIMTdKNU90aTN6blBBdjRhRnNkU2hSeVEtNmoyMmFzWkpnWDZDQ1BIc1Rn?oc=5": {
+      "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+      "ts": "2026-12-02T12:29:30.780543+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnRXoxM2JFTDFrVGE1aTFzYzJXckRZbC1Ick5ScTEyN1NqcHEydVdrbWZOb180V2Y0azMtUXNzaUUtd1ZIYVpMb3B4TUdVLXBjZHZ6RUtiUUFPVlpYNFZXenJKTDNjMldXOFNTd0NFQmxkWWNBNWc?oc=5": {
+      "title": "Google DeepMind Unveils Open CellGemma Model That Predicts Cell Reactions to Drugs",
+      "ts": "2026-12-02T12:29:30.780543+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZFNIVlhGQ2JTTHNDM0VBN3hlSFduRXJjZHhHVWY5aHhDNXQ0amkwYmVUbzhSTlg5Z2tNX2ItdEJzOTNxQTJnd0Z2RVhMcENKOVNrYzNHaFJ2S2xLOWxnRGo0bm5Qa0xYaG80MC1XT19vUk1EREJtczh4MzRieDRfSmx0REpDZXFIQW1Gb0lfSFpwdHk4ekpvX2pBd2E?oc=5": {
+      "title": "Google DeepMind’s CellGemma uses AI to identify potential cancer treatment strategies",
+      "ts": "2026-12-02T12:29:30.780543+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMndmcFllNjNWNVFtam8tT0JOaWNreU9Ic1E2MFBnR2xfb051ZlUzUDVBSG5VVmk2OTJDUndjSldpeVh1aTFETzU5ZFdxVXlDTnBYZHlQZ1hnMEMyMktac09kbFdTSkFtZ2ZGNkhvckpIUVd2cHJoOWZ3S21EZE5LR3BjU0xaTmhVeVBJbGlKNHYwN2kwdXZz?oc=5": {
+      "title": "How Google’s CellGemma model could improve cancer research – and AI’s reputation",
+      "ts": "2026-12-02T12:29:30.780543+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNd1JJaXNldTJndzRHOGQyc2xNZjJNclBsV0ZMbnoxbTR5OVYwQlBHT3VUNjY5NFdIMFEtS0dWS1lEcUdIZlRmOFljUGlEaXFLd21uUUs0MnlwWkhRX3JrRGhPVTM5WjlaOVhaZk1IMDhTejZEQ3NyMmRiMU03NXFsLVE1em41a3prTm84NUJYMHNlOGcxN3otM2s5NnlaaXlmSzUwNHFCM2FSNmszSDBnN3pkRGpGajF3c1BQeGRXVHZyVjktY2pMaTd4MDc5RWZ1YVR3d3hTUHctdjFSa0xOYWVR?oc=5": {
+      "title": "Google DeepMind Releases CellGemma: Three of Five Ranked Drugs Raised GPNMB Protein in Thyroid Cells",
+      "ts": "2026-12-02T12:29:30.780543+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSGtlMXpXb2M2ZWFfYXdBTElqWWFFZ2UwU2tzZDdQU0F3OElSTzh3SUNWNXJvbm1JQW5MR28tRE90REp4RkpORXhOTnFPUXRTY2syeHBCcjh4c2VURWN1T3BranRndS03U1Z1MUJNVTVZME5hTkJrVFJidTIwb0tDN3FGNEQwM29ZcGJLejZnVXZ1MXBBbVVz?oc=5": {
+      "title": "DeepMind releases CellGemma, an open model that predicts how cells react to drugs",
+      "ts": "2026-12-02T12:29:30.780543+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaUNzN0UxSUR3ZDlFYTJEV2ZiaDY0T29YUGZxal9LZXpWa3YycXptaWVqWXBhc0o4VkcweWk0WVd5ZE4wSkM1MVVaSURPSHc5eTNuMXhVOWsyZjV5ZXA2M3pJSGYtUF9rME5OQ1dpV0lvdkswM1YxdzBhRlZjN3dwZzlzdUg5aDZNRUE2cDA1WFg4TzFVaG5z?oc=5": {
+      "title": "Google DeepMind releases CellGemma to predict cell responses",
+      "ts": "2026-12-02T12:29:30.780543+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMigwNBVV95cUxOUWhDRm9vZUU3VDJyQmVXbllwWXF1V3FwdjVSR3NXMEtwUUd6dEo5b1VmNXBjZlV3VGV2RzZ4cmtxbGJKTUhBV2FMNjJIbDR1LWZLU2ZHUms2ZW95MDYwVHlLUzloTGpER1RNY3g3eXp2TTNjdkVETVJOQjJHeW15R3FJWmVjckhyakJLdC11aGcyczczRVR1dWdzNnZsRGlna0V4QjE2NDZuVDI0T0Q3ancxVDBzcjBVNG13RUo5SU9tdEc2d1dvMXBfMS1mNFdYNllvb1hoMGF2Y1I0UG9kUFlaVzZrcWlJeEstVzM5bDhEMUFYZHQ5TVZFejUydFNleWFFNG1JVVNRcmxwdzMwdlpwQV80eEQ1MEZZX2pDN1BrSURzOXpWX2dEaHNzZWgxNHdJM2tDaUJPVHlKYkRhWlNPVi01eDNIOHZmUUVmcnVWWTNDQkhqdnZoVWhnM05vQ3ZTRGttSmJZbXJQdUhjOEU0MzNkZnh1MUFiZE1uNU5BalHSAYgDQVVfeXFMUFJzVTZqTDJscGxNdk1zYUFUcmxjTWYzLTZNR2s1Q1RjN3A5LThPQ200S3JYZnRWbWQ1dEFiYUdsU09aMFpLZlBFTVBPdjg1T3ljMGpRZGxrR3JBMllJSFA1M1YyRWJRbFVpdXJaNVFidkx0Mms4NjZOUllhd3RiTDRuZkNVQkU0QWdMa3BvUDctMGJsYmZGY2tVLVhLc1hOMkxYVENfaGNrTng0Vk0wbEZmREhGUG1lUi14bU1ydU9zY1VzTi16V0FNWnYtcU5zRGZpcVRwNXN6N0U5ZlppYXVOeVhQU3NBYjA3djBSX2t4QXA1aFc3dDN3VzJxWXg5c1VFTnhpSTdUT3JIZ3EzeEFnLUdSLUlBXzg1c0tOUmZuRUF5anltTWRvaHMwNWx1Q1otR1BkNGtOeTNhSEFBSC1vZzdkUGdDYXhtemJDM0I0WS1YbHdPTXVFZGtJenZLQzVzTkpaV0pXRWo1WXczTTN3MWxwSnFTNjdZcUxDWDhwaE82MmkyVWI?oc=5": {
+      "title": "Sundar Pichai shares how Google's new open foundation model CellGemma can predict way human cells react t",
+      "ts": "2026-12-02T12:29:30.780543+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOE1ZTFRrSFEtMndpVE1Nb240UmdpZEdXaGJWQVdBY2tKS3NrRk5yV2IxcUhQcTRLamd3SnVES0JwWFdGOW94QllPSjlZang1eHBZbWNzSld2cHBKWVU2UjhZRlEtS1lZaHZVaDJHa0pWN243S1JBZlAtNmFZeTZBd1VQWHFmQlQ0ZktLTGRjV0F5b2JHT2ZrZEotMjZpZUFVQUE?oc=5": {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "ts": "2026-12-02T12:29:30.780543+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxORGdzdVVYeGlzbU1xOThJa3FhalJ3aDZQdzd3Y3I3bjM4V1BLWldtekwyR1YweUJOWUNGVGtQX0ppb054Ymgya3RUWFBOWmgxcWNzNV9RZlRVWVVVLURsLWlfdDZnT1JjWUZwQkt4ZVNVQUg3UXVjbnc5OFY5eEFHR2hLM2lJdkxRaEd3VFFxS3VVdw?oc=5": {
+      "title": "Google DeepMind Releases CellGemma for Virtual Cancer Drug Screens",
+      "ts": "2026-12-02T12:29:30.780543+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vMHI1RmUzMTRocmZuV1RNYmJOdlRuZkJsdjlKUXlIUDJXR3hwTmhDSHpsWEpPNnRaMFE0RUJRa0Q1RkFXNkJUaGRSWHptRWFiLUltZWRMZ0I0UTRZVGwxREJYb2liYW5EMlFkTGVySlFQRnpEZ3VJNA?oc=5": {
+      "title": "Google DeepMind’s CellGemma predicts how cells respond to cancer treatments",
+      "ts": "2026-12-02T12:29:30.780543+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGNFZ3V4cHRkTDhZeVl5V1h0RVA0N2UyMUhkdGRSdGl4ZlZZbVFId25idW5vWkJQYjFrUnpRclpPdnljOHo4TUVlb1FORWF1a2x0cmdST2N5U0J5RlhYYXdJTnBkOU13YUpjQVNIQW1vUUdjR2U1eWt3b2t0N1lUeEI4UQ?oc=5": {
+      "title": "CellGemma: Google AI model screens cancer treatment options virtually",
+      "ts": "2026-12-02T12:29:30.780543+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcjdPclY0NWhVbjF2cHMzOU5Yc29vMlpIZjhQTmtBbHd4NE8wZS1wQ29JQW03SkFCWHk4bHdmV1JZOUVoalY5QnZ6cFJJaDRSdExTYzIyUkhwOFBVRjN5eVJ6MFJIc1k3TkU2eW1XODVFamZqRHJDVHdnSG5Jc1U2WEpUQVBFd2FFcllKRXI4ekwwd0FlckdJV29mLVBNU0VZVGo5NFJrWnBmdGRCR0JBUHdnU3M2WVRQT0RGcVhubDJlMjktejY4NW1CMEJLRVR2N0E1ajZ4N0hGT01USGVObjU2V1c1OW5xTDlPUHJzaVNvaU9EV2lXeGZ3OVZNQdIBgwJBVV95cUxQSWNXNDZ4WktjQ3Zic09qeG1sWmh4Mmo1VG9ZMGJLSndfcjVhUmJGTFhhMXFHdm5pWkh5bFhWN2d4djAtZ0hiYjg4b1BLaVhqZzZzMnZBR1M1Q3BMY1EyOUFKY19RX0VUZEdyOF9tOWVKVUJYRzNkSmVlSHluSThZNzB0Mm02MjlYTGhsYnBpdFprSG9YMTd1cFdJcGw2cFdnMXF5VUhNbmdzcFFGR1dLSm5BcTNuZTR1QVdPYUtaV3Q4QWs4dEgxbkxaUk5pRTd3b0NQbS1PRXJIRWRySG5NVlI5TF9iRHpDVTVuNERQd1cyNzRJczI1UTFjRFhORDZLVGxV?oc=5": {
+      "title": "Google just gave every cancer lab a free AI tool that runs on a single computer, it is called CellGemma",
+      "ts": "2026-12-02T12:29:30.780543+00:00",
       "status": "skipped"
     }
   }
