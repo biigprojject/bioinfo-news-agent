@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-03",
-  "daily_post_count": 3,
+  "daily_post_count": 6,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -300,6 +300,81 @@
     "https://www.nature.com/articles/s41592-026-03318-0": {
       "title": "Cells as single-molecule protein proximity networks",
       "ts": "2026-12-03T01:49:56.052803+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.770703v1": {
+      "title": "Toward Bounded Recursive Self-Improvement in Protein Design",
+      "ts": "2026-12-03T01:52:37.711333+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.770521v1": {
+      "title": "A colon epithelial regulatory atlas reveals candidate non-coding somatic drivers across 5224 colorectal cancer genomes",
+      "ts": "2026-12-03T01:52:37.711333+00:00",
+      "status": "sent"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014150": {
+      "title": "PhagePickr: A bacteria-centric computational tool for designing resistance-aware phage cocktails",
+      "ts": "2026-12-03T01:52:37.711333+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.770639v1": {
+      "title": "A heart cell atlas reveals cell-type diversity enabling prediction of disease severity and drug response",
+      "ts": "2026-12-03T01:52:37.711333+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03357-7": {
+      "title": "A foundation model with applications in super-resolution STED microscopy",
+      "ts": "2026-12-03T01:52:37.711333+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03358-6": {
+      "title": "A self-supervised foundation model for robust and generalizable representation learning in STED microscopy",
+      "ts": "2026-12-03T01:52:37.711333+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02836-z": {
+      "title": "Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis",
+      "ts": "2026-12-03T01:52:37.711333+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43122934/": {
+      "title": "DIGEX-Curve: Predicting Drug-Induced Gene Expression Profiles through Continuous Dose-Response Curve Modelling.",
+      "ts": "2026-12-03T01:52:37.711333+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.770370v1": {
+      "title": "PathwayCCA: Jointly Linking Multiomic Alterations in Cancer to Pathway Dysregulation",
+      "ts": "2026-12-03T01:52:37.711333+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.30.770141v1": {
+      "title": "Verifiable versioning of biological sequences enables exact incremental reanalysis",
+      "ts": "2026-12-03T01:52:37.711333+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.770583v1": {
+      "title": "Recurrent introner turnover within Micromonas pusilla populations shapes intron evolution and gene function",
+      "ts": "2026-12-03T01:52:37.711333+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.770441v1": {
+      "title": "IMPC Metabolic Data Explorer: An Interactive Resource for Investigating Genetic Determinants of Metabolic Phenotypes in Mice",
+      "ts": "2026-12-03T01:52:37.711333+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014964": {
+      "title": "Assembling ensembles: A typology for approaches across disciplines",
+      "ts": "2026-12-03T01:52:37.711333+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014980": {
+      "title": "Coupling mathematical modeling with a novel human intestinal stem cell system to understand feedback regulation during planar cell polarity",
+      "ts": "2026-12-03T01:52:37.711333+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014876": {
+      "title": "Sparse networks of conformational fluctuations communicate digital signals within proteins",
+      "ts": "2026-12-03T01:52:37.711333+00:00",
       "status": "skipped"
     }
   }
