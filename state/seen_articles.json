@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-02",
-  "daily_post_count": 5,
+  "daily_date": "2026-12-03",
+  "daily_post_count": 3,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -225,6 +225,81 @@
     "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcjdPclY0NWhVbjF2cHMzOU5Yc29vMlpIZjhQTmtBbHd4NE8wZS1wQ29JQW03SkFCWHk4bHdmV1JZOUVoalY5QnZ6cFJJaDRSdExTYzIyUkhwOFBVRjN5eVJ6MFJIc1k3TkU2eW1XODVFamZqRHJDVHdnSG5Jc1U2WEpUQVBFd2FFcllKRXI4ekwwd0FlckdJV29mLVBNU0VZVGo5NFJrWnBmdGRCR0JBUHdnU3M2WVRQT0RGcVhubDJlMjktejY4NW1CMEJLRVR2N0E1ajZ4N0hGT01USGVObjU2V1c1OW5xTDlPUHJzaVNvaU9EV2lXeGZ3OVZNQdIBgwJBVV95cUxQSWNXNDZ4WktjQ3Zic09qeG1sWmh4Mmo1VG9ZMGJLSndfcjVhUmJGTFhhMXFHdm5pWkh5bFhWN2d4djAtZ0hiYjg4b1BLaVhqZzZzMnZBR1M1Q3BMY1EyOUFKY19RX0VUZEdyOF9tOWVKVUJYRzNkSmVlSHluSThZNzB0Mm02MjlYTGhsYnBpdFprSG9YMTd1cFdJcGw2cFdnMXF5VUhNbmdzcFFGR1dLSm5BcTNuZTR1QVdPYUtaV3Q4QWs4dEgxbkxaUk5pRTd3b0NQbS1PRXJIRWRySG5NVlI5TF9iRHpDVTVuNERQd1cyNzRJczI1UTFjRFhORDZLVGxV?oc=5": {
       "title": "Google just gave every cancer lab a free AI tool that runs on a single computer, it is called CellGemma",
       "ts": "2026-12-02T12:29:30.780543+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.770450v1": {
+      "title": "Caliburn codec enables practical gigabyte-scale DNA data storage",
+      "ts": "2026-12-03T01:49:56.052803+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.770423v1": {
+      "title": "CNATrace uncovers hidden karyotypic confounders in cell lines",
+      "ts": "2026-12-03T01:49:56.052803+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.770575v1": {
+      "title": "Contact-gated Jacobians identify functionally coupled residues in proteins",
+      "ts": "2026-12-03T01:49:56.052803+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770721v1": {
+      "title": "What is a cell state? A Schrödinger-inspired cell state language for foundation models of life",
+      "ts": "2026-12-03T01:49:56.052803+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.770548v1": {
+      "title": "Training text shapes DNA dependence in BioReason-style models",
+      "ts": "2026-12-03T01:49:56.052803+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41587-026-03404-w": {
+      "title": "Top ten news stories in 2026",
+      "ts": "2026-12-03T01:49:56.052803+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.770633v1": {
+      "title": "An interpretable model of T-cell receptor MHC-I recognition predicts clinical response to immune checkpoint blockade",
+      "ts": "2026-12-03T01:49:56.052803+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.770678v1": {
+      "title": "SHERLOCK: Scientific Hypothesis Exploration for Relations Learning Over Connected Knowledge",
+      "ts": "2026-12-03T01:49:56.052803+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770709v1": {
+      "title": "Benchmarking sequence-to-function models across regulatory genomics tasks and biological contexts",
+      "ts": "2026-12-03T01:49:56.052803+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.770426v1": {
+      "title": "A statistical framework for case-control T-cell receptor repertoire-wide association studies in HLA-related diseases: conditioning on HLA effects via TCR Occurrence Score",
+      "ts": "2026-12-03T01:49:56.052803+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.770546v1": {
+      "title": "Protein dosage decouples MYT1L repression and activation",
+      "ts": "2026-12-03T01:49:56.052803+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43122383/": {
+      "title": "Open Targets Platform: a unified resource for target-disease associations and therapeutic hypothesis building.",
+      "ts": "2026-12-03T01:49:56.052803+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02858-7": {
+      "title": "Mitochondrial mutation, drift and selection during human development and aging",
+      "ts": "2026-12-03T01:49:56.052803+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03246-z": {
+      "title": "Extracting biological structure and heterogeneity from the nano to the macro scale",
+      "ts": "2026-12-03T01:49:56.052803+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03318-0": {
+      "title": "Cells as single-molecule protein proximity networks",
+      "ts": "2026-12-03T01:49:56.052803+00:00",
       "status": "skipped"
     }
   }
