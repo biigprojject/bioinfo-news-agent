@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-03",
-  "daily_post_count": 6,
+  "daily_post_count": 9,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -375,6 +375,66 @@
     "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014876": {
       "title": "Sparse networks of conformational fluctuations communicate digital signals within proteins",
       "ts": "2026-12-03T01:52:37.711333+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVJMYTAwRkY2ZTZLckhQdTRlY1VMbFJfYXljcHRwUjJGMGZudnJxVV9YcmxLOEdJMUxOLVVmN2Y2SmRsUHFIbzdfQUtPdWx2S2pSaHRaYzRDcjBTU2lpT3M0RDRwNWFPRWN3T3FwTkpzVGEzUmdLUUNOVjFEbVh0YnJqX3JMZHEwWGNfYy1vSk1EUnktTDk3RFJlVnVEYTIyZ09pUkVsbkVZY3JKRXpjeEUxQQ?oc=5": {
+      "title": "Talus Bio raises $14 million for AI drug discovery that skips protein structures",
+      "ts": "2026-12-03T10:32:34.710510+00:00",
+      "status": "sent"
+    },
+    "https://www.sciencedaily.com/releases/2026/11/261128193133.htm": {
+      "title": "Lab-grown human embryo models have a surprising problem",
+      "ts": "2026-12-03T10:32:34.710510+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtT0VoN3BZbkZ6VV9HWnhNUkRjcG5ZUkhvWEtRMFplXzRSS2t5S1lhNnNqT1FrUnZGS21mYkFiZlFFT2RIcm9RVC10Wm85U2RfV2dJ?oc=5": {
+      "title": "Novo expands AI drug discovery ambitions with $250M R&D facility",
+      "ts": "2026-12-03T10:32:34.710510+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41588-026-02846-x": {
+      "title": "Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP",
+      "ts": "2026-12-03T10:32:34.710510+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQc3BHMmFWRDJTTlNCRnJuR2VYZHI2azRTMENNMEs2MEVRVUE2THk4aXN6T2F6UmlFMEl6eDNJWGlTdVlVeTBFRm43SkQwMHZtZFJob21xTDUteExkYU9nMU04ZGFYT050N0w2M0tyU25XcmpoTmhENmM2bFI1RUU1U2xRNFZCSFF3UDJYeWxaRzlrV1c1TkRoZV96cnoxajgyM2VPUDJnTVFoN1VXRW9Kd3MxQTJPaFRnUEdlWU94b2pTcFF1NGROaVU4S3BpV2NNQWUyUU5Rd0ZEZE1jV2I0dERWc9IB6AFBVV95cUxPNWFneVBOMV9OVXBSNC0walNJYndfTlJoaVExdTBMbGVwVkZKWGdydkM1VnVUVkI2eHJseVNRTjdCU2VFSll3TFhiZDhVc19lTHlOYkNEOWxOamlXSzZ5RFFqb3BYQ1NqOHMxWExoa01Bdjk4d2hianlnSzBIcC1CQlpQNS1zU0Nqd0lldUNsQ2tsVjg5TDNESy1TeUFJZVFCR1ZHWEdpbDgwT04xQkJFZXY3eDl2NGxPRHR0Uko0enNrUm9DVVRfbEtQeDVmcHJuLTNyc3psaE5zZUZNellMYnpFdWlUNnhp?oc=5": {
+      "title": "Gilead Sciences (GILD) Expanded Its AI Drug Discovery Research Scope",
+      "ts": "2026-12-03T10:32:34.710510+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXluY1BkVkhOcnh2TzNoSnpoYzFxM0RXM2pzcGItcHI1WFFqdmlLaUpjNTN1R25FM1VtTFBZZUFTRGt1Y0Z6U3dFNjBVUXFnbjYxdUxSZFV3WnAtT2lSSWVmZnhzMWdjWndObXRqUVJDd3dORlJCOHpzbFBmV2JxUk13N1ZtcGdvSGIzMzJONEpxRjdId1U0M1h3a2JxZS1ocWJz?oc=5": {
+      "title": "Gilead expands AI drug discovery partnership with Genesis",
+      "ts": "2026-12-03T10:32:34.710510+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.770688v1": {
+      "title": "MetaClock unifies epigenetic aging clocks for improved prediction of chronological and biological age",
+      "ts": "2026-12-03T10:32:34.710510+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770478v1": {
+      "title": "A single-molecule atlas of human mitochondrial RNA processing and modification across 15 tissues.",
+      "ts": "2026-12-03T10:32:34.710510+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtdVdSdjFSVmx1YWEtZWpOb3kwNGRBMmdpVE5ndFE3OWlLWDZVTTlGVnJidXJnQk8xUGRFY3ZoRUp6T3ZfWlFRYXNjdnVkZ3c2ZVZn?oc=5": {
+      "title": "Gilead tacks on two more targets to AI drug discovery pact with Genesis",
+      "ts": "2026-12-03T10:32:34.710510+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement": {
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "ts": "2026-12-03T10:32:34.710510+00:00",
+      "status": "skipped"
+    },
+    "https://huggingface.co/blog/allenai/molmoweb2": {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "ts": "2026-12-03T10:32:34.710510+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUnAxM2hVMVJkbGxoc3BaVWZpZ0d3eDVicWlHaXFUcmxFZzR4QVhPaDgwTEtjckFYWnlWbkpRS3djY2dtT3dJcjZhd0w1UGNBSTc4ei1YUWhCaG9rbDJuRm5oS1ZKSElTMVNqOUpkdFBNOFJ2RjFPSXVvU1N0Mkk1RnBlQlVZTWQxQ2o5MC13MVdzTWpaMkE?oc=5": {
+      "title": "AI Drug Discovery in 2027: Clinical Results Will Reset the Leaderboard",
+      "ts": "2026-12-03T10:32:34.710510+00:00",
       "status": "skipped"
     }
   }
