@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-04",
-  "daily_post_count": 17,
+  "daily_post_count": 22,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -735,6 +735,81 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.02.770884v1": {
       "title": "Sparse anchoring and local junction resolution enable rapid and accurate spliced mapping of long-read RNA-seq in spearfish",
       "ts": "2026-12-04T07:23:03.037317+00:00",
+      "status": "skipped"
+    },
+    "https://www.genengnews.com/topics/cancer/ai-combines-histology-and-transcriptomics-to-uncover-hidden-tumor-features": {
+      "title": "AI Combines Histology and Transcriptomics to Uncover Hidden Tumor Features",
+      "ts": "2026-12-04T17:16:15.457055+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03400-7": {
+      "title": "AI-designed whole genomes",
+      "ts": "2026-12-04T17:16:15.457055+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41588-026-02822-5": {
+      "title": "Removing genetic effects on plasma proteins enhances their utility as predictive disease biomarkers",
+      "ts": "2026-12-04T17:16:15.457055+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43134082/": {
+      "title": "VMH 2.0: a knowledge base connecting human and microbial metabolism with nutrition, drugs, and disease.",
+      "ts": "2026-12-04T17:16:15.457055+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.06012v1": {
+      "title": "True Random Numbers as a Free By-Product of Routine DNA Sequencing",
+      "ts": "2026-12-04T17:16:15.457055+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03401-6": {
+      "title": "Linking omics with mechanics",
+      "ts": "2026-12-04T17:16:15.457055+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03402-5": {
+      "title": "Behavioral analysis with foundation models",
+      "ts": "2026-12-04T17:16:15.457055+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRzl4QXdQTDBLN3F1NTRJQ2FUcXo0akxsT19SdjdFam94S0ttbHJ5RHM2STM4TWdlUmViMkJnR2UyV3FPZmVTUVBnY29XdnNsNG1LZ21zQzdzZ0tuQ0w2TTlIVVZrQnJpOUw2OEZZbDhlLWxfdFZQTEh6ckExWXdDNFBJN05wWEdQaVBoeks5ZnhKTkRZbm1vWm1NbFFZZ3hRUUVpSFhlQ0M2QVpmTmc?oc=5": {
+      "title": "AlphaFold 3's latest release pins Mac GPU dependency tied to corrupted inputs",
+      "ts": "2026-12-04T17:16:15.457055+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model": {
+      "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+      "ts": "2026-12-04T17:16:15.457055+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRlE5R2RDLXdHLUh6VnUzd3NOVkRiRXhYbGJkVlhtVGRPMzg4TERoRFI3M2lQbWlZaW9VYThYXzNPMzYyeFo1RkRwRnpQMnp2bko1Z2xKTUNjOUt5WWw0bWJ1SWVsRnZ3UEZmcHF0dlJyQVhsbS0xb2U0NFhiWUdDZVYwaUhIakxHZm1XTXI1czFldzlTZFltLUhLbw?oc=5": {
+      "title": "Insilico Medicine and Hansa Biopharma Launch AI Enzyme Discovery Collaboration",
+      "ts": "2026-12-04T17:16:15.457055+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.06262v1": {
+      "title": "Grounding consciousness, valence, and pain in the representational dynamics of neural and artificial systems",
+      "ts": "2026-12-04T17:16:15.457055+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.05847v1": {
+      "title": "A new definition of biological fitness",
+      "ts": "2026-12-04T17:16:15.457055+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-02726-8": {
+      "title": "What the world’s biggest AI research conference reveals about the future of the field",
+      "ts": "2026-12-04T17:16:15.457055+00:00",
+      "status": "skipped"
+    },
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "ts": "2026-12-04T17:16:15.457055+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-03959-3": {
+      "title": "Why AI alone can’t end language inequality in science",
+      "ts": "2026-12-04T17:16:15.457055+00:00",
       "status": "skipped"
     }
   }
