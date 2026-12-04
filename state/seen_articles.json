@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-04",
-  "daily_post_count": 12,
+  "daily_post_count": 17,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -660,6 +660,81 @@
     "https://www.biorxiv.org/content/10.64898/2026.11.25.769212v1": {
       "title": "Optimized population-level pathway enrichment framework and comparison with patient-level approaches: application to glioblastoma",
       "ts": "2026-12-04T02:19:12.319003+00:00",
+      "status": "skipped"
+    },
+    "https://www.genengnews.com/topics/artificial-intelligence/talus-bio-raises-14m-to-scale-structure-free-ai-drug-discovery": {
+      "title": "Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery",
+      "ts": "2026-12-04T07:23:03.037317+00:00",
+      "status": "sent"
+    },
+    "https://www.genengnews.com/topics/cancer/how-cancer-cells-cooperate-and-share-resources-required-for-growth": {
+      "title": "How Cancer Cells Cooperate and Share Resources Required for Growth",
+      "ts": "2026-12-04T07:23:03.037317+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770936v1": {
+      "title": "Seq2Pheno Enables Transcriptomic Phenotyping of Muscle Repair Across Regenerative Interventions and Human Trauma Injury",
+      "ts": "2026-12-04T07:23:03.037317+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.25.769207v1": {
+      "title": "Transfer Learning to Task-Specific Learning: A Convolutional Neural Network for Differentiating Schizophrenia and Bipolar Disorder Using Structural MRI",
+      "ts": "2026-12-04T07:23:03.037317+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770805v1": {
+      "title": "CytoTSeg: Efficient Segmentation for Single-Cell Imaging Cytometry via Teacher-Student Learning",
+      "ts": "2026-12-04T07:23:03.037317+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770530v1": {
+      "title": "A Generative Model for Synthesizing Single-Cell Proteomic Datasets for Dynamic Modeling of Cell Signaling Pathways",
+      "ts": "2026-12-04T07:23:03.037317+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02867-6": {
+      "title": "An ancient kinase fusion resists stem rust",
+      "ts": "2026-12-04T07:23:03.037317+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.25.769253v1": {
+      "title": "Targeting ITGB1 Luminal A breast cancer: Deep learning-guided Design of Biomimetic Polypeptides from Saccharomyces boulardii FLO11",
+      "ts": "2026-12-04T07:23:03.037317+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUJGTzhicV9QQU95UFg3NmdnRWpjczd1S3YzRHBXOXRLN0oybldoNEdpWmc1cjR2QnNkSThURmwzN0JEbDZaM3BiRTR6NHV3bEhiVnVUaVFMNEV5SzVBV2MwMFZVcW1kakhGalM1T3BPSndFT19EMXNTZzhlblIyMXNjYmZwNVZpTG9iczBOQkpFcGgyQWRlY1RqM2hVemhYbk82WEFManVUMFBobHVETjEyTVNRMFVRbG5wTXRxV3EtaXJpS3RXaGtRWGtDeDNzMTlLcWdHSlk?oc=5": {
+      "title": "What Does Algorae Pharmaceuticals' (ASX:1AI) Dual Strategy Mean for AI Drug Discovery and Generic Supply?",
+      "ts": "2026-12-04T07:23:03.037317+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR2tCVzUybGRzQTdRNDEyZG5mczZ4YTBEcHBSdG4ySkxqNi1ZSlRyeFRhb1VqOG1pdTFTajREbTNKOGxzR3FkOVFwa3VoRGU1N2pHaXRSQzNYc0RtZUVOWTN6ZWtJeWEyMWxVaWRyTnAyQmpwVmtsLVBYVFBzYlJoY2NUc0tfNzU4NVZCTVZDNE51a3ZPaFIwYXBYNTBudGgyMGk2U2FzWkRvVGktZFBpR1d5VjF6dkpNaFRpdUo3dmFpWl94eWc?oc=5": {
+      "title": "UW Tacoma professor Ka Yee Yeung provides crucial medical insights with bioinformatics",
+      "ts": "2026-12-04T07:23:03.037317+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.05830v1": {
+      "title": "Prediction-to-Pathway Tracing: Explainable Pan-Cancer Classification and Biological Interpretation of Transcriptomic Profiles",
+      "ts": "2026-12-04T07:23:03.037317+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770943v1": {
+      "title": "CLIPer: Contrastive Learning for Disordered Linker Prediction and Discrimination from Other Disordered Regions",
+      "ts": "2026-12-04T07:23:03.037317+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770942v1": {
+      "title": "Label-free longitudinal population morphology profiling of drug response in 3D cancer models",
+      "ts": "2026-12-04T07:23:03.037317+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770876v1": {
+      "title": "Comparison of DNA methylation patterns across tissues from long and short read technologies in an emerging model species",
+      "ts": "2026-12-04T07:23:03.037317+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770884v1": {
+      "title": "Sparse anchoring and local junction resolution enable rapid and accurate spliced mapping of long-read RNA-seq in spearfish",
+      "ts": "2026-12-04T07:23:03.037317+00:00",
       "status": "skipped"
     }
   }
