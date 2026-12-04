@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-04",
-  "daily_post_count": 22,
+  "daily_post_count": 23,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -811,6 +811,11 @@
       "title": "Why AI alone can’t end language inequality in science",
       "ts": "2026-12-04T17:16:15.457055+00:00",
       "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wRXRZWTJHM0ozTVBLU1IySGI0SDgyeFNvcm5ZRzFzbGxUcFJRZHpxNTVnTEY2dUkxN2EtTE9uSzBoX0syYTBJbERMVGVNcll2THV3ME4xRlREa20xdV9pXzZPZlFLUUZJZ3BsSU9rRjg1Y0hvSHc?oc=5": {
+      "title": "Welcome to November 27, 2026",
+      "ts": "2026-12-04T17:38:01.580324+00:00",
+      "status": "sent"
     }
   }
 }
