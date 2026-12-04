@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-04",
-  "daily_post_count": 5,
+  "daily_post_count": 7,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -510,6 +510,81 @@
     "https://doi.org/10.3748/wjg.123358": {
       "title": "Identification of region-specific signaling modules governing Crohn’s pathogenesis via mass spectrometry-based integrative acetyl-proteomics",
       "ts": "2026-12-04T01:41:21.573348+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOFJnVTczZHN0ZXZTbFBRY05nQXV1T2RudUo1bW9teU9qSk5Qdml4TzN4c1hYMWp4czFwNVc3MnhhVHBxdldZQ2IxTm0wTUZuZVZwbm9pWGplSWloQmoyVUtpTFJtQ2JQbUxvN2duczYyek5oUVVBRi03Y2dMTklPNXpn?oc=5": {
+      "title": "Outdoor Boys’ Bizarre Mormon Speech Goes Viral | Ep. 2242",
+      "ts": "2026-12-04T02:03:17.346011+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM3ZzZkRXTFJ4ejFBME9SSmNBLVNzTm9BMGpuRWsyXzgtbHJDWEhwTnNhU1FTVVUxa2lfOGN4aWhkSzFvdHcyeXh5R2JoOTNHUFZUMDR0NE9vTnNyUTU3T1poQTQ0MXc0QXJZaU8zUEZzcXlyeGlvbks2R3hwbmxXaUQzN1o5cmdzSE1EaHZKTmRueWFSZ2VzZUNaa1ZDRHdaQnVQMUp0R1IwOVdYeG1CQWR3LVJOWGV6dTZiZXNFSQ?oc=5": {
+      "title": "Alabama commit Tranard Roberts goes viral for hat toss video",
+      "ts": "2026-12-04T02:03:17.346011+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUVCYzJrWlZnWHNYcVJVb3dlYzdGN21pQzV5U19Ub29MTE5kV0cyM0duQkoyMS1tQ2txUDNhSUdnUXgxOTYzbWhWcldhNmE1V2xBa08tUTlHbUNYem9vT1dHSVdJQ0lEOXd2OTdHd1N0Q0xwS2VHVEs3NGpQblRpVnpWN2l1TFR6OTVLWUhBSjMtb2F4cEx2M1V5NDc3dDVMOFBQOExlVkRFWWM1TXlyU0RxR3FWUQ?oc=5": {
+      "title": "More legal trouble for Annapolis woman in viral rant as past case reopened",
+      "ts": "2026-12-04T02:03:17.346011+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUTg0a0ZIQm0wcTlHM2NNeklpcEV6MGwzSGNCSUFlRzM3YVFyRjItZ09RQWdVUXBUSXVaaEVGbTZyM0NFTHpDdTB4Q3JjOXh5LXNLaDVGc2NDMnFPRGpkZE1qWmtkbHBvUlRfd2EwVm1WVnRoQVVTdi12SEtfNFBYVHR3MU9zMml0TGdOUDUwRmRNRXM0RU5uMGlLTVN5OFhxVlBuMGVxZV9GSWdsV0JMMElDZHlKZU5aNnlGR1Fkc1FJUGVST2ZnadIBzgFBVV95cUxOYjB1XzNqT3hpNE1ueTlGN3VnTUtaeTVoQU81WElhTWpPbk1tb3BaWVRNU2R0Um9rc21xOHcxWW5qOHpoLXdLeGY4TU9wR2tzWWZmazRVR25YQmRCRVdINm1IMnR2NkZ6U3l2dVdtYmF0Z2s3aEhFdGlLd0w3MGQzVGlDaDVjcGhlSUZVc2VjdEdJZ0praHZHc3ZVT2xDNXRkTWJfMGlnd3FlMVdwaEhlN09jdlptRGR5UmVTZ01wN0tiTHpkdldBRkN2anBOdw?oc=5": {
+      "title": "Florida charter captain faces Coast Guard license fallout after viral boat confrontation felony verdict",
+      "ts": "2026-12-04T02:03:17.346011+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWk1CWWdzcm4xZHVBOFJwTGxDSGl6ZHRqd0FneUthRExIZjVTZVdCZ3NuUllSYmk1cC1JN21tZGxPdzBJWDFVMHh1b3Z2ZzlLdjc5dGxDRzlxZGhhYUtXRDZVOWxfT2Foakp4QTlTUTZRU2RRdnAwLVBlVG96emxoeUhFZkVNV1JtUkUzdVFfQUplSEI0NlE4dVFWdHg1Z0s00gGmAUFVX3lxTE5kc1BJaTlIeDRJbnBiek85NUtjVnJpZnk5aFhxQzVqZTZ3LTJkVFJieVNHaWw1Y3pNNHZSdjVzSTRVbnVrOFh6SUUyWnVqZ2Vld0dEcldJLWZCWjJVb3JDbmEyQXJvamRYRkR0VTAwRUVCOWF5MURpNG01UnNpX1NXeEVReVIzSlk4ajZrdnl5OW5aYi1NRVVuQjRFZ2tRa2NUd0hwRUE?oc=5": {
+      "title": "Ilhan Omar, Riley Gaines feud over citizenship in viral clash: 'You aren’t even American'",
+      "ts": "2026-12-04T02:03:17.346011+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTVRWZ2hTMjJidVdzWllZel8zVC14R0Q3Ukk0MkxTVFotejRHcWJpWVpJdGFLM2szOXdKdzhCNGVIWnMtZGc1YTBFVVRtd3FJR0UtX1pMYjJMMU9MV3hJVkZKQTFNTlN3NnVuV3I4Q1ZXaWNUYWs2TFpwTnAtYXMza1JfT2lBRUNhRUVma3h4S3pQTzh6Q2FJNzRoVzdYdGNYZmUzQTVOcERGc2xhWGZ4TGxDT1ktQmotNV93RWMteExjMEZyd1ZkcEV0YVcxVWdzNU40MFl3aTNzdEQ2dGV6bHFRMUhMWERCSjRncA?oc=5": {
+      "title": "Cochran parents react after \"Diaper Disaster\" moment goes viral, makes CBS News.",
+      "ts": "2026-12-04T02:03:17.346011+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXdMZm5wVThDZzlQRDFqUVNVdC1jaUNuUXVkYzVpN1l0TXlDRzJESzhsdmkwazJOV25KOWdkMkRGZWJTUS02eWJLTllRQ0RYdEZIQ29iWkxnc2RSQzVvOFlUTzJ6NjdWWmtkVElaWWloMGthbXpHRnpqd2g4enpIZjViSFRsMThqWkg3LVpBb3JZSGZWMFhEMmhRSUJIWkN5MzhhYVJwVlpqUQ?oc=5": {
+      "title": "Lil Wayne dismisses viral footage of him passing out in restaurant as fake",
+      "ts": "2026-12-04T02:03:17.346011+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYXdZSDJCVzdadkFiX1VWU1ZDakpfUy1ZOWFfYXhQLWVHb29uNXJwZXNzRlM2cGtqVHhVWjdkRjJJcGdvdmlKYncyNG13OW5mUEpZUmFrSHVRaElhUFJvcE9lVEx0aVBIREE5ZkJEZUZqN0liZHhYSXJCbXJGSlh5OGs3c1RjMGxmT05lQWo2akRpYkU5UkliSGd2VzgxRVg5QzRpMFJOVE1NbTRqTnotMmlCN244eGo1dXNVUA?oc=5": {
+      "title": "More legal trouble for Annapolis woman at center of viral rant to utility crews",
+      "ts": "2026-12-04T02:03:17.346011+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR2ZvUjZkS3oyejhOQXRVQXE1d203M3RLNjEtdjBqVG56OFFaQ2NQbnZrMmJmRy1ib2Y0VzlXOXRpY3hvYmpfQTNxUjU2QUtjdTBZWTBET25DbXVEaWxiU0lJYU9EMzh2RmdIVktlSU1JSGJWR1RBV3VNeURsYm94T0swSzJsdFlGbTNv?oc=5": {
+      "title": "Lil Wayne Teams Reportedly Dismiss Viral Collapse Video",
+      "ts": "2026-12-04T02:03:17.346011+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxORlVHaGNKYXp5T0tpdzJMOWh1a3FzSnI5OC1rd2xsSnVEaHBYOWw3d0hjaDRqWUh5alkzeG93b1dXWXlFNmtFcFV5cktvenQxTGljbTRQLWZ2Q1ZQMFdicGVDLWxZWXdkSmZUbUhzUkd2UVJMX0xzdFRZM3ZUYmdPRXE0YWdXemt5aUtqQU9R?oc=5": {
+      "title": "Saints owner has blunt response to fans’ viral newspaper ad",
+      "ts": "2026-12-04T02:03:17.346011+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNm5rcDhaQkMybTVHdzA4YWMtck5QWElrT1JUdDU1aGMwYUg1anlFQkJFTUFhOWdyXzZ0RFNWVC1wZ2w3XzdUTlM2eWN6QzBuVDl4Z0NkQm9ib185bEJaM3RjYmRmNUhaQlQzTTlkOWk3M1J1WUptR1V5ZTVReGFldFRCQ19wZjc1bzJlLUZVc2Mxa29LLURfMGVfem5pS0Nmal9QT0N5eGkxTHM1bXlMbkk2Z2ZWWHBSakRkWU9SazR5dUZJam5Vekh5aExFUE9BYkFHcHNEMmpKdEXSAcYBQVVfeXFMUFliWDVPSzh6d3Nsb0pMUUk4ZmFtcVluaEV5djBTMTdHN1ZCMlE1UEx6ZHRpTVlTMTQxNmctRTJfaWlLdktYVTNaQnV0Vm5CaFp4ZHRobmtJa2V2YWRkSzlGSk5RU1dhcEJsTjBCQUNlVHNZRVdmM2k5dG00dW40UDZqUko3UmQ5aTFQclR5Y2RkaDFZZjVEc0x3WXQ0VnVfcWxSS0dIMW9fbFpfYzZmZTFzTmZQU21ldDZqSjdSRGUtZkd1X2tn?oc=5": {
+      "title": "Second Man Charged In Viral E-Bike Confrontation With 13-Year-Old Avoids Jail",
+      "ts": "2026-12-04T02:03:17.346011+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXFXMXpaTTliYzNzQW01eVJVS2JuaWdRQ2pjeUkxQ0hEVmdjakVOVk9nUm5UZWs2ZVRMN2x6dGIxSzFMSHB1MkdkdWN2X1dXV3VLT05aWUtaWTJLMlB0clVzek5MSWdKdTVLcDhXaHdFMXlIWXkyVjBKLTZZcHRVYlB2Q1R5YU1CSkNEOS1aQWRZVU1GT3cwcEx5dVVNdFZkSW4xTzl1c3kwRXNxbEYwSHBRbjVHWmNYMThycnBnSWxQd3hLd1E?oc=5": {
+      "title": "Shota Imanaga's Rangers card captures his viral cowboy hat moment at introductory news conference",
+      "ts": "2026-12-04T02:03:17.346011+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMUpoS2tmVjdOVWh1eHJreUF2X3J1SHM0M19WalBCRTdxalhhaVVmS3piQ2xEbjhhMGJ6alNCX1N5SXR2bnVLX0NieDQ0ZW5zV0xMREs5cGM3ZHZhUWttZlpBMUt0SExEdXBacEJaM3VaZ1JXOFVma0JmOTlYQXlnMnZFbm1jNjJ1X0lRQWhvcERIeUI5ejdsNnY1VlA2SUF6T2FIeGU4ZWpwb2JMdVRTLTNHTGE1ckdYRjFUYVI4bnZGZnhBN2xPNy0zLXU1cHJMdHVTVUhDaTkxRVgtei1RVlJkZUlRczY4Y0RrTUpfSm5rejY0eDA2UWp3?oc=5": {
+      "title": "Viral moments in ICE’s California surge capture conflicts between protesters, agents",
+      "ts": "2026-12-04T02:03:17.346011+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxObjMyc1otUHRBVno4Vk1ieEI4ZTBLRENscG1QaVpWR19sRGtnREVtRVpTLW1fUFJBVUV3dXlqRGZ6ZHhhYzM0cUo2d0Q4UlpsLXpYQThfNlB6NUJxQzdYcXhHb3UyX1IxcWxScjZEUGVTNk1FR210dnhtck03MmdBZA?oc=5": {
+      "title": "Flyers 'Chalk Talk' Fan Event Goes Viral Thanks to Hilarious Video Clips",
+      "ts": "2026-12-04T02:03:17.346011+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR2kzTnpIdkN2cnQyNXJkd2hFU2UyQzlQa3F4aFJoUXBZR3YxbUd0d3kyWE8yZGFpNjhBdlFBM0tKQnEtd1kxbDB1UVNpU2NGUmwtaGFsU2FFcnpsRUZILXk1YlE1VnplZThKU3gxeFpFSVc5OFBiV1RIZXIxc3dSeGtUbXBCVWx6ZjQyX0V1TFB2QWtCOERKSVpUdDM?oc=5": {
+      "title": "Russell breaks silence on bizarre viral moment with FIA president",
+      "ts": "2026-12-04T02:03:17.346011+00:00",
       "status": "skipped"
     }
   }
