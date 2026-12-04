@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-03",
-  "daily_post_count": 9,
+  "daily_date": "2026-12-04",
+  "daily_post_count": 5,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -435,6 +435,81 @@
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUnAxM2hVMVJkbGxoc3BaVWZpZ0d3eDVicWlHaXFUcmxFZzR4QVhPaDgwTEtjckFYWnlWbkpRS3djY2dtT3dJcjZhd0w1UGNBSTc4ei1YUWhCaG9rbDJuRm5oS1ZKSElTMVNqOUpkdFBNOFJ2RjFPSXVvU1N0Mkk1RnBlQlVZTWQxQ2o5MC13MVdzTWpaMkE?oc=5": {
       "title": "AI Drug Discovery in 2027: Clinical Results Will Reset the Leaderboard",
       "ts": "2026-12-03T10:32:34.710510+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSTnY5VHQ3SExPYUJsLVJBamlyRUJjR0ZKLTZUVzBoZWJ6aTVsdzRiNkdqdTlTOW5CNFBHcFgzNzd4UGFpbklWTjc1WTZXODZod2gtNlQ4a19mb3lBV21R?oc=5": {
+      "title": "Identification of small ubiquitin-related modifier (SUMO)-related genes-based biomarkers in Alzheimer’s disease based on bioinformatics analysis",
+      "ts": "2026-12-04T01:41:21.573348+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByV1NKV3ppSlhGMVhHX1dkaXU4VHZ2TWRKa2N4SUlrQUlOblptU29FWldZTzEwZlJTQkhyN3ZQZk10VzBFYnd3eENSOFZFM011dUN1STZmNE04eTNsc3NR?oc=5": {
+      "title": "Bioinformatics and experimental validation of druggable targets in non-alcoholic fatty liver disease",
+      "ts": "2026-12-04T01:41:21.573348+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RUzBlVE5oRnpPUkRFTVdEcFFMdHpkc0tIYjViam56Nm8weU5FeXkxSlh1LVYzSjhrRDJWTnFLLTJMSFNOaUN2emdVTnlHc2lKendNX1BMT09CZDRZTVBmUGR4MFNWUnFB?oc=5": {
+      "title": "Integrated bioinformatics analysis of the shared molecular mechanisms between Parkinson’s disease and COVID-19",
+      "ts": "2026-12-04T01:41:21.573348+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcEg2RE92dWV4QldWZG51UllOWHNzeTI4MmltTU1EVGJEOTc5blU5NVVTekY4TWJpbGVtazNBeGxVSXYzRW5YblhpSENLQ0Z2NV9RQ0YwOC14ZmdXYzlabEFsXzZseDE1MVdKLWJNbUhQMDdZQWUyLS1GUlhIaHFVcW1BV1FFTThCWTB1Y3NOQl9scGFNb3lnZ0t2RXlRZzNjc1BVT0tKNnAxUGpFVnlxZA?oc=5": {
+      "title": "Bioinformatics Identifies KIF26B-MAP4K4 Axis as Prognostic Correlate in Bladder Cancer",
+      "ts": "2026-12-04T01:41:21.573348+00:00",
+      "status": "sent"
+    },
+    "https://doi.org/10.3748/wjg.123466": {
+      "title": "In-depth analysis of cagY in worldwide Helicobacter pylori strains unmasks a strong correlation between sequence diversity and gastric cancer",
+      "ts": "2026-12-04T01:41:21.573348+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2WHEwLWhFMG1VZXJremt3RGF6eG9fbjRCa3hrbEVrNTQtUjdLR1hMMHJkdUt4TTI3Rlk0LWhLR0hfWDgtOWhvb085TTB5N1AwQ25VSmJGQmg4RmpvQjBV?oc=5": {
+      "title": "Enhancing bioinformatics engineering by utilizing graph therapeutic properties for clinically approved antitoxin drugs in zoonotic diseases",
+      "ts": "2026-12-04T01:41:21.573348+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WWGJUM1MtY0dWMnY2aGZlOEdwaXUtcFZxWnhGZWJYMElFWHZ6TVlRSmJGMmdUTklwdDBGUXFIVEN2T2NOenU1NHhRUlJ3WTJvY1E0ei1yX2ZnMkdJU3d3?oc=5": {
+      "title": "Bioinformatics analysis of immune-related differentially expressed genes in Kawasaki disease",
+      "ts": "2026-12-04T01:41:21.573348+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYkVHcFpBWmVuWEhKR0c2WFZHVWt6a0VZLXFraXVpMndYbUZ6c25QSFNjM01vRzRrVm9TTVV1STBDaFo5TlVfYmtmOEZUbXpRSGdIZDhXcGttWTFIOTE0cGpuVDB1d3pjY0o3NFRfUkRobUd1NXB6TlVXMEMxLWcwZE9WV3VCN2ptWC1WUndMSWs4ajh5VF8tdWl0Ni1Yd0FXLXc?oc=5": {
+      "title": "Bioinformatics identification of mitochondrial dynamics-related potential biomarkers in kawasaki disease and prediction of potential regulatory correlations",
+      "ts": "2026-12-04T01:41:21.573348+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SSy1zTUVoekNZMmI1b2JpRzZHUmlRaVB1MXVCWURTNEhXV0J2anpfcEFpcEk3VE5yRFo4T1RVRUxmYjFTcnNZeDVaa1NfT1gxNkloa1JZZHUwRlhwbjRn?oc=5": {
+      "title": "Machine learning and bioinformatics framework integration reveal potential characteristic genes related to immune cell infiltration in post-traumatic stress disorder",
+      "ts": "2026-12-04T01:41:21.573348+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wWDZQeEQybHhBc1BWSF8xOFNGQmtGWUhNQmlfYTlHTkg1OWY5SVRxM01DR0ZnNnA1SUhnelVvdzNTWkIzeFM5VXE3WHlZNzhNSU03Vm05em1MdDJvRlhB?oc=5": {
+      "title": "Integrated bioinformatic analysis and experiments reveal EFEMP1 as a novel aging-related signature gene in calcific aortic valve disease",
+      "ts": "2026-12-04T01:41:21.573348+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjMkZ4NEtZZXBlN2R6bnY1UkdzajZKNmd2MDBpQzgtbTN4QW5mVElWRXp1Q1FOdTdVUHhycWRqeWhUV2tTMk43WXp0NTF6cWFocVdKOU5MSS1JV0ZtamdR?oc=5": {
+      "title": "Uncovering potentially targetable genes in liver fibrosis via bioinformatics and experimental validation",
+      "ts": "2026-12-04T01:41:21.573348+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN28zQUhxeWpsN3MyVU8zT2VCQXhhX1dJeldZczNTb214WUt1T3cybGZFcG8yaUh4Y21rM0NzSVFNM3hpSmtfejd1Z3o4LVBYSFUtVFY2U1lSWXN6V0xLemxsZjdNZVB1bm1JZ2prVC1aRDVnV0ttc3ZuWW0zb05qOFhUZFVwdnVJZkU3WUc5T05jOHN6WGRjamlkSUpfYlRkNWJaSEU2STB3QzZUWGRkTm9weEsycHpjSVdaWnNrU3dycktiY2Z2dzFiUUdoQQ?oc=5": {
+      "title": "Bioinformatics accelerates discovery of marine-derived bioactive therapeutic peptides",
+      "ts": "2026-12-04T01:41:21.573348+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZb3l1ZmY0VzJTVlllRjB3OVdScHRZZlVtNHppMUFRTnY5QW5ZQ2YyYlNSMnNLaWVRaUZEX1RfZXJzU25vWGtjWmVBRTNWanFMLW1LV1QtLTI5ejRFaXcw?oc=5": {
+      "title": "The role of microRNAs in executive functions: a comprehensive review and bioinformatics analysis of human and animal studies | Molecular Psychiatry",
+      "ts": "2026-12-04T01:41:21.573348+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CRlBtRWg0UjFsUjd1N3JLS2U1OGh5M2xvdWVfQzVjNFlEZ29sbFZyRE5YX2VSUFZBUDY0OHREdm1hc1gyZ0pXM25lWGZvVy1vM1VoYllzN1YtVVpGNkZ3?oc=5": {
+      "title": "Identification of diagnostic and prognostic biomarkers in lung adenocarcinoma through integrated bioinformatics analysis and real time PCR validation",
+      "ts": "2026-12-04T01:41:21.573348+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.3748/wjg.123358": {
+      "title": "Identification of region-specific signaling modules governing Crohn’s pathogenesis via mass spectrometry-based integrative acetyl-proteomics",
+      "ts": "2026-12-04T01:41:21.573348+00:00",
       "status": "skipped"
     }
   }
