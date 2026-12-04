@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-04",
-  "daily_post_count": 7,
+  "daily_post_count": 12,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -585,6 +585,81 @@
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR2kzTnpIdkN2cnQyNXJkd2hFU2UyQzlQa3F4aFJoUXBZR3YxbUd0d3kyWE8yZGFpNjhBdlFBM0tKQnEtd1kxbDB1UVNpU2NGUmwtaGFsU2FFcnpsRUZILXk1YlE1VnplZThKU3gxeFpFSVc5OFBiV1RIZXIxc3dSeGtUbXBCVWx6ZjQyX0V1TFB2QWtCOERKSVpUdDM?oc=5": {
       "title": "Russell breaks silence on bizarre viral moment with FIA president",
       "ts": "2026-12-04T02:03:17.346011+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770964v1": {
+      "title": "Aging Hallmarks links transcriptomic aging with blood biomarkers and population disease patterns",
+      "ts": "2026-12-04T02:19:12.319003+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770927v1": {
+      "title": "Variant Perturb-Seq classifies developmental variants by mechanism of action",
+      "ts": "2026-12-04T02:19:12.319003+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770971v1": {
+      "title": "Predicting T Cell Function Beyond the Transcriptome",
+      "ts": "2026-12-04T02:19:12.319003+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41588-026-02860-z": {
+      "title": "A T2T-CHM13 recombination map and globally diverse haplotype reference panel improve phasing and imputation",
+      "ts": "2026-12-04T02:19:12.319003+00:00",
+      "status": "sent"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1013855": {
+      "title": "Systematic comparison of color representations between humans and deep neural networks: Towards predicting human color perception in a vast color space",
+      "ts": "2026-12-04T02:19:12.319003+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770952v1": {
+      "title": "Advancing gene regulatory network inference with a lightweight genomic foundation model",
+      "ts": "2026-12-04T02:19:12.319003+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770588v1": {
+      "title": "NICHESv2: edge-level ligand-receptor communication analysis with deterministic scoring and flexible neighborhood aggregation",
+      "ts": "2026-12-04T02:19:12.319003+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.770993v1": {
+      "title": "Structural resolution of T-cell receptor specificity in AlphaFold 3 predictions",
+      "ts": "2026-12-04T02:19:12.319003+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770955v1": {
+      "title": "Digital Dissection: An Interactive Web Tool for Spatial Transcriptomics Analysis",
+      "ts": "2026-12-04T02:19:12.319003+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.04304v1": {
+      "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+      "ts": "2026-12-04T02:19:12.319003+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770816v1": {
+      "title": "Accelerating Metagenomics-Based Pathogen Surveillance with Agentic Algorithm Optimization",
+      "ts": "2026-12-04T02:19:12.319003+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770745v1": {
+      "title": "Habit, not knowledge: LLMs fall back on a protein's typical direction when recalling signed regulatory interactions",
+      "ts": "2026-12-04T02:19:12.319003+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770950v1": {
+      "title": "Characterization of DNA methylation profiles obtained from long-read sequencing of 12,983 All of Us participants",
+      "ts": "2026-12-04T02:19:12.319003+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770896v1": {
+      "title": "Protein language models miss activating mutations at regulatory interfaces: a mechanism-resolved analysis of glioma driver genes",
+      "ts": "2026-12-04T02:19:12.319003+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.11.25.769212v1": {
+      "title": "Optimized population-level pathway enrichment framework and comparison with patient-level approaches: application to glioblastoma",
+      "ts": "2026-12-04T02:19:12.319003+00:00",
       "status": "skipped"
     }
   }
