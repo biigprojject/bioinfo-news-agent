@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-05",
-  "daily_post_count": 5,
+  "daily_post_count": 10,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -890,6 +890,81 @@
     "https://www.frontiersin.org/articles/10.3389/fbinf.2026.1993406": {
       "title": "Integrating protein language models and homology-based methods for functional annotation in non-model forest trees: a case study in Castanea sativa Mill.",
       "ts": "2026-12-05T00:02:52.332631+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.770953v1": {
+      "title": "Target-cached co-folding and diffusion compression for accelerated large-scale virtual screening",
+      "ts": "2026-12-05T07:07:15.524163+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770713v1": {
+      "title": "ProtFunc: A Shared Sequence-Structure Backbone for Joint and Task-Specialized Protein Function Prediction",
+      "ts": "2026-12-05T07:07:15.524163+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771131v1": {
+      "title": "Multi-omics integration reveals a hepatic Fgf21-glucose-lipid axis linking HMGCR inhibition to mitochondrial dysfunction and statin-related side effects",
+      "ts": "2026-12-05T07:07:15.524163+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771100v1": {
+      "title": "TileSig enables rapid atlas-scale heatmap visualization of multi-omics data",
+      "ts": "2026-12-05T07:07:15.524163+00:00",
+      "status": "sent"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015006": {
+      "title": "HERITAGE: Hierarchical effects regression with interactions for trait analysis in genetics",
+      "ts": "2026-12-05T07:07:15.524163+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43137477/": {
+      "title": "CAMPP: A benchmark for continuous evaluation of human phenotype prediction from shotgun metagenomic data.",
+      "ts": "2026-12-05T07:07:15.524163+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41587-026-03400-0": {
+      "title": "Author Correction: Multiplexed, precise genome engineering in monocots with twin prime editing systems",
+      "ts": "2026-12-05T07:07:15.524163+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771076v1": {
+      "title": "Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction",
+      "ts": "2026-12-05T07:07:15.524163+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770915v1": {
+      "title": "Computational selection of a synthetic Cas9 landing pad enables targeted replacement of Saccharomyces cerevisiae CEN3",
+      "ts": "2026-12-05T07:07:15.524163+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770900v1": {
+      "title": "ABRomicsKG: integrating multimodal antibiotic resistance data across time, space, and One Health reservoirs",
+      "ts": "2026-12-05T07:07:15.524163+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771104v1": {
+      "title": "Spatially resolved host and microbial RNA profiling in FFPE tissues",
+      "ts": "2026-12-05T07:07:15.524163+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771111v1": {
+      "title": "MaizeSiteTrace V3.3 for transcript-level prioritization of microRNA target sites in maize",
+      "ts": "2026-12-05T07:07:15.524163+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771044v1": {
+      "title": "AlphaGenome 2 predicts the direction, but rarely the presence, of allelic regulatory effects at neurodegenerative risk loci: a pre-specified evaluation",
+      "ts": "2026-12-05T07:07:15.524163+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43133589/": {
+      "title": "TRKG: Two-Stage LLM Retrieval and Reinforcement Reranking for Biomedical Knowledge Graph Completion.",
+      "ts": "2026-12-05T07:07:15.524163+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43133591/": {
+      "title": "Kinetic model comparison identifies RNA trajectories consistent with post-export processing.",
+      "ts": "2026-12-05T07:07:15.524163+00:00",
       "status": "skipped"
     }
   }
