@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-05",
-  "daily_post_count": 10,
+  "daily_post_count": 15,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -965,6 +965,81 @@
     "https://pubmed.ncbi.nlm.nih.gov/43133591/": {
       "title": "Kinetic model comparison identifies RNA trajectories consistent with post-export processing.",
       "ts": "2026-12-05T07:07:15.524163+00:00",
+      "status": "skipped"
+    },
+    "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204": {
+      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+      "ts": "2026-12-05T14:40:47.608687+00:00",
+      "status": "sent"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261201200715.htm": {
+      "title": "Scientists discover fish from the 1800s still swimming in an American river",
+      "ts": "2026-12-05T14:40:47.608687+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-80378-y": {
+      "title": "Aromatic grafting reprograms rituximab for enhanced CD20 recognition and potent complement-driven tumor clearance",
+      "ts": "2026-12-05T14:40:47.608687+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html": {
+      "title": "Cyborg insects selected for earthquake rescue field trials",
+      "ts": "2026-12-05T14:40:47.608687+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-ai-tool-reveal-functions-unknown.html": {
+      "title": "New AI tool can reveal the functions of unknown bacterial proteins",
+      "ts": "2026-12-05T14:40:47.608687+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdG0tUjBlSGhxUU1WNF93Yk1ORmFIbGNxV1A2RmUwd25mbFY1R3RiNjBid1NzZFRMaU1WS1V4Sk93Y1RCM3lDYW43RW9MRTVRU2F4NW9TaWc0YnlJOHRNV3hmcl9ualR1OUhXU0VFWGc4YUs1dUgtb2xXcW5qMU96T3BVTXp5MFhm?oc=5": {
+      "title": "AlphaFold Helps Decode How Snow Flies Stay Active Below Zero",
+      "ts": "2026-12-05T14:40:47.608687+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KaUFFdXRLMVBFa1FaMkJZcmZ1dnBacGlqQ1h3UXpvdUVTVUVGeE5nd1lsVVJrYWROQ2JsU0c4N25ON3pLdGI3WGFqeUlFdHhkTmtpSXE3ZDhSc05WSWxBR25PdXdnZ3BjUTNvWnJBbERFRjRHc1E?oc=5": {
+      "title": "AI Drug Discovery Boom Continues as Nvidia, Google Both Roll Out Biological Models; Wet-Lab Demand Emerges as New Bottleneck",
+      "ts": "2026-12-05T14:40:47.608687+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-03994-0": {
+      "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "ts": "2026-12-05T14:40:47.608687+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-ai-crop-validated.html": {
+      "title": "Review finds AI models for crop breeding are promising but not yet validated in breeding programs",
+      "ts": "2026-12-05T14:40:47.608687+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.3004139": {
+      "title": "Itaconate restrains microgliosis to limit neuropathology across multiple mouse models of brain injury and neurodegeneration",
+      "ts": "2026-12-05T14:40:47.608687+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-flexible-motion-bacteriophage-tail-fibers.html": {
+      "title": "Flexible motion of bacteriophage tail fibers modulates infection",
+      "ts": "2026-12-05T14:40:47.608687+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html": {
+      "title": "A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where bluebottles will be",
+      "ts": "2026-12-05T14:40:47.608687+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-79180-7": {
+      "title": "Breaking ties with land drives axial functional convergence and repatterning in aquatic mammals",
+      "ts": "2026-12-05T14:40:47.608687+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-carbon-nitrogen-ocean-algae-sunlight.html": {
+      "title": "A carbon-for-nitrogen trade helps ocean algae get by where sunlight and nutrients are scarce",
+      "ts": "2026-12-05T14:40:47.608687+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html": {
+      "title": "Microbial community successfully engineered to convert biomass into platform chemicals",
+      "ts": "2026-12-05T14:40:47.608687+00:00",
       "status": "skipped"
     }
   }
