@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-04",
-  "daily_post_count": 23,
+  "daily_date": "2026-12-05",
+  "daily_post_count": 5,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -816,6 +816,81 @@
       "title": "Welcome to November 27, 2026",
       "ts": "2026-12-04T17:38:01.580324+00:00",
       "status": "sent"
+    },
+    "https://endpoints.news/jazz-says-epilepsy-drug-achieved-profound-reduction-in-seizures-in-early-study": {
+      "title": "Jazz says epilepsy drug achieved 'profound' reduction in seizures in early study",
+      "ts": "2026-12-05T00:02:52.332631+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer": {
+      "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer",
+      "ts": "2026-12-05T00:02:52.332631+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines": {
+      "title": "FDA plans to revisit oversight, standards for mRNA vaccines",
+      "ts": "2026-12-05T00:02:52.332631+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-high-atomic-microscopy-reveals-proteins.html": {
+      "title": "High-speed atomic force microscopy reveals how proteins reshape DNA for healthy cell division",
+      "ts": "2026-12-05T00:02:52.332631+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771101v1": {
+      "title": "MANGO: Mapping Multi-cell-type Multi-scale Spatial Relationships in Spatially Resolved Omics",
+      "ts": "2026-12-05T00:02:52.332631+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03404-3": {
+      "title": "Metabolomics at the single-cell level",
+      "ts": "2026-12-05T00:02:52.332631+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03399-x": {
+      "title": "Machine learning for ecology",
+      "ts": "2026-12-05T00:02:52.332631+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.3004137": {
+      "title": "Single-cell atlases of the midgut of four mosquito species reveal novel dengue virus pro-viral host factors in Aedes aegypti",
+      "ts": "2026-12-05T00:02:52.332631+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03403-4": {
+      "title": "Closeup on somatic variation",
+      "ts": "2026-12-05T00:02:52.332631+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03397-z": {
+      "title": "Next-generation enzymes for genome engineering",
+      "ts": "2026-12-05T00:02:52.332631+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03398-y": {
+      "title": "New detectors for biological microscopy",
+      "ts": "2026-12-05T00:02:52.332631+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma": {
+      "title": "STAT+: FDA approves first drug for CNS lymphoma",
+      "ts": "2026-12-05T00:02:52.332631+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/four-burning-questions-after-summits-positive-global-study": {
+      "title": "Four burning questions after Summit's positive global study",
+      "ts": "2026-12-05T00:02:52.332631+00:00",
+      "status": "skipped"
+    },
+    "https://www.labiotech.eu/podcast/provirex-the-german-biotech-pursuing-a-first-in-class-hiv-cure": {
+      "title": "Provirex: The German biotech pursuing a first-in-class HIV cure",
+      "ts": "2026-12-05T00:02:52.332631+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.1993406": {
+      "title": "Integrating protein language models and homology-based methods for functional annotation in non-model forest trees: a case study in Castanea sativa Mill.",
+      "ts": "2026-12-05T00:02:52.332631+00:00",
+      "status": "skipped"
     }
   }
 }
