@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-05",
-  "daily_post_count": 15,
+  "daily_post_count": 20,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -1040,6 +1040,81 @@
     "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html": {
       "title": "Microbial community successfully engineered to convert biomass into platform chemicals",
       "ts": "2026-12-05T14:40:47.608687+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43139920/": {
+      "title": "Multiplexed pan-soluble ligandome assaying via OASIS.",
+      "ts": "2026-12-05T18:02:24.437039+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43139919/": {
+      "title": "Decoding molecular and cellular underpinnings of macroscopic spatial brain phenotypes with ZOOM.",
+      "ts": "2026-12-05T18:02:24.437039+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771085v1": {
+      "title": "Age and sex shape the cellular and molecular architecture of human antiviral immunity",
+      "ts": "2026-12-05T18:02:24.437039+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.768039v1": {
+      "title": "Bruges-la-Morte: The second plague pandemic in a medieval metropolis",
+      "ts": "2026-12-05T18:02:24.437039+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.05696v1": {
+      "title": "SVIPE: Sequentially Verified Prior Elicitation for Guaranteed Knowledge-Driven Bayesian Inference",
+      "ts": "2026-12-05T18:02:24.437039+00:00",
+      "status": "sent"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014992": {
+      "title": "Season-specific influenza transmission dynamics before and after the COVID-19 pandemic in the Republic of Korea: An ensemble Kalman filter approach",
+      "ts": "2026-12-05T18:02:24.437039+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771027v1": {
+      "title": "Post-transcriptional buffering in human skeletal muscle",
+      "ts": "2026-12-05T18:02:24.437039+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.04955v1": {
+      "title": "On the rarity of technological life under major evolutionary transitions",
+      "ts": "2026-12-05T18:02:24.437039+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.04584v1": {
+      "title": "Transferability of Spatiotemporal coVariance Neural Networks for Multiscale fMRI Analysis",
+      "ts": "2026-12-05T18:02:24.437039+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.06281v1": {
+      "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+      "ts": "2026-12-05T18:02:24.437039+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.06250v1": {
+      "title": "A conservative scheme for the Nernst-Planck-Poisson equations with discontinuous coefficients for describing terminal processes in excitable cells",
+      "ts": "2026-12-05T18:02:24.437039+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.06084v1": {
+      "title": "A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks",
+      "ts": "2026-12-05T18:02:24.437039+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.05808v1": {
+      "title": "Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms in NHANES 2013-2014",
+      "ts": "2026-12-05T18:02:24.437039+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.05765v1": {
+      "title": "Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding",
+      "ts": "2026-12-05T18:02:24.437039+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.05471v1": {
+      "title": "A Biological Reinterpretation of Next-Generation Elasticity: The Most Frequent Life Histories in Generational Cycles",
+      "ts": "2026-12-05T18:02:24.437039+00:00",
       "status": "skipped"
     }
   }
