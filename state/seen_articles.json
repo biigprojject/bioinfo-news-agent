@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-05",
-  "daily_post_count": 20,
+  "daily_date": "2026-12-06",
+  "daily_post_count": 5,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -1115,6 +1115,81 @@
     "https://arxiv.org/abs/2612.05471v1": {
       "title": "A Biological Reinterpretation of Next-Generation Elasticity: The Most Frequent Life Histories in Generational Cycles",
       "ts": "2026-12-05T18:02:24.437039+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach": {
+      "title": "Details about gene therapy death raise questions about brain-targeting approach",
+      "ts": "2026-12-05T23:26:48.145440+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-iguana-antiviral-protein-humans-dengue.html": {
+      "title": "Iguana antiviral protein could help humans fight dengue, Zika and yellow fever",
+      "ts": "2026-12-05T23:26:48.145440+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html": {
+      "title": "How blood stem cells multiply while preserving their ability to transform into other cell types",
+      "ts": "2026-12-05T23:26:48.145440+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-79748-3": {
+      "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
+      "ts": "2026-12-05T23:26:48.145440+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-79948-x": {
+      "title": "Neuronal coupling of CG and non-CG DNA methylation is an evolutionarily conserved mechanism linking aging, development, and synaptic function",
+      "ts": "2026-12-05T23:26:48.145440+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771374v1": {
+      "title": "ReVSeq Visuals: Rapid, Extensible Viral Sequence Visualizations for Genomic Surveillance",
+      "ts": "2026-12-05T23:26:48.145440+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "ts": "2026-12-05T23:26:48.145440+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework": {
+      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "ts": "2026-12-05T23:26:48.145440+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-ancient-brain-region-reveals-evolutionary.html": {
+      "title": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
+      "ts": "2026-12-05T23:26:48.145440+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-79888-6": {
+      "title": "Computational vibrational spectroscopy identifies the bond asymmetry in hexagonal diamond",
+      "ts": "2026-12-05T23:26:48.145440+00:00",
+      "status": "skipped"
+    },
+    "https://openai.com/index/expanding-ai-access-california-government": {
+      "title": "Expanding AI access for California’s public servants",
+      "ts": "2026-12-05T23:26:48.145440+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-bird-flu-infects-dairy-workers.html": {
+      "title": "Bird flu infects five dairy workers in Oregon and Washington",
+      "ts": "2026-12-05T23:26:48.145440+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-tool-reveals-ribosomes-protein.html": {
+      "title": "New tool reveals what happens when ribosomes lose one protein at a time",
+      "ts": "2026-12-05T23:26:48.145440+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-wild-chimpanzee-adolescence-evolved-primates.html": {
+      "title": "Wild chimpanzee study suggests adolescence may have evolved to help primates learn social skills",
+      "ts": "2026-12-05T23:26:48.145440+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-higher-chaperone-proteins-cells.html": {
+      "title": "Higher chaperone levels help more proteins fold correctly in living cells",
+      "ts": "2026-12-05T23:26:48.145440+00:00",
       "status": "skipped"
     }
   }
