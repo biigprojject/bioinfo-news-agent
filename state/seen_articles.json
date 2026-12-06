@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-06",
-  "daily_post_count": 12,
+  "daily_post_count": 16,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -1290,6 +1290,81 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.04.771361v1": {
       "title": "Incorporating RNA 3D Motifs into RNA secondary structure prediction",
       "ts": "2026-12-06T14:10:34.178042+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-79924-5": {
+      "title": "Statistical significance of protein structure alignments",
+      "ts": "2026-12-06T14:38:52.800206+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-80347-5": {
+      "title": "Super-lubricated suction for stable and flexible joints inspired by human shoulder",
+      "ts": "2026-12-06T14:38:52.800206+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5": {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "ts": "2026-12-06T14:38:52.800206+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-80436-5": {
+      "title": "Grid cells encode distance along goal-directed trajectories during path integration in cue-rich environments",
+      "ts": "2026-12-06T14:38:52.800206+00:00",
+      "status": "sent"
+    },
+    "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model": {
+      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+      "ts": "2026-12-06T14:38:52.800206+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80128-0": {
+      "title": "Crystallographic observation of Fe–NO bond photoactivation in a nonheme iron nitrosyl complex",
+      "ts": "2026-12-06T14:38:52.800206+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-animals-dead-horse.html": {
+      "title": "Why do animals investigate their dead? Horse study suggests a surprising answer",
+      "ts": "2026-12-06T14:38:52.800206+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-congo-basin-tropical-forests-wildfire.html": {
+      "title": "How to save the Congo Basin's tropical forests from the wildfire fate of the Amazon",
+      "ts": "2026-12-06T14:38:52.800206+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-icebreaker-antarctica-climate-mysteries-abound.html": {
+      "title": "Icebreaker sails for Antarctica, where climate mysteries abound",
+      "ts": "2026-12-06T14:38:52.800206+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more": {
+      "title": "Roche’s big Alzheimer’s bet; Drug pricing protections in licensing deals; and more",
+      "ts": "2026-12-06T14:38:52.800206+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-79781-2": {
+      "title": "A molecular pump for the synthesis and diversification of mechanically planar chiral rotaxanes",
+      "ts": "2026-12-06T14:38:52.800206+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80030-9": {
+      "title": "Decoding the global spatial patterns of surficial organic carbon content on continental margins",
+      "ts": "2026-12-06T14:38:52.800206+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-79877-9": {
+      "title": "Nonequilibrium polarization in triboelectric materials",
+      "ts": "2026-12-06T14:38:52.800206+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "ts": "2026-12-06T14:38:52.800206+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80351-9": {
+      "title": "Cooperative organocatalysis in polymer science",
+      "ts": "2026-12-06T14:38:52.800206+00:00",
       "status": "skipped"
     }
   }
