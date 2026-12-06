@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-06",
-  "daily_post_count": 5,
+  "daily_post_count": 7,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -1190,6 +1190,31 @@
     "https://phys.org/news/2026-12-higher-chaperone-proteins-cells.html": {
       "title": "Higher chaperone levels help more proteins fold correctly in living cells",
       "ts": "2026-12-05T23:26:48.145440+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-03930-2": {
+      "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+      "ts": "2026-12-06T08:39:26.897205+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjE0al9oMmRLREFkOUZZS01xcXo2dG44WU14NHdESkw2M3VLalJsYVBaQ0VSV0lZQno1czJSRGc0X01OMzNJQmRoS2JyempLVUNEaVJYTVVrVm90dWNKNlNMQjA2Znc0SHY2N0RZcTJzc0JXUkZ1NG50QkZtX3RFZEFnNHZ2RzN3bmU3VG9NcjBnU2M2bWY5YXhrYlFjRTlyMlc2cXNwaWhiNk54aWh2eHVtdGZkS0ZlUHhPZHRxQnR3THc?oc=5": {
+      "title": "AI Tinkerers Seattle: AI for Science — Protein Design, Bioinformatics and Lab Automation",
+      "ts": "2026-12-06T08:39:26.897205+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/d41586-026-03976-2": {
+      "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
+      "ts": "2026-12-06T08:39:26.897205+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-03989-x": {
+      "title": "What’s going on with AI and Internet encryption?",
+      "ts": "2026-12-06T08:39:26.897205+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-03915-1": {
+      "title": "A rare runaway pulsar hurtles away from home",
+      "ts": "2026-12-06T08:39:26.897205+00:00",
       "status": "skipped"
     }
   }
