@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-06",
-  "daily_post_count": 21,
+  "daily_post_count": 26,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -1440,6 +1440,81 @@
     "https://phys.org/news/2026-12-human-gut-microbiomes-simpler-thought.html": {
       "title": "Human gut microbiomes may be simpler than we thought",
       "ts": "2026-12-06T14:54:29.255452+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model": {
+      "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
+      "ts": "2026-12-06T15:13:25.298222+00:00",
+      "status": "sent"
+    },
+    "https://doi.org/10.1080/01621459.2026.2759804": {
+      "title": "UKB-KG: Knowledge Graph for Integrating and Enhancing Biomedical Insights from the UK Biobank",
+      "ts": "2026-12-06T15:13:25.298222+00:00",
+      "status": "sent"
+    },
+    "https://doi.org/10.1038/s41467-026-79144-x": {
+      "title": "Genomics of acute myeloid leukemia at diagnosis and remission",
+      "ts": "2026-12-06T15:13:25.298222+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.05.771249v1": {
+      "title": "Dimensionality Reduction and Feature Selection can Improve Genomic Prediction in Elite Soybean Germplasm",
+      "ts": "2026-12-06T15:13:25.298222+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771446v1": {
+      "title": "USF family transcription factors bridge sleep, metabolism and circadian rhythms across tissues",
+      "ts": "2026-12-06T15:13:25.298222+00:00",
+      "status": "sent"
+    },
+    "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203": {
+      "title": "Seeing the future with enterprise AI",
+      "ts": "2026-12-06T15:13:25.298222+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5": {
+      "title": "Measuring model capabilities for pacing the frontier",
+      "ts": "2026-12-06T15:13:25.298222+00:00",
+      "status": "skipped"
+    },
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026": {
+      "title": "The latest AI news we announced in November 2026",
+      "ts": "2026-12-06T15:13:25.298222+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.1039/d5cb00322a": {
+      "title": "Probing Metazoan Pathogen Targets: Photoaffinity Labeling of Schistosoma mansoni tubulin",
+      "ts": "2026-12-06T15:13:25.298222+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.1038/s41598-026-83219-6": {
+      "title": "Temporal genomics and forward simulations show no genetic erosion after 18 years of regulated harvest in insular guanacos",
+      "ts": "2026-12-06T15:13:25.298222+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.3390/biology15232265": {
+      "title": "One Health Perspectives on Breast and Gynecological Cancers: A Comprehensive Review of Comparative Oncology, Environmental Factors, the Microbiome, the Tumor Microenvironment, and Preclinical Tools",
+      "ts": "2026-12-06T15:13:25.298222+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.06304v1": {
+      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+      "ts": "2026-12-06T15:13:25.298222+00:00",
+      "status": "skipped"
+    },
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "ts": "2026-12-06T15:13:25.298222+00:00",
+      "status": "skipped"
+    },
+    "https://huggingface.co/blog/qwen4": {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "ts": "2026-12-06T15:13:25.298222+00:00",
+      "status": "skipped"
+    },
+    "https://huggingface.co/blog/allenai/molmo3": {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "ts": "2026-12-06T15:13:25.298222+00:00",
       "status": "skipped"
     }
   }
