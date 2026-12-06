@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-06",
-  "daily_post_count": 7,
+  "daily_post_count": 12,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -1215,6 +1215,81 @@
     "https://www.nature.com/articles/d41586-026-03915-1": {
       "title": "A rare runaway pulsar hurtles away from home",
       "ts": "2026-12-06T08:39:26.897205+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771335v1": {
+      "title": "Epigenetic heterogeneity sown in embryogenesis can seed cancerdecades later",
+      "ts": "2026-12-06T14:10:34.178042+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.770868v1": {
+      "title": "scAI Scientist: A Verification-Gated AI Scientist for Autonomous Rare Cell State Discovery in Single-Cell Biology",
+      "ts": "2026-12-06T14:10:34.178042+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771369v1": {
+      "title": "Flow matching-based transcript assignment with EBB&Flow",
+      "ts": "2026-12-06T14:10:34.178042+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.770509v1": {
+      "title": "Platform-agnostic comprehensive cancer genome analysis with integrated open-source tools using oncoanalyser",
+      "ts": "2026-12-06T14:10:34.178042+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771404v1": {
+      "title": "Deep Modeling of Regulating Effects of Small Molecules on Spermatogenesis-Associated Genes",
+      "ts": "2026-12-06T14:10:34.178042+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771352v1": {
+      "title": "How the ground truth is defined decides the verdict on a cell-perturbation foundation model",
+      "ts": "2026-12-06T14:10:34.178042+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96Nm5zUW51Q0NVLTRYeG90QVRadG5nRlpTdDhiSUVLTXBRVjNyMWFKNmNuVTY2UVlXc2EtTG91VkVqUnhiU2tSSDRCeEM0eHBYcG9CUXJnTWJhQWlWcXFn?oc=5": {
+      "title": "Powering next-generation synthetic biology by de novo protein design",
+      "ts": "2026-12-06T14:10:34.178042+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770866v1": {
+      "title": "Drug Repurposing in Systemic Sclerosis",
+      "ts": "2026-12-06T14:10:34.178042+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.768729v1": {
+      "title": "Hyper-CITE: a probe-augmented GEM-X Flex single-cell assay for joint transcriptome, protein, sample hashing, and HLA donor identity profiling",
+      "ts": "2026-12-06T14:10:34.178042+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771166v1": {
+      "title": "nf-core/stampseq: a Nextflow pipeline for STAMP analysis",
+      "ts": "2026-12-06T14:10:34.178042+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcDA1SFNld1RfbFlwdEs4YWxBbGhrX0lvTWZ5c2Nyckl0WXdSaWxabmdsRkstclZqbW5lT3dVYkdNRzBrOTVGcUdVdWw4U0dJT0ZhYXhxbVp3MmE5ZGRoQ1k2S3BlSDdhdEVCdEJyTmktaUlRYk5FT05JQkFEX0NjY0p4N0tkZENPeDdESFBzQUNUelpvZDNaSFZidDU5VHBDWTJEa0V4eHNFYkJ4?oc=5": {
+      "title": "Novo Nordisk opens $250 million AI drug-discovery lab and biotech incubator",
+      "ts": "2026-12-06T14:10:34.178042+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770714v1": {
+      "title": "Massive satellite arrays drive 20 million years of chromosome-end restructuring across the Pistacia super-pangenome",
+      "ts": "2026-12-06T14:10:34.178042+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.769964v1": {
+      "title": "Naïve-to-primed human pluripotent conversion captures the dynamics of large tandem array repression in development and disease",
+      "ts": "2026-12-06T14:10:34.178042+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771269v1": {
+      "title": "spDecon: a simple, unified model for spatial omics deconvolution",
+      "ts": "2026-12-06T14:10:34.178042+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771361v1": {
+      "title": "Incorporating RNA 3D Motifs into RNA secondary structure prediction",
+      "ts": "2026-12-06T14:10:34.178042+00:00",
       "status": "skipped"
     }
   }
