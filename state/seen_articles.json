@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-06",
-  "daily_post_count": 16,
+  "daily_post_count": 21,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -1365,6 +1365,81 @@
     "https://www.nature.com/articles/s41467-026-80351-9": {
       "title": "Cooperative organocatalysis in polymer science",
       "ts": "2026-12-06T14:38:52.800206+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770895v1": {
+      "title": "PointillViz: an extensible workbench for dynamic exploration and AI-enhanced analysis of spatial omics data",
+      "ts": "2026-12-06T14:54:29.255452+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770938v1": {
+      "title": "ASSIGN: Agent-aSsisted, Structure-Informed and reference-Guided computational screeNing of small molecules",
+      "ts": "2026-12-06T14:54:29.255452+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771124v1": {
+      "title": "Hazard ratios can be gamed to inflate aging clock performance",
+      "ts": "2026-12-06T14:54:29.255452+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770764v1": {
+      "title": "An AI-driven epistemic knowledge graph maintains an adjudicated claim state, not just retrieved evidence, as clinical trial and regulatory records evolve",
+      "ts": "2026-12-06T14:54:29.255452+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.769846v1": {
+      "title": "HEIRLOOM: GPU accelerated reconstruction of single cell lineage trees from mitochondrial heteroplasmy",
+      "ts": "2026-12-06T14:54:29.255452+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUl2LUZJdllvOXQzTW9RVUo1US1qWFF2RmxKV3oxUHFyUko4SzdZU1BzTTVsNDBlR0VENEt0LU5mRERVXzJsOHpyeW53SUJsOVB4WUhSdWJKMjBySmtvajZmMjBoSDJ1M2twMnkyZ0Z1Yl9NREhsZWxGQXUwRlE3cDhSU1NPS3ktcDZlbWJjT1dKMmRDRTVwX2JB?oc=5": {
+      "title": "Partnering with Isomorphic Labs: Drug Discovery Is an AI Problem",
+      "ts": "2026-12-06T14:54:29.255452+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771225v1": {
+      "title": "STRATA: explicit formulation and efficient solver model construction for genome-scale metabolic modelling",
+      "ts": "2026-12-06T14:54:29.255452+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWnNCQU03V1JrX3lodFVtQ0Z1MFZQNFRPa0xWNTU5d1JfU3lCUl84bTNoUUt0TTZRRi1GMXBHaHBNYkdnMWpBMzlwVDRUTzMxM25uY1RoaW1ZalhJOGFBbGoyeWcxNnVjTWRMdk95cGJSd3NmcU5mallHQ0JuR0lzQ0FMdURFbjYzUE80S25Rc0RkVEtwY1MyMDZhaEZZTWl2ZEFjWG9acw?oc=5": {
+      "title": "Novo opens $250M AI-focused R&D facility in Waltham alongside incubator program",
+      "ts": "2026-12-06T14:54:29.255452+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPanQ0eGJiU3hieHZmNWhiV1F5N1l1YmZWdmRDXzcxckdZTTd0dG1MRmFwS0R2ZDVmcjRqLU9Tb2ZlUjNiSFpDYWZ6Z3YtR1dMUjVaNHNFaEV5dnEtbU96Z1cxdEZtNXlzYVdhQy0xc0VSTWFxYkx4b2RXTWtYbXp3R09TTVBNSnp4LWlFSFJ2TXFQR2s0WG9SS0RKc1FlVHJoNnd0cnZka0ZILUZXcGhaTFk2OFBpZzMzelAzMWhEZ1RFdGc?oc=5": {
+      "title": "‘Altruistic or opportunistic’: Researchers shed light on how cancer cells fuel their survival",
+      "ts": "2026-12-06T14:54:29.255452+00:00",
+      "status": "skipped"
+    },
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "ts": "2026-12-06T14:54:29.255452+00:00",
+      "status": "skipped"
+    },
+    "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203": {
+      "title": "Could AI be used to predict pregnancy complications?",
+      "ts": "2026-12-06T14:54:29.255452+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5": {
+      "title": "Containing AI agents with honeytokens",
+      "ts": "2026-12-06T14:54:29.255452+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.31235/osf.io/g75yk": {
+      "title": "The Health Implications of Privatizing Biomedical Research in the United States: Lessons Learned from the Human Genome Project",
+      "ts": "2026-12-06T14:54:29.255452+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-key-protein-cells-salt-recycling.html": {
+      "title": "Key protein helps plant cells seal off salt-damaged parts for recycling",
+      "ts": "2026-12-06T14:54:29.255452+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-human-gut-microbiomes-simpler-thought.html": {
+      "title": "Human gut microbiomes may be simpler than we thought",
+      "ts": "2026-12-06T14:54:29.255452+00:00",
       "status": "skipped"
     }
   }
