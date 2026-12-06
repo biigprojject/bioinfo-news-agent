@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-06",
-  "daily_post_count": 34,
+  "daily_date": "2026-12-07",
+  "daily_post_count": 5,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -1665,6 +1665,81 @@
     "https://www.labiotech.eu/trends-news/biotech-deals-november-2026": {
       "title": "Top biotech deals in November 2026",
       "ts": "2026-12-06T15:23:12.752013+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRnZrMWxPMlhEN3dGdnpsMXoyLWdvYWQwa1k1N09iMnhDT2RKcGpJSDRMYlVaNklGcU5WWXdpUlBTbzVYakgxSndvSEtVcXoxN0MzMEN2ZFZCTk1pbm1JOWNvcUxPZEpjR2syRHF1YW02MDY0SUxVOTFOczA4SkRfcWVMekg4SUhjRUtzTm5WbjhXcTVvWW9B?oc=5": {
+      "title": "AI clip impersonating Karen Bass goes viral — as mayor blasts ‘deeply offensive’ phony remarks",
+      "ts": "2026-12-06T21:00:45.424764+00:00",
+      "status": "sent"
+    },
+    "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "ts": "2026-12-06T21:00:45.424764+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVy1yLUhTMGhjMFl4YW5tcFdDT1A2Y014NkJIOUNYSW45dkU4YmU0dkEyY2xHVU1FTl9Gd1pmVkU0RVdwXzNZS09oNmtnd01XQ2ZyZzMySGpEWTh0bUxzaE1selRCQXpLUllMLVNKLUVISEdmeC1wVVBvd3I2RTJmRmdjc1JKaW9jbkdiaTEtOU0zWjhyVHZIaFFtS0hSdm8tZGVqNDB3UTlFcVU?oc=5": {
+      "title": "Singapore jails man for AI-generated image of saltwater crocodile in popular reservoir",
+      "ts": "2026-12-06T21:00:45.424764+00:00",
+      "status": "sent"
+    },
+    "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "ts": "2026-12-06T21:00:45.424764+00:00",
+      "status": "sent"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "ts": "2026-12-06T21:00:45.424764+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeXYyWVl1Mk5EOHREVWJtUkx6V3dfTHktQU5lSXNiS0dIZ1JDUjQ4aF9rSHRkZVJhWk9tLWRLTjVZNUtlS3VGSDB2WDhUeWdzM3h5akVITV9QU0ItZWh1ZGFwaEpvZm9kN3NjUXo3STBSNE5LcThOQ3JOQTRRS09XODVaYk9YMzJGZEREYnE3MEtkZFYwVnFacFpPXzFLSVMxdFI0LXQzaHNwUzlUc09JX1ZFd0VaVDZnNExLWkNQcUpWdE8zRVY3ZVh0dljSAcwBQVVfeXFMTnl2MllZdTJORDh0RFVibVJMeld3X0x5LUFOZUlzYktHSGdSQ1I0OGhfa0h0ZGVSYVpPbS1kS041WTVLZUt1Rkgwdlg4VHlnczN4eWpFSE1fUFNCLWVodWRhcGhKb2ZvZDdzY1F6N0kwUjROS3E4TkNyTkE0UUtPVzg1WmJPWDMyRmRERGJxNzBLZGRWMFZxWnBaT18xS0lTMXRSNC10M2hzcFM5VHNPSV9WRXdFWlQ2ZzRMS1pDUHFKVnRPM0VWN2VYdHZY?oc=5": {
+      "title": "Controversy surrounding AI agents grows, as S. Korean companies restrict Pickle app",
+      "ts": "2026-12-06T21:00:45.424764+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHk3R05rb20wSUZpX052a1pPMXNBRkRZSGo0aU5QbkRXbElhV3ZEenFHYTRpTk5XNHFQamxvNkxaWGV2b0lETkgtN2N5VngycEdQdTZhcVI1MWhlTDdEaENOOHlLX19hQU40d3o2MjRYZWM4VzBOWm4wSlY3ckJQeGtfSnNqb2pXTUFvVw?oc=5": {
+      "title": "Hollywood Giants Divided Over AI Use in Film Production",
+      "ts": "2026-12-06T21:00:45.424764+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR3NfbG9PQ1hfYW1odkZxS21LLWZZWThiaDlObzAwRG16eDFUMmUzcUYzY1NKeGtZWlkxVG9DTGI1eTA1MmV0d2hRN1dxd2JnU1NkZkgxamFTYk5CRW5ScDJyWWd6NzcwSkFJNDBkUkdJam5OZmV6WXNPckJpdDRHNXBROVdHMTRLRl9YcA?oc=5": {
+      "title": "‘Cupertino’ Finale Exposes the Terrifying Consequences of AI",
+      "ts": "2026-12-06T21:00:45.424764+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KVW1MN3JXZ2VtZE1tT19YM0hOclBjWTBTR25IMFJGb2ZtTjhBd1N0ZVk2ZkpLcjBXaGw3MEp6YTlSODl5YWVJVmtqQVEtb3FydHcwYWpIZHY?oc=5": {
+      "title": "Watch: Why did this woman let her face be used to make viral AI chatbot?",
+      "ts": "2026-12-06T21:00:45.424764+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxONV9PNGlxYXQ2UXlXUlVpOXpXRTNtM2ZoamxoYi1ETjlvd3NXSGZrNW84VS15QmFJblRTT0NtRC1PR25PYk5hM0pNNmFxRHZTdS1NYzlCMzRKU0FzM1RWZVNCR2ZLUzZiTUY4bDhuVDJVU2FqeWNmZTRWUVdSR3ZfbGF3Y0p5VVVraWl1bWNLdThoTVFJZnpyczk0VlBVN3M?oc=5": {
+      "title": "NBC News speaks to chatbot ‘AI Emma’ after viral glitches",
+      "ts": "2026-12-06T21:00:45.424764+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.58944/yorr4398": {
+      "title": "From Authorship to Accountability - Rethinking Copyright Governance for AI-Generated Art",
+      "ts": "2026-12-06T21:00:45.424764+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.61838/kman.lsda.490": {
+      "title": "Opportunities for Artificial Intelligence in Implementing the Principle of Distinction under International Humanitarian Law",
+      "ts": "2026-12-06T21:00:45.424764+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.63447/jimik.v8i1.2137": {
+      "title": "Analisis Wacana Kritis terhadap Kritik Kebijakan Pemotongan Bantuan Sosial Pelaku Judi Online di TikTok",
+      "ts": "2026-12-06T21:00:45.424764+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.61838/kman.isslp.612": {
+      "title": "Challenges in Ascertaining Common Intention in the Interpretation of Contracts Concluded through Algorithmic Systems: The Conflict between Subjective and Objective Will in Light of the Principles of Contract Law",
+      "ts": "2026-12-06T21:00:45.424764+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "ts": "2026-12-06T21:00:45.424764+00:00",
       "status": "skipped"
     }
   }
