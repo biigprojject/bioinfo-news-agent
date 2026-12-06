@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-07",
-  "daily_post_count": 5,
+  "daily_post_count": 10,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -1740,6 +1740,76 @@
     "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": {
       "title": "Trump is flip-flopping on Jensen Huang — or is he?",
       "ts": "2026-12-06T21:00:45.424764+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43142657/": {
+      "title": "Ribosomal gene signatures of prostate cancer quiescence revealed by artificial intelligence-guided single-cell analysis.",
+      "ts": "2026-12-06T21:02:16.492476+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd3Nod3ZJeURuVXZOY1gxdG1nZy12Y05JQXVWU2NwczM4el9STmQzOWlwWEZpYVdxWEhNZzVfVXhTVndybXFXX3hLTHB2S1cyTWhPQjVWcFVJaDN6TVVQOWM4dG1jRF9SQzlKNFQwV094V0FvSWw2N3dycFpPYnZJRGZQNU1JcHZWNDRGWkdwT0F0dU45dkpkTmFBMXd0QXFiS2NIekFPaEg2NVVjV0pmaFp3ZEIwS2RXNklLTFJBQVRZc1VuX3c?oc=5": {
+      "title": "USU Bioinformatics and Artificial Intelligence Lab Receives $1.9M to Develop Avian Flu Treatments",
+      "ts": "2026-12-06T21:02:16.492476+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43142449/": {
+      "title": "Artificial Intelligence in Drug Repurposing for Cancer across Knowledge Contexts.",
+      "ts": "2026-12-06T21:02:16.492476+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRklzd29VckY0Tng4bGRLTEVRNTlNQUdwYmQtd2ZWczBON2RmallPX1FYWXN4c0pOeTR3VGFjNWZLdWN4WVFRNHN0TnJjMnJJdmc1UjI1UzdxZzlhM3EzX1gyamxwbVp1LXRxdl9tZzFOdFlqcEV0QlhQUEMxZU5FeGtsNktwcnVTWTF1OFpXQUdacHdWamJNVTYwM3o2YmJITUR1QkFfcw?oc=5": {
+      "title": "QIAGEN Expands AI-Powered Bioinformatics for Research and Drug Discovery",
+      "ts": "2026-12-06T21:02:16.492476+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNENvUkxtMDUzU1RzUHg1R0hWOG5PSTRObXNHdTU3TS0tZUxTYlVHYzBwX3lxSllWbTVLOHlMN0EtS2M1SXhVeEwwdG1rNzE0QUU3ZlJ2dnQwcFU2VUQtOURoWEtocDB2anNwYm5lY0dfQlFSamxWUDFMYWJBYVJtNVdfRUR2ejRjUnlVUzMzSG1tRldyWDl2RG0xUl9lUUtFLUs5bnNrNEE1Qm1aU1ZsMHY2RE9YbUFxU053?oc=5": {
+      "title": "From bioinformatics to community impact: How Roshini uses AI to advance Alzheimer’s research",
+      "ts": "2026-12-06T21:02:16.492476+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMXpDM0xGTE5SZEJaVGVVN2RyNEM0OVc3Q1NFZ2xDcmI5cjBFbU5BTDBjTVFReHlSRGpyRE5zbHgzMGdJZkxjTXlUeVlEcVBjbXFncXVtUjZGQTNPTndLcEJDSkstNTlsY19FX21TMmNmeFNyQlMwNXpxZmc3VV9INDkyeW1SbmZOMnJaeDJzRVhIeGVRRHc0?oc=5": {
+      "title": "Artificial intelligence in drug discovery from advanced molecular representation to pipeline applications",
+      "ts": "2026-12-06T21:02:16.492476+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUnhBM1VFY0NrUFF6TmVDTWkyaERkRF8yaWUxWjBEYzNOZWxISk5FenRqOUFwYmZ3QnVwRS1IS3V2dG5GLUN5cFRpY3BaRmRzVE52MGZhamRoM1ZpLVlIV0hhYVdmcTdXQlZnTThvZ0lpYV80b213T25wUmNOLUVFTlNlUThoRzdxUG9RTEZfWHdQLThsbE1j?oc=5": {
+      "title": "Recent advances in computational antimicrobial peptide discovery through big data, modeling, and artificial intelligence and their interplay in ushering the next golden era of drug development",
+      "ts": "2026-12-06T21:02:16.492476+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxORlJndEtoS2FhT044NWpTc0JjRXlLQm5YeWVrMEZFcW45M3Y0aHdwdWlTYU5qcnJpVkVHWl9uaFROcXZZVnRFTjROX28ydk16Z2RxR2pDWUc2OFA2SmlnalBxVXAwTUx5dFotUkZHUlpzSDBRV3Z3N3hNcW5hYWNmMUUxOTdJd2VZTkFYaFpkTEd3eE0wM0tr?oc=5": {
+      "title": "Editorial: Artificial intelligence in genomic analysis",
+      "ts": "2026-12-06T21:02:16.492476+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUE9NTkRGU1Z0M1ZlWjl6Sk91aVk0dFRxVmtxc0wtTzVhcWdTcG9RcnFwV0d0Mk9ZSGV2SnpBUEdPOE9udkZnT1VFc25xMTdmNWJfUG1oUDNtYjFMZUhtdEc2eEpiNlpkYnRfWGFZNVFGTEVxLTNmZS1oOEp3WVFGTQ?oc=5": {
+      "title": "How AI is Transforming Bioinformatics and Genomics",
+      "ts": "2026-12-06T21:02:16.492476+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGdidkRjY1liM2RtMGRaN3B4REp5QkpVSFpRa0RzaTViTTVRYW03RmJ3c254NGEyNEdCQXN1RXdCYWZ0RmMyZG85MUdVbU11Wmt2OF9BYXFaUGgwS2tsZGo4dVBWSW0yZzZTWEZRTDM3aVp4Z1dtaUNMNjY3Y2NhX1hjV3d0WHFSVjRXdXBaUUoyNG5y?oc=5": {
+      "title": "Editorial: AI-assisted bioinformatics and functional genomics technologies in medicinal plants",
+      "ts": "2026-12-06T21:02:16.492476+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VVTBGZUlHT015MzE2QzMyLXBJNVpHU3QtdGJodHZUVnZ4dldjSXZNWnJtdlhrbWY3cTVqZ0ZwM0V1Q1F5MWZnRTdOYklxR3p6M3hNSk1DUTg4UGdKcTZB?oc=5": {
+      "title": "Teaching bioinformatics with generative AI: judgment, uncertainty, and responsibility",
+      "ts": "2026-12-06T21:02:16.492476+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ralJ5N1RyUmpUWEVZZGFSOFpBNGlSWWI0ejJLSmplZ2x5Wk9aWmxTcVVRNTBWWlVBWGhwQjRYZy1nNDczSnNITEVveDdHZGF0SlpBekhobWVYSkU1V2FFUg?oc=5": {
+      "title": "HSE FCS Researchers Showcase AI and Bioinformatics Breakthroughs at ICLR 2026 — HSE University",
+      "ts": "2026-12-06T21:02:16.492476+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkI3TUZ5MnZXVWtVVmlLSTdyejJMMVFCcmNIbDVkYWlhZkt6S01LYTliTWN0c0ZGVFZRWnpOSW1FM24xVkJhZFI5OVZVQmFaQkdyS1lrVFZJUDhqVk1zMEUyX2QyQjZOaUNNX1hQOUNyZXNoblNzVHFLLWF0YUVTNDIyYkdSRHJwZ2xPeXRVOG84cEVlWXFaWkRMeWczMld0bEHSAaoBQVVfeXFMT29rNDZXM1JTVUFYeHE3TEcwbURyZXBDb3RyQmtzaFN5dTFfaFRNdGQxZnJkeWlNWjdVSURmSmZSMVJRWTE4NkdsaFBmdi1YWXNIcWVPREItZ08zbV9iOGhrQkNoUE14eHZwX0dHLWRsQjB0ay1wZVZld3A1alVGVG8ycnh4bnRkRENFUTE1NlEzcExqUjYwbjNaWjY5bXNoaTdaSzd4STlpcUE?oc=5": {
+      "title": "Why B Tech CSE Bioinformatics Is the Future of AI in Healthcare",
+      "ts": "2026-12-06T21:02:16.492476+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xaGF3Tnp4dlBQU2hRaWdseEM4VnFhLTBaYWpVTk05UG1BTmd1RkJMdXlaMGFZQXZoUm4tQUNGZmVkWkMxemdkNkY2Y2pMOTROZUVtUlAzT0NIS1ZG?oc=5": {
+      "title": "Vittorio Fortino appointed as Professor of Bioinformatics and Machine Learning at the University of Eastern Finland",
+      "ts": "2026-12-06T21:02:16.492476+00:00",
       "status": "skipped"
     }
   }
