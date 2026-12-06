@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-07",
-  "daily_post_count": 10,
+  "daily_post_count": 13,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -1810,6 +1810,31 @@
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xaGF3Tnp4dlBQU2hRaWdseEM4VnFhLTBaYWpVTk05UG1BTmd1RkJMdXlaMGFZQXZoUm4tQUNGZmVkWkMxemdkNkY2Y2pMOTROZUVtUlAzT0NIS1ZG?oc=5": {
       "title": "Vittorio Fortino appointed as Professor of Bioinformatics and Machine Learning at the University of Eastern Finland",
       "ts": "2026-12-06T21:02:16.492476+00:00",
+      "status": "skipped"
+    },
+    "https://liorpachter.wordpress.com/2026/12/06/bugs-and-not-bugs-in-deseq2-and-edger": {
+      "title": "Bugs and not bugs in DESeq2 and edgeR",
+      "ts": "2026-12-06T23:32:44.280337+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html": {
+      "title": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
+      "ts": "2026-12-06T23:32:44.280337+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-giraffe-skulls-reveal-clues-health.html": {
+      "title": "Giraffe skulls reveal a surprising number of clues about their health and social life",
+      "ts": "2026-12-06T23:32:44.280337+00:00",
+      "status": "sent"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": {
+      "title": "Apple could build an App Store for AI agents",
+      "ts": "2026-12-06T23:32:44.280337+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music": {
+      "title": "YouTube is demonetizing AI music",
+      "ts": "2026-12-06T23:32:44.280337+00:00",
       "status": "skipped"
     }
   }
