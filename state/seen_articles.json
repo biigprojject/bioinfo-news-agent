@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-06",
-  "daily_post_count": 29,
+  "daily_post_count": 34,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -1590,6 +1590,81 @@
     "https://pubmed.ncbi.nlm.nih.gov/43109040/": {
       "title": "GenoChar: a lightweight genomes-to-table workflow for publication-ready characterization of bacterial and archaeal genomes.",
       "ts": "2026-12-06T15:20:33.283663+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.1007/978-3-032-35064-0_23": {
+      "title": "M3-Gen: Interpretable Multimodal Generation of Gene Expression Profiles Using Clinical and Imaging Data",
+      "ts": "2026-12-06T15:23:12.752013+00:00",
+      "status": "sent"
+    },
+    "https://doi.org/10.1007/978-3-032-35064-0_27": {
+      "title": "Novel Knowledge-Guided Generative Methods for Synthetic Transcriptomic Data",
+      "ts": "2026-12-06T15:23:12.752013+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOGU3dTJyVlRvSGF3YkVGb1B4c2c0c2ZRbllXeXJodlR1Nm1PWFM5WTM2QUVYQnBDS2czVU1naHl1S0Z3MklFTmRidExxMWEwZzBxRVhBS0pUSU9tcFNlajRRUEFHTWRFNkZ5TlVtMms2OS1pTVhGU3hNSnpyWTRmNGZnb1hoS1hTdVFHWmtwQnA?oc=5": {
+      "title": "Lemba debuts with RNA-silencing platform, plan for series of spinouts",
+      "ts": "2026-12-06T15:23:12.752013+00:00",
+      "status": "sent"
+    },
+    "https://www.genengnews.com/resources/ebooks/doing-more-with-less-when-constraints-shape-bioprocessing-decisions": {
+      "title": "Doing More with Less: When Constraints Shape Bioprocessing Decisions",
+      "ts": "2026-12-06T15:23:12.752013+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jclY2ckIyeUtVTE1zekpXNnByLTFWSEE0bHdMNG9lX0Q1elFldHp6M3ozODRFU1lVX1NzbGdMWS1MUF8xUE1VbXpLZ21YWmJMTTZGNnVZQVg2eVB3eWRfbjc3bw?oc=5": {
+      "title": "Frontiers in Bioinformatics: Scope, Fees & Metrics",
+      "ts": "2026-12-06T15:23:12.752013+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data": {
+      "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
+      "ts": "2026-12-06T15:23:12.752013+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola": {
+      "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
+      "ts": "2026-12-06T15:23:12.752013+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss": {
+      "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
+      "ts": "2026-12-06T15:23:12.752013+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU2w4aURpRVQ2ZERvTmJtZUlpTVF2ckh5R0NyakhGUEJNN2NyeDdqUkJRd3FCOVhGOXU1aUZZZm50cG5qTEtsSmNJaUJJeWxjSy1PQmVqeTlGajIzQl9keVFrNC01TXNWSUt2Q1pSbzM3UUdqaXlyLWZ5bkVsRkRhSkJKNWpUV0ZtRXlyaFZ3dUtyQURWRGdENTFvYUpla1R0c1Y3aGJzbHk?oc=5": {
+      "title": "Chutes & Ladders—Biogen vet tapped to steer Alnylam through market challenges",
+      "ts": "2026-12-06T15:23:12.752013+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV2V1SDdlXzUwRDMtRTdGanlsZlNYalhHV1ZmQ281a0JzeWlBNUNOQzdqUndBenhwNmN0bS0wQjJibUVOQXByQmMyU0ZNZUFUd3BWYkVpTWQxUmYtLUdIUEFJMVFDbnU5UlhUUGhrRWI1QjN0QkgtQm9MQ2R1aVd0VFk5RXgzTDA?oc=5": {
+      "title": "BMS cuts ribbon at new $530M cancer R&D facility in San Diego",
+      "ts": "2026-12-06T15:23:12.752013+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ2tqOUtfbF9tZkQyelZueWlEbGdkbUtwLUpfdDdIemwyMGRVWDdUNFlfNGR2VkNhWHVGcUdjRnphM1ZDUzhKQ3lQd1hITTJrekptT3hLZGVtVmFGb1pjN0tLU3JkTmpUTXRHNEpDZDloTkFRYUdOM2VBU1ljc0htZWpmcTI4RmZrRG1wUVZaQmhlenZ3NVowbA?oc=5": {
+      "title": "FDA approves Boston Scientific’s coronary disease device",
+      "ts": "2026-12-06T15:23:12.752013+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWUtY0JlU0NiYzZwM3BxYngzVkR5U2ZZVEtuTGJwUVJsa3QzWkhXbWF6OTFnY19KUDlzOWxwbDZjMy12TVhnTm1GbDM4U2htdmtiUzI1bWpmZWpNRXZpb1NKNHVqcEZOeHNYd0RhclQ3eXcwZDVwM3NxT2g2elByNDZRX1JjMjdZLURWZmRNaWUwblVfUUZrc1NrSkhLZ2lrVm1JRE4zcGRkU0QtbzBj?oc=5": {
+      "title": "‘Our partners need help’: Why Blackstone is bankrolling Big Pharmas’ R&D budgets",
+      "ts": "2026-12-06T15:23:12.752013+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qTEtSa2l3dmJGbzNyeEgtQ1Zkd3RBNG9yYkZabWwyYTQza3c1SFB1RUlGaVdWa1dsengwSC1Ick53QUlRbTVPLWFpaEFfR3dLaFRLUkF1aE5KNVpwdU5OOFNwUVhkUEFkZ01WMndLQ3k1RTVwVHN6NzFn?oc=5": {
+      "title": "China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs",
+      "ts": "2026-12-06T15:23:12.752013+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSk5qaXNWd0dWZVlka1Z4dXhXQ0xjQlpEcUUtaFZ4UW1Db3ZEYkhoZzhIakV3MXpCZXFjWVJPLTVMUEpZZEZHTTlaZlJqajJyY1JYOHV3VU4yZGpuUkJPWFJmejRVZXZaTUhmOGF0ZUpOUmRvTlZFbmplYjhubkNDQVlzRVN0V05pZUJzb25TWXh0UkxxX3VGb1QzQ3BHU0hUWHFMNllxQWw?oc=5": {
+      "title": "Verily Health chief executive hits the exit as CTO Scott Burke takes reins",
+      "ts": "2026-12-06T15:23:12.752013+00:00",
+      "status": "skipped"
+    },
+    "https://www.labiotech.eu/trends-news/biotech-deals-november-2026": {
+      "title": "Top biotech deals in November 2026",
+      "ts": "2026-12-06T15:23:12.752013+00:00",
       "status": "skipped"
     }
   }
