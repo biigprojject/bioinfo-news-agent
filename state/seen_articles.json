@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-06",
-  "daily_post_count": 26,
+  "daily_post_count": 29,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -1515,6 +1515,81 @@
     "https://huggingface.co/blog/allenai/molmo3": {
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "ts": "2026-12-06T15:13:25.298222+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43116566/": {
+      "title": "MetaTracer: an alignment-based framework for high-resolution taxonomic and functional assignment of bacterial metatranscriptomic reads.",
+      "ts": "2026-12-06T15:20:33.283663+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43108761/": {
+      "title": "PyTube: Python-Based Tube Tracing of 3D Neuronal Morphology.",
+      "ts": "2026-12-06T15:20:33.283663+00:00",
+      "status": "sent"
+    },
+    "https://doi.org/10.66224/hjcmed.1.1.4": {
+      "title": "Engineering a Multi-Epitope Vaccine for Leishmania infantum: A combination of traditional immuno-informatic tools and python programming Approaches",
+      "ts": "2026-12-06T15:20:33.283663+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xSUNBM0s0OXF5UEpGQzJhXzNLTTZMVHRSU3BkMGhaU0k4OWtIeUNpeU5JcHR4NjJVTzJvQzljNEVhNndXYWtEbHBHMA?oc=5": {
+      "title": "Biopython: Python Tools for Bioinformatics",
+      "ts": "2026-12-06T15:20:33.283663+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hUVA0SGNDS2RmbkdkWExueVp1V2FiSzF6T0k0eHVZOGhWZGktRGxlZkhraGdZVUp4TG5zR242LXdQSXVkOHQ2M1RoNXlBV25XWEpkZG1KcElJWkk4MDhabzNDSUNqU3ZhNktr?oc=5": {
+      "title": "CGAS (Chloroplast Genome Analysis Suite): An automated python pipeline for comprehensive comparative chloroplast genomics - Abdullah - 2026 - iMetaOmics",
+      "ts": "2026-12-06T15:20:33.283663+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOelloUGNIeFMtMDhrUVUyU0YwNlp0RS1XM2twLWhvcEtGcnowTm8xSUhSS19oX3ZOTTlsX1QtYzNVMzg3MjRrVFROSVBSVG55LWpfQ2xram9SSDh4MTFyLXJnSkkwczFaZkxDc1NXRlNtUkxwdWw3eWoxeXRId2JZWF9CMWxkWkVaNHdad0dXWnVUdGpUaVBGNVR0SExiUUI4aURQVHJnVHU5QUhRN1dVa3QzYVVmU29oYWJPVlVFM09IM0tpemd2b3hZQ1RmeFNjdG5PUGJaNlU2d1NoVXpnbFZKLWZzTEdXWi1MMWhiUTQ5SkVnc3NTemtkSUtwU0h1TmliS0l5TGJkc0NCNFp4UGRaYWFmeHlxQzVZdTZJSW1PYjVIZk1uUldR?oc=5": {
+      "title": "A Reproducible Python-Based Computational Pipeline for Real-Time Ingestion, Advanced Analysis, and Dynamic Reporting of Public Health Data: A Systems Validation Study",
+      "ts": "2026-12-06T15:20:33.283663+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.1039/d6an01023g": {
+      "title": "mioXpektron: a modular Python toolkit for ToF-SIMS spectral recalibration, preprocessing and analysis",
+      "ts": "2026-12-06T15:20:33.283663+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZEFzMk9LR0VpYkZWVHM4RUdMTDRuNkxpbWRxRXZYTUtyV19ueF9fSzc1SHlvWDZScjVrdVBPbjIzampYc1FJU25GeTVWTS1LWlA1S3hVdEN3TmdKZTdVMHpOV0FSTWYzN3hfU3lpTFBYaEtyQXVyRDBCMVZhUDhKVmlZNnpuQ29Dc2N2eHZlU29fSTBYTGc?oc=5": {
+      "title": "Shai-Hulud \"Hades\" Wave Hits Six PyPI Bioinformatics Packages via Stolen Tokens",
+      "ts": "2026-12-06T15:20:33.283663+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43109026/": {
+      "title": "Flexible-block sequence alignment for short tandem repeats.",
+      "ts": "2026-12-06T15:20:33.283663+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43133200/": {
+      "title": "rsx: a high-performance streaming toolkit for RAD-seq sex determination.",
+      "ts": "2026-12-06T15:20:33.283663+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5MmRINVhpX3lDaC0telZEUTFNR2ZJOXNYV01KT0tOQXRUZ2EtY0c4RDlXMW1POFlTZ3luUXZqSzdqbXQ5M1lkUXRyM3RqMkRVT0VyeEo2TkZQQnRJRGc?oc=5": {
+      "title": "Rosalind Bioinformatics: Problems, Tracks & Rules",
+      "ts": "2026-12-06T15:20:33.283663+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54VnQyMkZQNVF2Y1hJamFJZjd3eldZbDZscW5wNXVWa0ZvaHY1d3c3SU1mMG1ZQkh2NkxraFdkUkplOE4tS19JQ3lUbUVfNDFWMndmVExjYzRadw?oc=5": {
+      "title": "DAVID Bioinformatics: Gene List Annotation Tool",
+      "ts": "2026-12-06T15:20:33.283663+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSVpjSERsNzIyazZVeEdmU0xZeEVJRkFERnNIU3hObW8xUXRLOWY2UlZHaUE4TkZ4S0xqQVU0eFBqVXk2Zk1hUjZtUFFac25CWV91cFBjWlpKamg1eko2RDI1cUpIZl9IWm5jLXJ6MG5YcktqMUlLaTRuRmdJSF9NaE9sUjM5U0t2dWo1dHRjelZaRE3SAZsBQVVfeXFMTl9qSnZVUE1qaEVxc1dVeU9WaE9jM19UeXVrZVNIX2hlUDZiSVNkNmZzY015R0pnSmNnZnJya1pkb1Q1N0FjcEIyay1TZG9XeHVxQ3hPbTNJT21xa1FNUGV3Z0tGRGFGV2xwLXkzVlF6ZHJMLVRIblFmU2VZaDA5b2JUSU1STkdfOUFZUF9BSDBScm44cjVQZF9ubU0?oc=5": {
+      "title": "What Makes Shoolini’s B Tech Bioinformatics Stand Out?",
+      "ts": "2026-12-06T15:20:33.283663+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE14aGRUTC1qZzA4Mjk3dlBUZUMzeXF4ZWdCOEZjTHpxYzk4R1RVMDJkeTItVmZUZkpVd2tPQkdkOTE5bWRueGlsS0h3anJUQV91S2tzaFRIQWpwOWhNd2VMd2pwNF9iYUowUDJmMzJuWFY?oc=5": {
+      "title": "IISc CBRAIN Internship 2026 | Earn Upto INR 25,000 per month | Bioinformatics & Related Areas Apply Now",
+      "ts": "2026-12-06T15:20:33.283663+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43109040/": {
+      "title": "GenoChar: a lightweight genomes-to-table workflow for publication-ready characterization of bacterial and archaeal genomes.",
+      "ts": "2026-12-06T15:20:33.283663+00:00",
       "status": "skipped"
     }
   }
