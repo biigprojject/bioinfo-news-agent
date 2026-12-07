@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-07",
-  "daily_post_count": 15,
+  "daily_post_count": 20,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -1870,6 +1870,81 @@
     "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia": {
       "title": "Welcome to the age of AI paranoia",
       "ts": "2026-12-07T14:08:58.100838+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03386-2": {
+      "title": "Distinct chromatin checkpoints regulate peripheral T cell clonal selection as revealed by single-cell TAI-seq",
+      "ts": "2026-12-07T14:32:26.735571+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03294-5": {
+      "title": "Deep learning charts the excitation–inhibition balance of the brain throughout the lifespan",
+      "ts": "2026-12-07T14:32:26.735571+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03313-5": {
+      "title": "Nucleic acid sequence design and protein–DNA specificity prediction with NA-MPNN",
+      "ts": "2026-12-07T14:32:26.735571+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s43588-026-01095-6": {
+      "title": "CVgen-multi: an adaptive multidimensional framework for exploring diverse biomolecular conformational transitions",
+      "ts": "2026-12-07T14:32:26.735571+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03340-2": {
+      "title": "De novo design of RNA and nucleoprotein complexes",
+      "ts": "2026-12-07T14:32:26.735571+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43146246/": {
+      "title": "Integrated Multi-Omics and Experimental Approaches Identify TCN1 and ITM2A as Candidate Biomarkers for Sepsis.",
+      "ts": "2026-12-07T14:32:26.735571+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.07781v1": {
+      "title": "Electron Density as an Inductive Bias for Molecular Representation Learning",
+      "ts": "2026-12-07T14:32:26.735571+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03418-x": {
+      "title": "AI agents for biology",
+      "ts": "2026-12-07T14:32:26.735571+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03412-3": {
+      "title": "ToolUniverse: an open platform for democratizing AI scientists",
+      "ts": "2026-12-07T14:32:26.735571+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.07752v1": {
+      "title": "EasyNanoDuo: gradient consensus for dual-objective protein design",
+      "ts": "2026-12-07T14:32:26.735571+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.1957480": {
+      "title": "Machine learning-assisted identification of single-nucleotide polymorphisms for source attribution of Salmonella enterica in the United States",
+      "ts": "2026-12-07T14:32:26.735571+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.06.771626v1": {
+      "title": "Enhancer synteny confers phenotypic robustness during mammalian development",
+      "ts": "2026-12-07T14:32:26.735571+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.07874v1": {
+      "title": "General-purpose language models predict variant effects across molecular systems",
+      "ts": "2026-12-07T14:32:26.735571+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.1998636": {
+      "title": "FusionAR-KB: a multi-layered knowledgebase for transcript-specific architecture and clinical interpretation of gene fusions in cancer",
+      "ts": "2026-12-07T14:32:26.735571+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.07960v1": {
+      "title": "Shoal: Hundreds of docked ligands per second on a single GPU",
+      "ts": "2026-12-07T14:32:26.735571+00:00",
       "status": "skipped"
     }
   }
