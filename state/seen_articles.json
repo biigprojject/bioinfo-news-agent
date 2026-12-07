@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-07",
-  "daily_post_count": 13,
+  "daily_post_count": 15,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -1835,6 +1835,41 @@
     "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music": {
       "title": "YouTube is demonetizing AI music",
       "ts": "2026-12-06T23:32:44.280337+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43065296/": {
+      "title": "Associations of Sleep Patterns With Semen Quality in Sperm Donors: Insights From Untargeted Metabolomics.",
+      "ts": "2026-12-07T14:08:58.100838+00:00",
+      "status": "sent"
+    },
+    "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point": {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "ts": "2026-12-07T14:08:58.100838+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03324-2": {
+      "title": "How to cope with teasing for being too nerdy",
+      "ts": "2026-12-07T14:08:58.100838+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-03967-3": {
+      "title": "Five joys and four frustrations of a life in science",
+      "ts": "2026-12-07T14:08:58.100838+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-03963-7": {
+      "title": "How secret work by female programmers laid the foundations for computing",
+      "ts": "2026-12-07T14:08:58.100838+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-03764-y": {
+      "title": "I moved from San Francisco to Southeast Asia to pivot towards HIV research",
+      "ts": "2026-12-07T14:08:58.100838+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia": {
+      "title": "Welcome to the age of AI paranoia",
+      "ts": "2026-12-07T14:08:58.100838+00:00",
       "status": "skipped"
     }
   }
