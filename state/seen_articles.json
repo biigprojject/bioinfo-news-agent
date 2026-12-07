@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-07",
-  "daily_post_count": 25,
+  "daily_post_count": 30,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -2020,6 +2020,81 @@
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeDd4bnNvS2VlTGpUVkctZmUxcUU3ZmpYdFMzb1ozVVowVFhrUmswbGhNS2J1SllTbXhETlZMQTliMTR5SW03THJReTNBM29vZnI2X1NiUXBoVm5GRXN5SFVjMDZNOEp2TXYyUFFnY1VFNE1jMm5LdlZUZlJWN0JpbThLTlVKQU1md01qWGMtWk9GY2dEN3BILW9fQTBHcTFwX1ZwaGFaVFNxMHdwS25vZEJjalVqcWxna3hTa19YZk9KelU3RnM2eE41RVlXX2MwYzh3VVd5R04wQQ?oc=5": {
       "title": "Kite Advances Scalable Bioinformatics for Cell Therapy Research in Collaboration with AWS HealthOmics",
       "ts": "2026-12-07T14:46:47.237608+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03365-7": {
+      "title": "Directed evolution of an m 6 A eraser for site-selective epitranscriptome editing",
+      "ts": "2026-12-07T14:57:14.446275+00:00",
+      "status": "sent"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.1966114": {
+      "title": "Truecell reproduces R Seurat’s single-cell analysis outputs natively in the Python ecosystem",
+      "ts": "2026-12-07T14:57:14.446275+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.07616v1": {
+      "title": "HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier",
+      "ts": "2026-12-07T14:57:14.446275+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.07896v1": {
+      "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+      "ts": "2026-12-07T14:57:14.446275+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.07777v1": {
+      "title": "RNAcoder: Tokenizing RNA Structure with Local All-Atom Autoencoders",
+      "ts": "2026-12-07T14:57:14.446275+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41588-026-02840-3": {
+      "title": "Rare variant analyses identify coronary artery disease susceptibility genes and suggest HEATR5A and IFIH1 as therapeutic targets",
+      "ts": "2026-12-07T14:57:14.446275+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.07688v1": {
+      "title": "A landscape-level pangenomic framework reveals both adaptation and vulnerability in a secretive bird",
+      "ts": "2026-12-07T14:57:14.446275+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.07920v1": {
+      "title": "Decorrelated inputs let uncoupled STDP neurons divide a hidden spike pattern",
+      "ts": "2026-12-07T14:57:14.446275+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.07882v1": {
+      "title": "BanglaMedKG: An Integrated Knowledge Graph of Bangladeshi Medicinal Plants for Biomedical Knowledge Exploration",
+      "ts": "2026-12-07T14:57:14.446275+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.07703v1": {
+      "title": "Scale-Resolved Diagnostics Reveal the Operational Boundaries of Plant Genomic Language Models",
+      "ts": "2026-12-07T14:57:14.446275+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.5281/zenodo.18482595": {
+      "title": "Bioinformatics pipeline for: \"Effects of resource patch quality and connectivity on fungal colonization and metacommunity dynamics\"",
+      "ts": "2026-12-07T14:57:14.446275+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmQ0VDdTUFlqcFB6VUF4Q3pwN3NNSVlwa1MwdTk0cE1LZGxDaEcwdnZhTWtoVjl3NlU1VTRSMGlYblc5U3M2aW03QkozSUpGd1Fha21sdzJRZFN4eFRiYklLZlc4NVE1RzBVbEgtbTZncTRaS0RYdUl0YUlwUEVEX0xoZndxVTBVRGh5RGRtcmFOd1VVRjIzNm5B?oc=5": {
+      "title": "New Python Tool Reproduces Seurat’s Single-Cell Results Almost Exactly",
+      "ts": "2026-12-07T14:57:14.446275+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s42256-026-01367-w": {
+      "title": "Enhancing non-local interaction modelling for ab initio biomolecular calculations and simulations with ViSNet-PIMA",
+      "ts": "2026-12-07T14:57:14.446275+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s42256-026-01347-0": {
+      "title": "Simple three-dimensional pose features support human and machine social scene understanding",
+      "ts": "2026-12-07T14:57:14.446275+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-03901-7": {
+      "title": "Versatile antibody defangs two types of snake-venom toxins",
+      "ts": "2026-12-07T14:57:14.446275+00:00",
       "status": "skipped"
     }
   }
