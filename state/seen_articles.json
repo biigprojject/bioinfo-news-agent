@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-07",
-  "daily_post_count": 30,
+  "daily_post_count": 35,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -2095,6 +2095,81 @@
     "https://www.nature.com/articles/d41586-026-03901-7": {
       "title": "Versatile antibody defangs two types of snake-venom toxins",
       "ts": "2026-12-07T14:57:14.446275+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qUGozS3c4YTNBMHkxaGNzbkJESlZ6Tk0yZy1wMlhEalRnMktYZGdUQ1VNQXpvVGdDWmtzeHNRUkQ3c2ZmTmZ5d3c5WTIzUkxDMzBSOTNPbUlGZktpSU9JLU5UUF9IZUVNOUVxc1A0dks0R0J3QlcxMkFKTTNLOWM?oc=5": {
+      "title": "AI in Bioinformatics Market Size, Share | Industry Report [2034]",
+      "ts": "2026-12-07T15:09:51.831064+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UeUo1bzBLajNGSmQtUThBNWRPVmw0TWVsWW1vYktQWHlId2dCTTdJYXcwQVJldkJoNGpSdVg3VFNIeTVmQ0FvTWZjUlcwNk5hYnFzN09xdGJWTGNEeHZlbFJGYWJONUUtWlJaVGRR?oc=5": {
+      "title": "Bioinformatics Market Size & Share Analysis, Growth Report, 2035",
+      "ts": "2026-12-07T15:09:51.831064+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYTBiZ1ZqWkk4dFU1empyY1hIQURnTC1OQTVzaTFIRXZBN2c5N2NjMU5uZC1CenVLYlptN3RBdkc4YURuX05WTGowX0tRVzRnX1dxalFpbHR4UFJaUndZb2NzUFpwblBDbE44c1dMS3NEcy1VaTVvNHlBalc4NEYwR2ZhQWtyMHBYUmxVUHZYemRkTndPekdRTWxTVk9Cazg0RE5rTlEtUDluVUJCUXM1SkllellXSnVRd0ZkMmNyblNsWnhMOGR3Zm9iZEMya25UdXZrdGo3VmVuUQ?oc=5": {
+      "title": "Bioinformatics Market Report Details Key Segments, Regional Developments, and Leading Competitors",
+      "ts": "2026-12-07T15:09:51.831064+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE43QU4xVk5fTmdPVFJIUEVYUTR1VUZpeHgyWmtrT3VwWWo5eHZvVjhON1BLRFlZckE3UC00WDRHakFUaWFSUVVqbWgxeV91RDJydEZPLVp3LUFPNnVENTItbXlCSkZRdWZYUHRUREZyTHFtNl91?oc=5": {
+      "title": "Bioinformatics Market",
+      "ts": "2026-12-07T15:09:51.831064+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPU3QtempNUE93Z3ZNSGhRZ19FV0hYZUdUX2hhSkhQaXN5VWd3aGNBWVB4SG5NOU5KSzA0OFc5dDZPR1ktd2MzdmFGdkNYRGNSbjVhbHJua0Rob0VUZFhlMmV5ekdKRFZhM2tjbGRLN1dUdmFY?oc=5": {
+      "title": "The Future of Bioinformatics: Market Innovations, Growth, and Trends",
+      "ts": "2026-12-07T15:09:51.831064+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdHg3a3pwMkhHZ2JWcU5Gem9sd0xKS1R2U1hXOWRnalpvWmNFZUQ4emlsOUM5YnV5TFJoWkV2WFBiRVhNZURkeFFSYURrVkt6Rno1LUxsY3I3cDhwVWp3V3Fwdjd0VmJ2bFJsc3daTHFJSk5SczZ5RzZnUnFla09RMkFFY0x4RC1DOGtleURuaHlraW5oOWNqd3FwODl5akZLd1BhcENEd0E3Z2RaMjE2b1M3ZkxzTTE2OHdYaWR5Y2otRGdDQ2xHdDdJeEpRelRpYVN3SThCNGVfUW9FR051c1hjLS05OGRGZ0hOanBPVTZiOXVSWEpoU3o5amtrMFdDQks4?oc=5": {
+      "title": "Biotechnology Market Accelerates Toward USD 6.34 Trillion by 2035 as AI, Gene Editing, and Advanced Biologics Reshape Global Healthcare",
+      "ts": "2026-12-07T15:09:51.831064+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcTVaYkgwUGdiSzRHblhkNWxjX3kzZGFOS3BiT29qbTRPNkZuQmZvUlJOS3RYUk1mMmhRRzRaVzhhdDNlU01HWGJPSUUxYTl3Ny1YOWh4YzJfNVlqT3VvZGNhckRnR25JUkZ6S1g0OW1hblVZamYxazAyb0JjNXJWN24xamNnOUk4c2JSZEthSjdJV2M?oc=5": {
+      "title": "AI in Genomics Market Size, Share & Growth Research Report 2034",
+      "ts": "2026-12-07T15:09:51.831064+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEMmwxQ3lWNWNtUEs3RnJMWEI2TS14RXNMeDJxczZrV1RSdExEbGR5STdoUE9GN3pDanJPLUk1ejRBbzFXb3VyV2JKa3dkYXhuYTgxWERQdVd5ZGhpdGRWLV9RTTdvTVMtUlMyY0I3MHFDU3hIV1E?oc=5": {
+      "title": "Proteomics Market worth $67.55 billion by 2031",
+      "ts": "2026-12-07T15:09:51.831064+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XdzhzSmRBNnplbzdTTXo4Z3pkTzFma0h6LU9oRDk1bElreU5XTlhqbGh0SWx2UmpzeHAtSmRmRWNueElGY3NwUmFvdkJDRi1JR3RUclZnVmxrVjhfb3R3ZFVvaHdsWVdVbk1XYjlwOTE1YzFVSFJOdUhXaw?oc=5": {
+      "title": "European Bioinformatics Number of Employees 2026 | Employee Count & Headcount Data",
+      "ts": "2026-12-07T15:09:51.831064+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1LUlTaEI2UlRubThBOWoxN3FfS1Y2eWJUclZqWmtTN0daVU9vNjl1Z19Td0NiSk94Z19ESmJteEhFUXBaY3BfcW1saDJGODhja2k1YjhhaW1zMzNDaFY0N3BnYVY?oc=5": {
+      "title": "Single-Cell Omics Market Forecast to Expand at a CAGR of 16.2% Through 2034",
+      "ts": "2026-12-07T15:09:51.831064+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjBsVnFsM2ZwVjR2MWxSd1hDaVFMUTY4ZWZheXFNS2FUWjBJbV83X0gyWldhUFMxTExjT244QS1ITGdaYTZuYzROaGxyT0Q0RFhDR2hWTlU1WlBObVdfNFVtQzNKYUU3MFNUblNQamZPVlM2aGx6eVpvcE5VQzEtb2tWSHA1TGpHdDEwRllEV2daMXY4?oc=5": {
+      "title": "Drug Discovery Platforms Market Size, Growth Report, 2026-2033",
+      "ts": "2026-12-07T15:09:51.831064+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOW0yUDRKbTVSc0xqY0w1X3NCZDBDX3dPekNUR1ByTFJLdFdLQnNodGMtNVAyT2FiN0gzYVE5aXBjaDl1cGRxZkRzaGM1cG5VNS1JMWh3dlREaGtzYVVoWG8ybW1yVnRVNFAzeEVlVTVjd0NIaE50MnlZTm1oSlhxb2p3?oc=5": {
+      "title": "Genomic Data Platforms Market Size, Share | Industry [2034]",
+      "ts": "2026-12-07T15:09:51.831064+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sMzB3TU5EQ1AwWGRqTmFuN3F1Q3VfUzFVMTVsTXFaM2ZrRVBmWmlWV2tRak1wS2FzX3V4THYyclMxYW1DcDlBeVI3Tm5FdThRbmJ1Z2hVdG9BTkJlZlhSZTRybGhLajltS1FYWUFR?oc=5": {
+      "title": "Multiomic Market Size, Share, Trends 2036",
+      "ts": "2026-12-07T15:09:51.831064+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdjRNZ3BwdXlhNDgwNEctMFJJNnZGQ0ZiZGFKUTg1MG9wUm5randFdTN6SG9LR2V4aUtjdjRna1hUc3FjejF1dGx5OXI0M1VMODNmcTFZbXBTeHZrVUh1NlVndkFnc2J6MHB0dHRHNzhUN2VyN1pCWjBfbGpEcDRTMUdPMjY?oc=5": {
+      "title": "Clinical Next-Generation Sequencing (NGS) Data Analysis Market",
+      "ts": "2026-12-07T15:09:51.831064+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQnVwMzV1MFdta0EtamVvMnh3eHVBZE5NUzhldzUwRnU0SEFodllrZVdFN1QzZGhKUUw3RnFnbjBocnRma2VrdklqSmlQXzdZdjNRRW9iQTB6YUdXR3F5WEZoTTh4Slc1ZWxrcDY2azZ5bmpmZ1N4NktwZ2xkem9RZnhqMlc2cXIwOWRWbHNlOFRBOU5xR2d5WkU4bw?oc=5": {
+      "title": "Veterinary Precision Medicine Market Size Report, 2026-2033",
+      "ts": "2026-12-07T15:09:51.831064+00:00",
       "status": "skipped"
     }
   }
