@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-07",
-  "daily_post_count": 35,
+  "daily_post_count": 37,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -2170,6 +2170,81 @@
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQnVwMzV1MFdta0EtamVvMnh3eHVBZE5NUzhldzUwRnU0SEFodllrZVdFN1QzZGhKUUw3RnFnbjBocnRma2VrdklqSmlQXzdZdjNRRW9iQTB6YUdXR3F5WEZoTTh4Slc1ZWxrcDY2azZ5bmpmZ1N4NktwZ2xkem9RZnhqMlc2cXIwOWRWbHNlOFRBOU5xR2d5WkU4bw?oc=5": {
       "title": "Veterinary Precision Medicine Market Size Report, 2026-2033",
       "ts": "2026-12-07T15:09:51.831064+00:00",
+      "status": "skipped"
+    },
+    "https://www.genengnews.com/topics/infectious-diseases/iguana-protein-found-to-suppress-mosquito-borne-viruses-including-dengue-west-nile": {
+      "title": "Iguana Protein Found to Suppress Mosquito-Borne Viruses Including Dengue, West Nile",
+      "ts": "2026-12-07T17:26:50.185579+00:00",
+      "status": "sent"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261201200732.htm": {
+      "title": "A natural antibiotic disarms a deadly fungus without killing it",
+      "ts": "2026-12-07T17:26:50.185579+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/abbvie-to-collaborate-with-halozyme-on-immunology-roche-gets-lupus-go-ahead": {
+      "title": "AbbVie to collaborate with Halozyme on immunology; Roche gets lupus go-ahead",
+      "ts": "2026-12-07T17:26:50.185579+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/denali-to-seek-accelerated-approval-for-rare-disease-drug-after-phase-1-2-win": {
+      "title": "Denali to seek accelerated approval for rare disease drug after Phase 1/2 win",
+      "ts": "2026-12-07T17:26:50.185579+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/abbvie-genmab-seek-fresh-review-of-epkinly-lymphoma-data-delaying-fda-filing": {
+      "title": "AbbVie, Genmab seek fresh review of Epkinly lymphoma data, delaying FDA filing",
+      "ts": "2026-12-07T17:26:50.185579+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/lilly-builds-case-for-obesity-drug-retatrutide-with-head-to-head-win-against-zepbound": {
+      "title": "Lilly builds case for obesity drug retatrutide with head-to-head win against Zepbound",
+      "ts": "2026-12-07T17:26:50.185579+00:00",
+      "status": "skipped"
+    },
+    "https://www.labiotech.eu/best-biotech/crispr-companies": {
+      "title": "CRISPR technology’s next wave: Ten companies to watch in 2027",
+      "ts": "2026-12-07T17:26:50.185579+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FeFVWZGtkeWdfNnd1Q29xWGFrd2plX0x4ZmU5cHRvMGtKMV9DbFpjQ2xkOHlrenBGYkNJRFlWZUFsSFpuV003T2lNN01wNDVZakpfT0pVeGxUMnl1U0dwM0tvUnVUU1E4aFRJXzA4TExReWhRVXc?oc=5": {
+      "title": "NEC, QuEra Tie Up on Quantum-AI Drug Discovery and Materials Development; MOU Signed but Commercialization Timeline Undisclosed",
+      "ts": "2026-12-07T17:26:50.185579+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head": {
+      "title": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head",
+      "ts": "2026-12-07T17:26:50.185579+00:00",
+      "status": "skipped"
+    },
+    "https://www.genengnews.com/topics/cancer/hv1-sting-axis-identified-as-potential-therapeutic-target-in-glioblastoma": {
+      "title": "Hv1-STING Axis Identified as Potential Therapeutic Target in Glioblastoma",
+      "ts": "2026-12-07T17:26:50.185579+00:00",
+      "status": "skipped"
+    },
+    "https://www.genengnews.com/topics/translational-medicine/stockwatch-after-strong-phase-iii-results-analysts-predict-billions-in-sales-for-argenxs-empasiprubart": {
+      "title": "StockWatch: After Strong Phase III Results, Analysts Predict Billions in Sales for Argenx’s Empasiprubart",
+      "ts": "2026-12-07T17:26:50.185579+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWGtGMHd0dEFnU2Z6NU03NWl0THBES05ULUlZYVNMVm8zZFhIbV9WUDNwRXpVenh0Z1JHN0tXSG9TTEMtVWJJdGhHN0JJTG5UZU14NEF3YnNuWi1XMGtkS0pKV0djYlBVZ0M4OURmR3IyTVlWNFctelAwcE9XWlVWTmVxUktVSFR1WU05SUFwNnRFYUhZRkFOTi1yZVhhRV9GLW9QYkMzVHMtaUV0RGN3V2daMFlTYW5pUHFKSGhB?oc=5": {
+      "title": "NCI debuts repository of over 2,000 patient-derived tumor models in ‘step up’ for oncology research",
+      "ts": "2026-12-07T17:26:50.185579+00:00",
+      "status": "skipped"
+    },
+    "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207": {
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "ts": "2026-12-07T17:26:50.185579+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s42256-026-01354-1": {
+      "title": "What makes a good research-oriented large language model?",
+      "ts": "2026-12-07T17:26:50.185579+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-03960-w": {
+      "title": "Beyond big pharma: these innovative routes can transform drug development",
+      "ts": "2026-12-07T17:26:50.185579+00:00",
       "status": "skipped"
     }
   }
