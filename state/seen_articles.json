@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-07",
-  "daily_post_count": 37,
+  "daily_date": "2026-12-08",
+  "daily_post_count": 4,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -2245,6 +2245,81 @@
     "https://www.nature.com/articles/d41586-026-03960-w": {
       "title": "Beyond big pharma: these innovative routes can transform drug development",
       "ts": "2026-12-07T17:26:50.185579+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02870-x": {
+      "title": "Inducing CAG contractions using a slipped-DNA binding small molecule is disease modifying in a mouse model of Huntington’s disease",
+      "ts": "2026-12-08T05:46:41.535555+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770824v1": {
+      "title": "LANTERN: turning shelved archives into AI-ready evidence",
+      "ts": "2026-12-08T05:46:41.535555+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.02.770332v1": {
+      "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
+      "ts": "2026-12-08T05:46:41.535555+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.07.771880v1": {
+      "title": "ILRLSVDA: A semi-supervised learning method for virus-drug association prediction",
+      "ts": "2026-12-08T05:46:41.535555+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43146817/": {
+      "title": "scSAGA: Single-cell Sampled Gromov Wasserstein Alignment for Scalable and Memory-efficient Integration of Multi-modal Single Cell Data.",
+      "ts": "2026-12-08T05:46:41.535555+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.05.770534v1": {
+      "title": "Joint single-cell profiling of DNA methylation, chromatin accessibility, and 3D genome architecture reveals pervasive and context-dependent epigenetic concordance across long-range contacts",
+      "ts": "2026-12-08T05:46:41.535555+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.770559v1": {
+      "title": "EpiFold predicts chromatin organization across genomic scales and biological settings",
+      "ts": "2026-12-08T05:46:41.535555+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-79840-8": {
+      "title": "Single-cell atlas reveals reactivation of chronic toxoplasmosis proceeds through a sequential developmental cascade",
+      "ts": "2026-12-08T05:46:41.535555+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.770215v1": {
+      "title": "From Property Control to Family-Targeted Domain Recovery in Language-Model Protein Generation",
+      "ts": "2026-12-08T05:46:41.535555+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.06.771465v1": {
+      "title": "Proteome-Scale Protein Interaction Prediction by Vector Retrieval and Confounder-Aware Evaluation",
+      "ts": "2026-12-08T05:46:41.535555+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.06.771789v1": {
+      "title": "A chromosome-scale genome assembly of the blow fly Calliphora nigribarbis and insights into species-specific genome evolution through comparative calliphorid genomics",
+      "ts": "2026-12-08T05:46:41.535555+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02885-4": {
+      "title": "Identifying structural variants across sequencing platforms",
+      "ts": "2026-12-08T05:46:41.535555+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02888-1": {
+      "title": "RNA profiling as a readout of embryonic state",
+      "ts": "2026-12-08T05:46:41.535555+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02886-3": {
+      "title": "A potential mechanism for sex bias in autism spectrum disorder",
+      "ts": "2026-12-08T05:46:41.535555+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02887-2": {
+      "title": "MYC mutagenesis reveals broad noncoding dependencies",
+      "ts": "2026-12-08T05:46:41.535555+00:00",
       "status": "skipped"
     }
   }
