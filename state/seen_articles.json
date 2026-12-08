@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-08",
-  "daily_post_count": 9,
+  "daily_post_count": 14,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -2395,6 +2395,81 @@
     "https://arxiv.org/abs/2612.09229v1": {
       "title": "A shape overlap rule that predicts fly wiring also lets networks learn",
       "ts": "2026-12-08T09:27:01.753885+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43150864/": {
+      "title": "GENCODE 2027: reference gene annotation for human and mouse.",
+      "ts": "2026-12-08T14:54:11.871252+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43149753/": {
+      "title": "Optimizing biophysical large-scale brain circuit models with deep neural networks.",
+      "ts": "2026-12-08T14:54:11.871252+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.768813v1": {
+      "title": "A Genome-Wide Essentiality Map for T Cell Screening Quality Control and Target Prioritisation",
+      "ts": "2026-12-08T14:54:11.871252+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771348v1": {
+      "title": "Spatial origins and clonal evolution of nodal metastasis in primary prostate cancer",
+      "ts": "2026-12-08T14:54:11.871252+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43150870/": {
+      "title": "UniProt: the Universal Protein Knowledgebase in 2027.",
+      "ts": "2026-12-08T14:54:11.871252+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43150555/": {
+      "title": "GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models.",
+      "ts": "2026-12-08T14:54:11.871252+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43150866/": {
+      "title": "miRNATissueAtlas 2027 update: exploring miRNA expression comparability across human, mouse, and macaque.",
+      "ts": "2026-12-08T14:54:11.871252+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43150865/": {
+      "title": "The ModelSEED Biochemistry Database, 2026 update: grading multi-source thermodynamics.",
+      "ts": "2026-12-08T14:54:11.871252+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.11625v1": {
+      "title": "Disentangling the causal roles of cell state and abundance in spatial omics",
+      "ts": "2026-12-08T14:54:11.871252+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771197v1": {
+      "title": "Looped vision transformers retain more of a pathology foundation model per parameter",
+      "ts": "2026-12-08T14:54:11.871252+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771427v1": {
+      "title": "What cross-boundary direction and intra-cluster coherence actually measure in RNA velocity benchmarks",
+      "ts": "2026-12-08T14:54:11.871252+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771179v1": {
+      "title": "Multimodal Learning for Survival Prediction in Lung Adenocarcinoma",
+      "ts": "2026-12-08T14:54:11.871252+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.769856v1": {
+      "title": "csDAM: Cosine similarity-based discriminative analysis of mixtures",
+      "ts": "2026-12-08T14:54:11.871252+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771382v1": {
+      "title": "Fatty Acylizer: Combinatorial modeling deciphers fatty acyl patterns underlying lipid profiles",
+      "ts": "2026-12-08T14:54:11.871252+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771183v1": {
+      "title": "Conservation of regulatory elements in bacterial genomes",
+      "ts": "2026-12-08T14:54:11.871252+00:00",
       "status": "skipped"
     }
   }
