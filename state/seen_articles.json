@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-08",
-  "daily_post_count": 4,
+  "daily_post_count": 9,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -2320,6 +2320,81 @@
     "https://www.nature.com/articles/s41588-026-02887-2": {
       "title": "MYC mutagenesis reveals broad noncoding dependencies",
       "ts": "2026-12-08T05:46:41.535555+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771412v1": {
+      "title": "Accelerating training and inference across AlphaFold3-style models via kernel and pipeline optimization",
+      "ts": "2026-12-08T09:27:01.753885+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771265v1": {
+      "title": "A zero-parameter biophysical model outperforms learned protein structural alignments",
+      "ts": "2026-12-08T09:27:01.753885+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771313v1": {
+      "title": "Expanding protein language models beyond natural sequences improves single sequence structure prediction",
+      "ts": "2026-12-08T09:27:01.753885+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.10718v1": {
+      "title": "HyProt: A Long-Context Hybrid Attention-SSM Protein Language Model and a Matched Comparison with Transformers",
+      "ts": "2026-12-08T09:27:01.753885+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.11317v1": {
+      "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+      "ts": "2026-12-08T09:27:01.753885+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771302v1": {
+      "title": "Measured responses outperform an in-context single-cell foundation model in primary human cells",
+      "ts": "2026-12-08T09:27:01.753885+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771383v1": {
+      "title": "cellink bridges donor genotypes and single-cell profiles for end-to-end single-cell genetics",
+      "ts": "2026-12-08T09:27:01.753885+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771102v1": {
+      "title": "Accessible deep learning models for cellular image analysis",
+      "ts": "2026-12-08T09:27:01.753885+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.07.771841v1": {
+      "title": "Integrating short- and long-read RNA sequencing for isoform reconstruction and splicing analysis with SpliceWeave",
+      "ts": "2026-12-08T09:27:01.753885+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771213v1": {
+      "title": "MIXaTCR: Predicting TCR-Peptide Binding via Mutual Information-Weighted Cross-Attention",
+      "ts": "2026-12-08T09:27:01.753885+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.771293v1": {
+      "title": "Chromosomix integrates exploration and analysis of multi-dimensional chromatin data in the web browser",
+      "ts": "2026-12-08T09:27:01.753885+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771336v1": {
+      "title": "MapPloid: efficient ploidy inference from high-mappability genomic regions",
+      "ts": "2026-12-08T09:27:01.753885+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.03.770569v1": {
+      "title": "FLEXploDIA: Peptidoform Exploration of Spectral Libraries Enables Protein-Focused dia-PASEF Method Design and Validation",
+      "ts": "2026-12-08T09:27:01.753885+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.10634v1": {
+      "title": "NeuroSync-Bench: A Leakage-Aware Benchmark for Simultaneous EEG-fMRI Representation Learning",
+      "ts": "2026-12-08T09:27:01.753885+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.09229v1": {
+      "title": "A shape overlap rule that predicts fly wiring also lets networks learn",
+      "ts": "2026-12-08T09:27:01.753885+00:00",
       "status": "skipped"
     }
   }
