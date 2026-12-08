@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-08",
-  "daily_post_count": 14,
+  "daily_date": "2026-12-09",
+  "daily_post_count": 5,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -2470,6 +2470,81 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.04.771183v1": {
       "title": "Conservation of regulatory elements in bacterial genomes",
       "ts": "2026-12-08T14:54:11.871252+00:00",
+      "status": "skipped"
+    },
+    "https://www.drugdiscoverytrends.com/lillys-retatrutide-beats-zepbound-for-the-obesity-efficacy-crown": {
+      "title": "Lilly’s retatrutide beats Zepbound for the obesity efficacy crown",
+      "ts": "2026-12-08T20:44:53.351565+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41587-026-03367-y": {
+      "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
+      "ts": "2026-12-08T20:44:53.351565+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/epana-launches-with-118m-to-develop-precision-immunology-therapies-with-ai": {
+      "title": "Epana launches with $118M to develop precision immunology therapies with AI",
+      "ts": "2026-12-08T20:44:53.351565+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41588-026-02869-4": {
+      "title": "Plasma cell identity escape is associated with resistance to anti-BCMA T cell-redirecting therapy in multiple myeloma",
+      "ts": "2026-12-08T20:44:53.351565+00:00",
+      "status": "sent"
+    },
+    "https://www.drugdiscoverytrends.com/thermo-fisher-exent-fda-clearance-multiple-myeloma-monitoring": {
+      "title": "Thermo Fisher’s Exent mass spectrometer cleared for disease monitoring",
+      "ts": "2026-12-08T20:44:53.351565+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771499v1": {
+      "title": "Fine-scale 3D genome rewiring and quantitative enhancer dependence in mouse germline development",
+      "ts": "2026-12-08T20:44:53.351565+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43152659/": {
+      "title": "RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations.",
+      "ts": "2026-12-08T20:44:53.351565+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.04.771483v1": {
+      "title": "High-resolution prediction and in silico mutagenesis of 3D genome structure in unseen cell types",
+      "ts": "2026-12-08T20:44:53.351565+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.11642v1": {
+      "title": "Towards Standardizing H&E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA",
+      "ts": "2026-12-08T20:44:53.351565+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5": {
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+      "ts": "2026-12-08T20:44:53.351565+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-03977-1": {
+      "title": "AI’s dangers were exposed in 2026 — but they are not inevitable",
+      "ts": "2026-12-08T20:44:53.351565+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43152663/": {
+      "title": "PhenoEncoder: A Discriminative Embedding to Genomic Data Compression.",
+      "ts": "2026-12-08T20:44:53.351565+00:00",
+      "status": "skipped"
+    },
+    "https://huggingface.co/blog/allenai/specter3": {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "ts": "2026-12-08T20:44:53.351565+00:00",
+      "status": "skipped"
+    },
+    "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics": {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "ts": "2026-12-08T20:44:53.351565+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator": {
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "ts": "2026-12-08T20:44:53.351565+00:00",
       "status": "skipped"
     }
   }
