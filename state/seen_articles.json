@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-09",
-  "daily_post_count": 5,
+  "daily_post_count": 10,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -2545,6 +2545,81 @@
     "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator": {
       "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
       "ts": "2026-12-08T20:44:53.351565+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41587-026-03412-w": {
+      "title": "First plasmid DNA immunotherapy gets FDA nod",
+      "ts": "2026-12-09T19:16:59.851780+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41587-026-03413-9": {
+      "title": "FDA probes tumor links to Zolgensma gene therapy",
+      "ts": "2026-12-09T19:16:59.851780+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03376-4": {
+      "title": "Neural spectral prediction for structure annotation with tandem mass spectrometry",
+      "ts": "2026-12-09T19:16:59.851780+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41587-026-03421-9": {
+      "title": "Quantifying single-cell CRISPR–Cas9 edits at scale",
+      "ts": "2026-12-09T19:16:59.851780+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43158317/": {
+      "title": "EcoXAI: Autonomous Agentic Ecosystem for Explainable Artificial Intelligence and Biomedical Discovery.",
+      "ts": "2026-12-09T19:16:59.851780+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.08.772309v1": {
+      "title": "EnhancerForge: Grammar-constrained, conformal-certified, and CRISPR-deliverable engineering of human cis-regulatory elements",
+      "ts": "2026-12-09T19:16:59.851780+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.07.772095v1": {
+      "title": "Calibre: calibrated inference of context-dependent cis-regulatory element-gene links from single-cell multiome data",
+      "ts": "2026-12-09T19:16:59.851780+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03417-y": {
+      "title": "AdaptFM: an interactive framework for empirical evaluation and fine-tuning of foundation and deep learning models for 3D biological image segmentation",
+      "ts": "2026-12-09T19:16:59.851780+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.07.772116v1": {
+      "title": "Explainable multi-omics integration using SHAPTrack distinguishes metabolite-mediated and metabolite-masked genetic effects on LDL cholesterol",
+      "ts": "2026-12-09T19:16:59.851780+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.07.772078v1": {
+      "title": "PlastBurstAlign: Parallel marker extraction and alignment across thousands of plastid genomes",
+      "ts": "2026-12-09T19:16:59.851780+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM1hKbTUzSTVjblUzTlliSkVWTjhaZGFfbXpqQ0dkRmtadndXWEtBNU9zbFBTVzJ5VTRtUG8zY1JmRHhjTGdZLTJVOUwwUmFkTnhzeF8yUEtxNThzMk5wT2tuS0hPNldvT0VEWktlLU5JMXR1OUpuTWhGVWpUajVYR1ZnWmVTNG1zcUpFQktVQTJPNG1FUmVuc2pKWk5KSXlCZWhxcS1n?oc=5": {
+      "title": "Ryan Hill explains why AlphaFold has not replaced protein experiments",
+      "ts": "2026-12-09T19:16:59.851780+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43158327/": {
+      "title": "FIBRA+: An Analysis-Ready FASTQ Compression Framework Enabling Fine-Grained Random Access and Reconstruction-Free Pattern Matching.",
+      "ts": "2026-12-09T19:16:59.851780+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.13125v1": {
+      "title": "Scaling Genomic Language Modeling with Unified Corpus and Evaluation in Bacteria",
+      "ts": "2026-12-09T19:16:59.851780+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772473v1": {
+      "title": "Beyond Binding: Defining and Benchmarking Site-Level Perturbation Response in miRNA Target-Site Predictors",
+      "ts": "2026-12-09T19:16:59.851780+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.07.771989v1": {
+      "title": "PixiGEMs -- From metagenomic reads to genome scale metabolic models",
+      "ts": "2026-12-09T19:16:59.851780+00:00",
       "status": "skipped"
     }
   }
