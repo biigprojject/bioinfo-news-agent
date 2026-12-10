@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-10",
-  "daily_post_count": 5,
+  "daily_post_count": 10,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -2695,6 +2695,46 @@
     "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210": {
       "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
       "ts": "2026-12-10T08:59:33.763568+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43153607/": {
+      "title": "The Participatory Development of CARA (Consultation Analysis and Response Assistant), an Evidence-Based Assistive AI Prototype for Remote Chronic Care: Qualitative Co-Design Study.",
+      "ts": "2026-12-10T10:42:58.844132+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.15388v1": {
+      "title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
+      "ts": "2026-12-10T10:42:58.844132+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbk9tZFNZWEhrMW9tVUtfck83dDlzclZEMjJsVWdMM2ZuYkZHdl90VWFaeXRRVVhBQnVpY0VzV0xvSWxvbWVGZXlzM0paM05DQVFqM1AzT3ZQTV90bHV2QXJLYzVLOEV0eWRMMjViNXc2UW4zb1J5WFdFYndkMWFiMjJ6SDRXWGprMVZLT1AxRkt6M1ZaN1BSQkZiamJnbnNi?oc=5": {
+      "title": "Pepper Labs advances agentic AI for Malaysia’s public sector",
+      "ts": "2026-12-10T10:42:58.844132+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE56bkdmSDg4ZlAwMlpONl9idDBwNlpkejlLYXVTMmM1Tk92d2wzd09DOENwQjJ2YmUyU0RsekRTVDRJckRFaXAyMFdabVlBNEdnVHlieHhpR1NwMlZTc0hFYlNkckFUNDN2XzdiX0s4RQ?oc=5": {
+      "title": "87% of public bodies using AI - survey",
+      "ts": "2026-12-10T10:42:58.844132+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRkx4RGRHMDZDbzMzSmUzNHdaX2hEdVVRNjZncXZDVUxkNDNrcVhpNkllMnhibkdPZE91eUx6dG5qdG85SGxCVEdsbU5NZFFnRy1nNFVpUUp2QVVPa1pNZ3l0U1Q2YXZ3QTdNUC13anFNUkM0YTRKNWJVRnpMSEg2M3JrSzZZaUYtemJmNVZ1ZzROeGQxMC1GN095Wng2WU1Td3BNLVJRVjR1QUFxdzMxa3h6TTdpUXRSN0dyeFhsMTV5Z3JMTFE5WnE0WXlQZUdOMVRsbzdJS0tFeWFMUjl1M2txZWJWamNjemNydg?oc=5": {
+      "title": "The In Silico Protein Design Market is Projected to Reach $4.86 Billion by 2030 Driven by Robust Industry Expansion",
+      "ts": "2026-12-10T10:42:58.844132+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.15487v1": {
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "ts": "2026-12-10T10:42:58.844132+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.15448v1": {
+      "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+      "ts": "2026-12-10T10:42:58.844132+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.15423v1": {
+      "title": "One-Step Feature Learning in Two-Layer Networks: Polynomial Features",
+      "ts": "2026-12-10T10:42:58.844132+00:00",
       "status": "skipped"
     }
   }
