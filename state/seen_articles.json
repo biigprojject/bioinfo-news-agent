@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-09",
-  "daily_post_count": 10,
+  "daily_date": "2026-12-10",
+  "daily_post_count": 5,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -2620,6 +2620,81 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.07.771989v1": {
       "title": "PixiGEMs -- From metagenomic reads to genome scale metabolic models",
       "ts": "2026-12-09T19:16:59.851780+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/otsuka-ionis-detail-impressive-phase-3-success-in-genetic-form-of-als": {
+      "title": "Otsuka, Ionis detail impressive Phase 3 success in genetic form of ALS",
+      "ts": "2026-12-10T08:59:33.763568+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/sobi-bets-up-to-4-4b-on-chinas-ribo-sirna-partner-to-boehringer-madrigal": {
+      "title": "Sobi bets up to $4.4B on China’s Ribo, siRNA partner to Boehringer, Madrigal",
+      "ts": "2026-12-10T08:59:33.763568+00:00",
+      "status": "sent"
+    },
+    "https://www.genengnews.com/topics/drug-discovery/epana-launches-with-118m-and-a-cell-targeting-approach-to-treating-autoimmune-chronic-inflammatory-diseases": {
+      "title": "Epana Launches with $118M and a Cell-Targeting Approach to Treating Autoimmune, Chronic Inflammatory Diseases",
+      "ts": "2026-12-10T08:59:33.763568+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.771837v1": {
+      "title": "Single-cell prime editing for high-resolution phenotyping of variant effects",
+      "ts": "2026-12-10T08:59:33.763568+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.07.772098v1": {
+      "title": "OpenMS Skills enables agentic AI for mass spectrometry data analysis",
+      "ts": "2026-12-10T08:59:33.763568+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.07.771309v1": {
+      "title": "Partial and modular design of protein binders with PartialCraft",
+      "ts": "2026-12-10T08:59:33.763568+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.08.772420v1": {
+      "title": "UniPerturb: a unified end-to-end pipeline for reproducible analysis of consortium-scale single-cell CRISPR screen datasets",
+      "ts": "2026-12-10T08:59:33.763568+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.07.772006v1": {
+      "title": "SEAMS: Compiling atomic interface chemistry for zero-shot biomolecular reasoning and agent workflows",
+      "ts": "2026-12-10T08:59:33.763568+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbXNoelFRb3VSaVdFZW9oaVhkdWZRSXlUTi1UVXV0dU9VNnVmM293X1lLekx4UHRKYXd4bUNJYVZkTHBmM3ZOcDJycGxHYjFGQzk5c3ZXNFlpMVJoanh5UmhVaV9fU3c0WlhvQjFHbEhTWXZDTURCQjR4eDN3aXAtRW9ObVlnci0tQ0EzTXNJQUEzSy13TkV2a0lzYw?oc=5": {
+      "title": "AI Drug Discovery Race Pits Google Against OpenAI and Anthropic",
+      "ts": "2026-12-10T08:59:33.763568+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015009": {
+      "title": "GCB-MCDRP: Graph contrastive bilinear interactive attention framework for multi-omics cancer drug response prediction",
+      "ts": "2026-12-10T08:59:33.763568+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.06.771727v1": {
+      "title": "Benchmarking DNA sequence models on molecular features underlying enhancer-promoter communication",
+      "ts": "2026-12-10T08:59:33.763568+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014984": {
+      "title": "A biologically-grounded cerebellar spiking network model with realistic synaptic transmission captures complex circuit dynamics",
+      "ts": "2026-12-10T08:59:33.763568+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai": {
+      "title": "State medical board group proposes framework for overseeing clinical AI",
+      "ts": "2026-12-10T08:59:33.763568+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc3hROTVKbkhSVUlweVhWMVBWMXRoT01tb2NaN1FkRm9KT2dXU3hXMTk4RVpITFpJQ0FnT3N5UEVQSS02TkUtcGJSSkkwOUdjaE5LOVZjTmZOVS1RNFozeDhBcDhuck9VQUhQVllKRWRQOEE2enZsR2dXX01ETmc1R1dzY3IzMDlaVWtBX1Uwb09nQWJ1VjdJQzI3aE1HV0gxNjh3V2hlSUxBdm1BbmJOanFFVXo4ZlY0dWdoMUJOMTVHQQ?oc=5": {
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "ts": "2026-12-10T08:59:33.763568+00:00",
+      "status": "skipped"
+    },
+    "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210": {
+      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+      "ts": "2026-12-10T08:59:33.763568+00:00",
       "status": "skipped"
     }
   }
