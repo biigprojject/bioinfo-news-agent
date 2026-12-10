@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-10",
-  "daily_post_count": 10,
+  "daily_date": "2026-12-11",
+  "daily_post_count": 5,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -2735,6 +2735,81 @@
     "https://arxiv.org/abs/2612.15423v1": {
       "title": "One-Step Feature Learning in Two-Layer Networks: Polynomial Features",
       "ts": "2026-12-10T10:42:58.844132+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43165620/": {
+      "title": "Identification of novel NK cell-associated targets in severe asthma using integrated bioinformatics analysis.",
+      "ts": "2026-12-10T23:47:34.602264+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IY0xTLVlBVG9va1pybWxPOXpFeUUxclQ0emx6RUlEd0FXM05XZ054S3dJWFk4MjRvUF9Iemc4TkhhRkFwREdjS2RQaWdmeTFjRlFIeWNhSGIzSElvV0ZB?oc=5": {
+      "title": "Contributions of biodiversity genomics and bioinformatics to Africa’s One Health plans",
+      "ts": "2026-12-10T23:47:34.602264+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lNVd1amVDa3JjSmh1VDVIMXhEazFmUDhieVBXTjdpVURaZTM5WDlGM2U3cXNCZkxEalR0am8tM1ZLVnVyNzZuWU9Tb3FWclNtRkRLT3ZIQk5IS3BiV1NN?oc=5": {
+      "title": "Leveraging a hybrid cross-disciplinary training model to accelerate global bioinformatics capacity",
+      "ts": "2026-12-10T23:47:34.602264+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHNuY1dkWnRZZUtYU3NRMTJpVmJBd1FNOHE5ODk1djhiY1lZdE1Qb1lWcnBwa2VKNlpHVHcwcmNXZ0lKdGt0Mm41V1EtdUJIcEV3ZnN3S3JlV1JtUVdQZEwyakFXcDBBN3lFUGhNM19DaVQzczhlMk5mTHljcy1UOTJ4VVBUZGtQWjQ3WF81N054ME5QTG95QW9GSnpib25aVnhsRzN3MVVyV1hZN2JiSQ?oc=5": {
+      "title": "Building a Reproducible NGS Bioinformatics Pipeline",
+      "ts": "2026-12-10T23:47:34.602264+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN2Y2QVZlY0dhN2pDeVBQVlV0WTBUTFI1VDZpS2d0aHRia25LWmhLRjdaNE9INDJtT05GZDFGX085MW9aNldVQjF4TXJqczlsTlo3akkyM1VYY2c4VExlTndGLVFFd2pIUVU4ZVN1MzByQldCeFJyWU5YdkUwS2RTU0JCQXhZcFFHQl8yaHJuODZ3OW9SVHFBelpPVzdZUnlTZDVnZVByMDlnZjhnUVVMc0Zpb29UZUlZY1UxVUg1bDJlNHAtd2UwctIByAFBVV95cUxQN2Y2QVZlY0dhN2pDeVBQVlV0WTBUTFI1VDZpS2d0aHRia25LWmhLRjdaNE9INDJtT05GZDFGX085MW9aNldVQjF4TXJqczlsTlo3akkyM1VYY2c4VExlTndGLVFFd2pIUVU4ZVN1MzByQldCeFJyWU5YdkUwS2RTU0JCQXhZcFFHQl8yaHJuODZ3OW9SVHFBelpPVzdZUnlTZDVnZVByMDlnZjhnUVVMc0Zpb29UZUlZY1UxVUg1bDJlNHAtd2Uwcg?oc=5": {
+      "title": "UNC Charlotte Bioinformatics and Genomics Expert Shares Insights on the Cyclosporiasis Outbreak | Newswise",
+      "ts": "2026-12-10T23:47:34.602264+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVBSX1RuR01ubjFSWl9WRDJFSWJoWEViN0NHTG1pTmM2TGZRMm9YZXg4WU5PRnJRZ195a2lCWm1HendPcXJ6Y2g2VDY4M09LX05kNVd2d042R2dXY1ZPc09xRURGSVZFSi1zNzk2aURiQld1aF9ERW04U0thU1pVc2xRTklNU1ZkMVE?oc=5": {
+      "title": "Benchtop Meets Bioinformatics: Why NC State’s Peng is a Sought-After Scientific Partner",
+      "ts": "2026-12-10T23:47:34.602264+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxORUs4VC1RVWZyWUhFWTBVQ0p3QUpWaG1VOXpPWTBoSHhwVmxIREowN1JwUkFFYlFtWVJheUJzUjdOcHliRG9CU0tiM245YTJNMEhHejJ3czNXLWllM2ZMLVlIZ2xROGxaWDVVUU5QYmVKbWVmX25La3d3UHpGTlhuaFhBMkNQQVpPazFDTkRubXZZWFNfOEZV?oc=5": {
+      "title": "Editorial: Benchmarks and good practices in bioinformatics",
+      "ts": "2026-12-10T23:47:34.602264+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd1cyUTVwWEhlZnRMaF9LZG1zLVlHcE45Z3RNT3JQckxPM0J4U1ZlZm13V0xxbE5SS2xubjd5YXU5cXFKbzQxTmF4SUNBajZYcFk0WkZtNmpacE9Xb3Q1SkdIWHc0QTBOR1BxcF9TdWxNUGc1RUMyV2pqajVwTENLLUNZTTVzMjVEUXcyenNvRy0ySWZ3dUhB?oc=5": {
+      "title": "Editorial: Women in bioinformatics 2025",
+      "ts": "2026-12-10T23:47:34.602264+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdG9Wci12bVdiOGZuZTEtZF9BN3MyQU1UaC1mUGdXcWc3TmMyZHdRLWtDUDZ6S1lhT2QwdWpiTFR2cWFkWGNlVjVPNXdSR21XSDVmYnd5YmJ0TnpmV3hJczJyNmc4UHktc2Exd1QwaVVCem1XT0hPMkhvekU1aU0xSmlPb0ItcmJJQzJQRWpIbXRWdEhxNlA3eDZIMzNMQzFwYW9LUlVaU3FfaEJtakhlT1RCYlJUdk9p?oc=5": {
+      "title": "New Haven High School Students Complete Summer Bioinformatics Program at Yale",
+      "ts": "2026-12-10T23:47:34.602264+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOEJoM1dQVElMQUpkNWdCSEFOZXotTURReXNUUXRtcUg1VFd1amItVXB5UUhMcm1ncXJfYy1pcUdVX0pGcHluOWxaRlh4ek1mbHV5MHNJSWlUVFZ2V0ZkM3dadFVkckZvMzNpYXVBUGxEVWsydUtKRWtqdUtBb3d2Q0g2QXladlNJMVlnVDYzZnp5bXpBeU5V?oc=5": {
+      "title": "How Curiosity Ignited a Career Pivot into Bioinformatics",
+      "ts": "2026-12-10T23:47:34.602264+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QbDVIUnR5V2I3dmU5RXdQdklUQlF4LUYyLTU4WHg3VzdfeHFLdnNMbzdRaUVULXluMFF5MXpvaVBtV09DbHY3TUlhWmVubnNCRWJaNTFqSWJoeVdfb3BLVUFwemFrMFR2Z1p5ckhEN1E1MkozV1kxU1VMX2VxMkU?oc=5": {
+      "title": "From RIT Bioinformatics to Research at Yale University",
+      "ts": "2026-12-10T23:47:34.602264+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcTNaZm8wUUdRZTFnQk1keWpxNDN0LUVjcW1rN215cU1wQlVjLWV5ckRCWkE4ckdCUXVJNEdNa1NwNlVhZHNBaFlSWDZGNzF3QzQ1WVNWT0dSN3diTHpEa2FKdmlmcU5Sa2hTYW9BendXN3pMemMyRXkzU1d6a3VQS0JjX3lyLWMzRDdSZERqZXptLUNUcFVaZjZkNG1wRXpBY1ZCT2dzLXZmWW8yNkZaU2VQRzhDZ3BlTnlF?oc=5": {
+      "title": "Brun named director of Texas A&M AgriLife Genomics and Bioinformatics Service",
+      "ts": "2026-12-10T23:47:34.602264+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeEszUTM0aHRSdWFBdDk0S2FaS0cwWFlwYTJnVEZxLW0tY1hsd3cyeGZWUlI4RndjbW9fZXlFTGFxZjJ6ek1fdktHU0VubGZDeW5iRHJJQ0JDZjhJaXA2bE9DaTd0UEZDMWVMLTFMWW90cURBcVl6SlVjbXMxN2ZTOW9DY0hLR3gwTXBxcVVYNzZtaFRNOXVoTVlHOFdDZG9D?oc=5": {
+      "title": "Free bioinformatics resources for students and researchers",
+      "ts": "2026-12-10T23:47:34.602264+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTEhDeHhxV1dwSzhYYUVLU3otdy0wdEJjMzZBTEctMDdTSDNjbjk3dFdPSmFwRTNaWlEzSjNoYTNwREc1T3pZaGZCT0g3MmRFTEh6bHlVbTFsYy1oTXhyNkN2T3lMQjY2Vk1ZeE5kWHVtQVE1aW9pQ3A3Z25FQjVJVko1VGg4MVlQT3JrQkl0NnAtYmY2ZWZZWWhwS1VoeGF2RnFwSEZfOXhISmtwcDEwci1jMVZSRU5hYWJpYnJGeFZYbXp5QTdiSE53MnNUQ0pSbUE?oc=5": {
+      "title": "Students from Dr. Wheeler's Lab present at the Great Plains Bioinformatics Conference",
+      "ts": "2026-12-10T23:47:34.602264+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11VjBmcm1iR09Dci02dHhNVzFwZzZ3Ny13dXR4dlNKRG1TbUtETGFUTVNmU2RrVEFreTliakUwN3ZvNUkxZFpXUUhlbnpxZUNuYlpEN09KSGl1Umpz?oc=5": {
+      "title": "What Is Bioinformatics? Funding & Careers",
+      "ts": "2026-12-10T23:47:34.602264+00:00",
       "status": "skipped"
     }
   }
