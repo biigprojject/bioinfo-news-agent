@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-12",
-  "daily_post_count": 5,
+  "daily_post_count": 10,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -2960,6 +2960,81 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.09.772746v1": {
       "title": "PhosphoLink: a benchmarked AI-agent framework for evidence-traceable curation of kinase-substrate and phosphatase-substrate relationships",
       "ts": "2026-12-11T20:31:06.872053+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWlA2M041ckZqUHhONk4yS0JHODlNUWpxTExlMGtaZWVUclBiQ1habmM5U0ZHV2FLT2gzaHFXQW5YWGxKU3Q0VFgyUTVWSzJBMlFublgtNmxYVGZoS1JnZ3p3cUVfemRJV0RoSlRMOUlRX0I5eldJa2s5UmJITnV1ZnlRc21rZw?oc=5": {
+      "title": "Newsom sets out new AI safety measures in final days of office",
+      "ts": "2026-12-11T20:33:08.486215+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa1JNcWROQ0hMTkxxek5tV0dqMkNTaDdhLWRPMXlHblJtbUJXcUhTeEE2b3ZEam9EWkpfRjBpTmVMSFhRWGE3U1NVTTM0U0c0ZnF0RnlTRHo5QmR4cTRPQU96VE53eWRacXhNZENfYXNNbUhiTjZiTU0zM3AxOHNOWnRwMGpkcFdqUFBQS0FfQkE2RjY3Zy1SMmJXejBVdndEUk9aNGR4cnREMEJ1aFFaNUtB?oc=5": {
+      "title": "News: CARBON Newsletter (11 December 2026) - Your Latest News About CRISPR in AgroBio",
+      "ts": "2026-12-11T20:33:08.486215+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMlRlR1RycnZoamhOWUZiOUZpbTR2aVRBT01uWjEyc1V2cGVQMDh2X0QtWGVGbU9pYmRQQnlibkdFTUpMSERSSTI3S0VaNzJmX0t5M1VMdUtZd2RjS3pYMUNlaHJGS0NzMmdzRkd3OVAzcDl1V2RQUENEeVZYX2tjNnJHMmpndTZlRDdfZnZPcHdKZFhnclE?oc=5": {
+      "title": "Trump administration turns to AI to screen civil rights complaints",
+      "ts": "2026-12-11T20:33:08.486215+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHJsd2NOWktVc2RSZ0VpM3B2UTdFbGRuUlpfaS1aTTd1YUxBMjhQd1ltSGprWUpoY3VONExCYW85ZUJkLUZtdFlOaXNYV01Wak54dGNtWFpYaUVhN3NFV190U3VfTk5hWFc5MFZHcHZucnl1VkxKUUFhUEFMeG1nT045bjFxdk9YS0xLaW90ZzBWQWJzRkE?oc=5": {
+      "title": "The House passes a 5-year farm bill with rare buy-in from both parties. Senate action awaits",
+      "ts": "2026-12-11T20:33:08.486215+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUlQbWdHS28wOU9rcnZoenl2TmgzN3c1NUdDaENaY2tKclotaFh0dzVNUS14UjVXeEJFaGRlY1l2V0tBWnI0c3V3cU9XQ3hvRTJCenB5SzNHbld4dk1BTDFEWGdEU0Z3VzFEbjZUUW1FXzNGUEpOTDBqbF94bWE2a1F1Tnpxd0lCYmlRNm5aQ3MzSG1UVG5oUzMxYXZZT1A0LUJUQTA0a0x2bmY1NWRhcmNDSQ?oc=5": {
+      "title": "Japan sets $410 billion defence plan as US presses allies for more",
+      "ts": "2026-12-11T20:33:08.486215+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaHk0dUt2OXBZM28tYnFlSHhBOHVaRmhUTnpTbVdoeTBWZkJQaG5SOXQ5cDhiUlFZT3U2NHJleTkzRDl3MGsyOC15SjNiSHRSdUZISFR2TDhjZFNQWWlCQ096SHZQRmVfTG55a29TTVlESm4tSWJrMnd3TzZBdVhfVjdhQ0RZeXdVUFh4X05nYmVlRUxCWXRISzV5RUw0MzFMR1psQlZhXy1zOXY3ejJTQjNn?oc=5": {
+      "title": "Senate advances a short-term funding bill to avert a shutdown this weekend",
+      "ts": "2026-12-11T20:33:08.486215+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0hJRU9iWXRJUmkza0pVbXVkSENaWW0wWmlJcHFTal9wMWRUZXprcmVybGNCbTBOeG1heFpZbS1keGZwQk13cXFuM2RJWDYxamd5cm1ERjdlR0tkRmZiUk82Ry1xM1U1OHphVnlMTWZ6elhZMEd3Q3drN0xVeTlpM0Zn?oc=5": {
+      "title": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
+      "ts": "2026-12-11T20:33:08.486215+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzhQckE4V0lnOWY3UjhNS1dfRzE5U1pObTFyQUpWdEw3UXRYcFU1c1VpTTZOYWJrWkZpLUJNMlY0Y3M5MFhHeEljeHVHVmM4T0Z0bmp0Uy1rQnBOdm5wajc0S2t0ajJsbEkwTmNMRVAzWnR4cERKdFFJUnVveVFCbXBxeVVPalMxanhPNEhnS0kzZ3pPUER4LXZFUQ?oc=5": {
+      "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+      "ts": "2026-12-11T20:33:08.486215+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE81b2VlTHRlZjdCcVB1U2pEcW41OXRzRkN3NzJ6SVpKZXppMGtTTENleFZiVVJMWkllWWV4VEozSXRhSDdzaktfOFR5R0NZMW9ESk1ZdHRjTDM0NXcyMlU2MGs4M1IwZXd6QmM1dVdVSdIBdEFVX3lxTFBubUIzRWFZWFRyNWFjVnA0QnFrYThsNk9yeDVtV0ItTldqX3czaHZ4M2RFc3NpZmlOdjBiRUc0YmxFVEpRTEF3QlNjalRSRFVKQ2x0QlRZWlFFMnQ3WUdNNUhpTWZFT0RSRTlMYk1XX3BJRUVf?oc=5": {
+      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+      "ts": "2026-12-11T20:33:08.486215+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVFZtSGFVV3U3OGthcnI2Z1h0STdScmc2Qk0xTlptd1NEalF6anJjVmZmcEVVUHdlVGhQUzVpT1QzZmY3YXAwQ2VrcjVoU3dNWDdpakJHZnFnLUR1dWpCdEdldjBiYWdiRGZNakVYcjNJb2lDNzBOTWJXX1Z0cTNZMUxZV0tQb0pmNENTLW9wTUhqamVVTFJzSlJqOF9UbWlQV0VBQnRNMUptQU9QWnBkV9IBtgFBVV95cUxNWmUwNXI0aTNsWFNISjg4ZmJsTHM2eDFiOXRIb0JpMFlTWlV0WFU4Y3h3M25sM2FlbHIyaXU2WFpKYklqOUU0ekdSbHUydDJ5Q05oeUpCMFZ1YUNHZ3U1MlFpVXZRSlFZSVJHd0xWRHJGZVpad0hLcXMtN2ZJRjdGUkhxdnBXcVJpOGkwZmpxU2NfdFFhZVFVNmRrOWt5cUpXS2ZqeHRzMUQtLTRteTFhQy0xaW5sdw?oc=5": {
+      "title": "Trump named honorary special agent at FBI graduation",
+      "ts": "2026-12-11T20:33:08.486215+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLS01NlVsRDJyYmxtd29ELU1GSGcwVEtZVFBtYTdKMEZ2T3Z2MmVQYzQ5a2N1WTBXaFg0SFViVWV0YVhrcDFnanJOZWY4NlN1YnVRLXlsZmp0UlZrbVdydVNNdS1HeXBuMkt3TXhtUFVkcjZyRjFOSTVuNDludk9uM1M0M1M0R1I1MUg1Ull1a0NjVXlqXzBzdg?oc=5": {
+      "title": "Israel's new prime minister Eisenkot likely to visit White House within weeks, U.S. ambassador tells CBS News",
+      "ts": "2026-12-11T20:33:08.486215+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUpFTU56Q1R6OF8yRzBiQjA5bEJvZ2VmeTBQZ20zVzR1Wl9GS3lWYjNkdkcwVDRUbTZwNlhXal9RQjJ1YS00QmgwTUZ2TUtMR295SHVlbGVtS0NCX0VxWUVhSlVpSEpVS05QSXR5M01ubW8zVUU1SlZKYnlfY3J6SjJId183UHRMRGwzMGVOTjJGNkV5X1Q1MXhCbDVWUQ?oc=5": {
+      "title": "Iran, daylight-saving snags slow down government funding vote - Live Updates",
+      "ts": "2026-12-11T20:33:08.486215+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaVloMkgyTERhOWd4TzlSczRfWmt3dDAyem95NkRmNTEwV09NWmpjdlc2T2hCZzFfUjdTMk40RG0wQUdDLVFwbzRicWY5MTR1RV9oVlZVQ3hCTkpPdmp5TE12Q0V2LTJkUnYzdy1nZzRQWWVmWXBaNFhZY3drSU5aU3pLc1oyMnN4TEMtVmQ5RHYxc05kaWRZ?oc=5": {
+      "title": "To Run in 2028, Rubio Will Have to Leave Soon",
+      "ts": "2026-12-11T20:33:08.486215+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQblpWZW53enRfSVhWWXQ0Vm5LWTZOdVF6bHpjVTVuQm8xeE1OS1cyVFdmZE04bkpkeHlDN3FoX19QY1Bla3ZlRjR5dm5oNGJMN3BMdkdEOW5RdUZNcmxrZnlrLVRDX1FlcmNYRjBWMXR2T0R0cHJ5RXFfenVCTzZFRUlwLWlZTkR2cGZEZnZDSjE0ZHJLaXo3RThvMTE5SG1SYzNoQVpRUmt5S0lHNkY1S3NpOEJfRHMzNDVnZmJPUdIBxAFBVV95cUxOc2pIYzJubmNHN2VCQ2x1M1NTdC1iZFdxakh6ZDRoSm1jT0E5TE9fbHBLUF9GeGxGYVpueTNsejROWFR3X1NqbFlkZXFTZWllUU5DZFdqajNUaUJBSnBrMk5KNlduVy0xWWlIRUY5TjY4dW5HTWY4bjBDMXEtSXN5YnYyb0VWb2JEUWRIaFhFUlZtN3RGbzItQVhtSndHQ25ydzZiRjRqa0w0OGJFekhBaHN0VU1YejhfRnJySHlQZ0psRzAz?oc=5": {
+      "title": "Trump: ‘It was time’ for Netanyahu ouster",
+      "ts": "2026-12-11T20:33:08.486215+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkNFTnlueDZKSG1SeEFTMEFHUUMzbXFLTTl6cUhzTFY4eDc3RVozZWdnUXVBZWJKOFdBa3VITy1hb2N3aThXSVM3bVVvdlNZYV9SMmdTd0FxbFh1UGhZMlJGb1p0UE9WR2E3OFlRSXZhZFJxcGdSV29YTE5RclRuUERvOXZpWTVlTUV5SVpyRk1UcVBCNnZKeVNDRUViODQwQXFVSmh2N1R1Z05KQXdLTXdmLU1TcXFx0gG-AUFVX3lxTE55U2JHTEZhZTFGUzZkSmt2c0pFdldXejN5YXcwS21fLXdKdHU5ZExMQnVQWTJwb21aakdZM1hpRWpuTUtiWFJTUHhraDZDMTN4TVB2M25qWkpWQXVCOVZvS1pwUHoyaWJXMkFiZlNGTTQtMGk2LXVwZVhzUDdJbEJiZFRVNzVYd0Vxd285VE0zZkdpZVltYWJLN2xpOW5hTXJQZi1Cd2xvTWo5OXZjN3VjM1ViLU9jSHltbnpPSEE?oc=5": {
+      "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+      "ts": "2026-12-11T20:33:08.486215+00:00",
       "status": "skipped"
     }
   }
