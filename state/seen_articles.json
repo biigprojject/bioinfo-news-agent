@@ -1,5 +1,81 @@
 {
-  "daily_date": "",
-  "daily_post_count": 0,
-  "seen": {}
+  "daily_date": "2026-12-12",
+  "daily_post_count": 5,
+  "seen": {
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
+      "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
+      "ts": "2026-12-11T21:06:47.119116+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03388-0": {
+      "title": "Deep learning-enabled label-free multimodal volumetric imaging of intracellular dynamics and metabolism in live cells",
+      "ts": "2026-12-11T21:06:47.119116+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43168463/": {
+      "title": "CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework.",
+      "ts": "2026-12-11T21:06:47.119116+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03366-6": {
+      "title": "Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data",
+      "ts": "2026-12-11T21:06:47.119116+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.08.772400v1": {
+      "title": "Searching a Billion Molecules for a Dollar per Thousand Queries: BitBIRCH Clusters as a Similarity Search Index",
+      "ts": "2026-12-11T21:06:47.119116+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2I0bEtXR0VGVVVqUmVhbFdNbUNvZURnc3EwUTNTUXczcEpITjViZFhaRFNnTHcwc19hYXhiWlJVcl82c296d0c0RDJSdUhjYllZQVZyb3Y0T2ZWN1ZudENzeUdrcHhSNXFNS1Jwd1FsZERRQlMxdTY4bm54WXVuV2x2WUQ4SHl5SGdEWmRmeTI0Si1GbE5F?oc=5": {
+      "title": "Google DeepMind releases AlphaFold Kinome with 150 million kinase signalling predictions",
+      "ts": "2026-12-11T21:06:47.119116+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.05.771581v1": {
+      "title": "Sustained human-AI collaboration on complex biomedical research projects with BioGPT",
+      "ts": "2026-12-11T21:06:47.119116+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772706v1": {
+      "title": "Structure-based prediction of kinase signalling across evolution",
+      "ts": "2026-12-11T21:06:47.119116+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-alphafold-database-kinase.html": {
+      "title": "AlphaFold Database to integrate kinase data",
+      "ts": "2026-12-11T21:06:47.119116+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43170656/": {
+      "title": "muat: portable transformer-based method for tumour classification and representation learning from somatic variants.",
+      "ts": "2026-12-11T21:06:47.119116+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43168461/": {
+      "title": "RPcontact: improving RNA-protein contact prediction using language models.",
+      "ts": "2026-12-11T21:06:47.119116+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s43588-026-01108-4": {
+      "title": "Public data as civic infrastructure",
+      "ts": "2026-12-11T21:06:47.119116+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s43588-026-01074-x": {
+      "title": "A linear-scaling charge-aware foundation potential for atomistic simulations",
+      "ts": "2026-12-11T21:06:47.119116+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s43588-026-01087-6": {
+      "title": "Multimodal spectroscopy-driven reconstruction of three-dimensional molecular structures using a conditional diffusion model",
+      "ts": "2026-12-11T21:06:47.119116+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYVlKYklHVU9HX1Jkb1dKRFFLMjJrNlZtcjI5X01HYWFjOW5UMTFDQjdwMDRBNWhTaEJjOXVNbG1jaUZ2bUhzX0kxeWNzOTJidktTVWIyMFMxZU9tSEtQUnhxOEhibmZNLUVYUy1md2l3Z2JzZE1wTnVZVG0tOTQxVjdVaUNWamZxZzZORTdGRQ?oc=5": {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "ts": "2026-12-11T21:06:47.119116+00:00",
+      "status": "skipped"
+    }
+  }
 }
