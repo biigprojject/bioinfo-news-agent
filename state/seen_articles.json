@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-12",
-  "daily_post_count": 5,
+  "daily_post_count": 10,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -75,6 +75,81 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.10.772833v1": {
       "title": "How far do DNA barcode embeddings go as phylogenetic distances? Taxonomy-guided tree building from millions of insect COI barcodes",
       "ts": "2026-12-11T21:32:06.642831+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNR2R1ZG02alBsYlBxUHFzQVR5eDJXTEN6a19EOW5sSzM3MlQ2Sk1fWThTd1h4bHJzMDRpLWVNOGRGYzhOX2FxY0Q2NHladmh6eGNwZTJzWkt4ZWlPTWlFc19RWHVWYklIMVFILTBGc2Q3VXBycWRUM0Y0Zi0yd2cwMDZtWmhyMEhOYldsaFd5VlJuMm8xLUJpUU10dlhKWTU5X2xzUFJId0hhTEVING9KX1pDMmxGS1VFeExFZUlWczdOTXpLZ2JoZTRyTlJORV9nTm1FYlpDa0NNOF9IV3FCMGw4VTZlZw?oc=5": {
+      "title": "RaDaR Rare Disease AI Trial Lifts Doctors' Accuracy 21 Points; Their Wrong Answers Gain Confidence",
+      "ts": "2026-12-11T21:55:46.827756+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0taS1tVUY4NWVsb3VhQVAyb3VMcTJhclgyQWpPeFdhVGt3bVVSRERKbFdDd2xQN0xoYWItNTNjNHNoMm9LZnVPU2p0SmY5WnY4bmRaYnpOVEVQb3ZCQVY0?oc=5": {
+      "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial",
+      "ts": "2026-12-11T21:55:46.827756+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43166793/": {
+      "title": "Automated Deep Learning Classification of Diffuse Cystic Lung Disease on Chest CT.",
+      "ts": "2026-12-11T21:55:46.827756+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMXBTSThLZ0pJT2xBSm9zNlJMbGllY2MwR1E3eXhKckZfaVhLSFhnSHhRaEtiUGtxdVdjSURvTTVkOUJWTlRDa1N1MDRLTmtxZzBBU0hmdTYyd3FZVlpDRUJmclR0TFY5bkREaFFQeDVpVGNjLWZ0LWRyLWx2U2dValZnUVJEdmFpcVlfaFh5TVRmRVk?oc=5": {
+      "title": "AI Narrowed Rare Cleft Syndrome Candidates in a 10-Patient Study",
+      "ts": "2026-12-11T21:55:46.827756+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43166846/": {
+      "title": "Artificial intelligence-based approaches to rare disease phenotyping in the context of early clinical diagnostic support: A scoping review.",
+      "ts": "2026-12-11T21:55:46.827756+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/eu-committee-recommends-against-authorization-for-merck-kgaa-drug": {
+      "title": "EU committee recommends against authorization for Merck KGaA drug",
+      "ts": "2026-12-11T21:55:46.827756+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFNJcmdhOUhFMFJqZTB6bTJldGttUGpEQTNHNFRGUHB0QVpsZExWWkc1NFJOQllZbkJFWk5vdUxZbEpraEFENFdSc1F6N2I3cGhfZEk3SURCd1dnanUtSFNmVXJPbXV0TDNlcVVMTlMtMUU0MzF5SnVsbzNNQmJVTFIxN1A3NFh4Y0FVZDBXa041U3ZTS1FrSm1ONjhhNDZsMVFJ?oc=5": {
+      "title": "Dianthus' rare nerve disease drug improves grip in phase 2 study, sneaking up on argenx",
+      "ts": "2026-12-11T21:55:46.827756+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/for-epicrisprs-ceo-fshd-is-personal-now-shes-taking-it-public-via-spac": {
+      "title": "For Epicrispr's CEO, FSHD is personal. Now she's taking it public in a SPAC deal",
+      "ts": "2026-12-11T21:55:46.827756+00:00",
+      "status": "skipped"
+    },
+    "https://www.genengnews.com/topics/translational-medicine/parkinsons-related-protein-changes-linked-to-early-cognitive-decline-and-potential-drug-targets": {
+      "title": "Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets",
+      "ts": "2026-12-11T21:55:46.827756+00:00",
+      "status": "skipped"
+    },
+    "https://www.genengnews.com/topics/cancer/multiomic-study-supports-testing-il-1-blockade-for-lung-precancer": {
+      "title": "Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer",
+      "ts": "2026-12-11T21:55:46.827756+00:00",
+      "status": "skipped"
+    },
+    "https://www.labiotech.eu/podcast/ai-drug-discovery-what-works-what-doesnt-and-whats-next": {
+      "title": "AI drug discovery: What works, what doesn’t, and what’s next",
+      "ts": "2026-12-11T21:55:46.827756+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure": {
+      "title": "STAT+: French biotech Inventiva says data on closely watched MASH treatment ‘cannot be reliably interpreted’",
+      "ts": "2026-12-11T21:55:46.827756+00:00",
+      "status": "skipped"
+    },
+    "https://www.labiotech.eu/in-depth/huntingtons-disease-treatments": {
+      "title": "Huntington’s disease research: moving past setbacks",
+      "ts": "2026-12-11T21:55:46.827756+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s42256-026-01358-x": {
+      "title": "Lessons in foundation models",
+      "ts": "2026-12-11T21:55:46.827756+00:00",
+      "status": "skipped"
+    },
+    "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209": {
+      "title": "A better way to identify unknown molecules",
+      "ts": "2026-12-11T21:55:46.827756+00:00",
       "status": "skipped"
     }
   }
