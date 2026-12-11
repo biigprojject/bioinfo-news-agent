@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-11",
-  "daily_post_count": 10,
+  "daily_date": "2026-12-12",
+  "daily_post_count": 5,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -2885,6 +2885,81 @@
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWlFTbDdlMkFKTGI3ekR2dzlIU0hNRlM1aEp3TURKUjNRU1NPYnBNLWFzY0kyU0p2MkhsSXg2VXBrMWpTelBZVzRBVF9vd3hhQVExX0tGbGFiOVNsaVFqYUVqX2NfSnJfSy0yTTBMR1FTNF80cVkxVnFWY0xlTEFsUVRTa3d2NlRSVWQ4d0VR?oc=5": {
       "title": "AlphaFold Kinome Predicts Kinase–Substrate Links in Six Species",
       "ts": "2026-12-11T04:39:31.498961+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772706v1": {
+      "title": "Structure-based prediction of kinase signalling across evolution",
+      "ts": "2026-12-11T20:31:06.872053+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43168463/": {
+      "title": "CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework.",
+      "ts": "2026-12-11T20:31:06.872053+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03366-6": {
+      "title": "Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data",
+      "ts": "2026-12-11T20:31:06.872053+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03330-4": {
+      "title": "PennPRS: a centralized cloud computing platform for efficient polygenic risk score training",
+      "ts": "2026-12-11T20:31:06.872053+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03392-4": {
+      "title": "Prosit-PTM learns the unseen through data augmentation for PTM discovery",
+      "ts": "2026-12-11T20:31:06.872053+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772087v1": {
+      "title": "LeukoFlux: Zero-Shot Perturbation Modeling for Drug Sensitivity and CAR-T Priming in AML",
+      "ts": "2026-12-11T20:31:06.872053+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.05.771581v1": {
+      "title": "Sustained human-AI collaboration on complex biomedical research projects with BioGPT",
+      "ts": "2026-12-11T20:31:06.872053+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772736v1": {
+      "title": "RNAProfile-Q: an RNA foundation model for post-transcriptional regulation",
+      "ts": "2026-12-11T20:31:06.872053+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03388-0": {
+      "title": "Deep learning-enabled label-free multimodal volumetric imaging of intracellular dynamics and metabolism in live cells",
+      "ts": "2026-12-11T20:31:06.872053+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772704v1": {
+      "title": "PerturbNMF: Scalable inference, analysis, and annotation of gene programs from Perturb-seq experiments",
+      "ts": "2026-12-11T20:31:06.872053+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43170656/": {
+      "title": "muat: portable transformer-based method for tumour classification and representation learning from somatic variants.",
+      "ts": "2026-12-11T20:31:06.872053+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43168461/": {
+      "title": "RPcontact: improving RNA-protein contact prediction using language models.",
+      "ts": "2026-12-11T20:31:06.872053+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772889v1": {
+      "title": "pyMut: a Python toolkit for integrated somatic mutation analysis of VCF and MAF data in cancer genomics",
+      "ts": "2026-12-11T20:31:06.872053+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43168465/": {
+      "title": "Condition assignment determines the appropriate differential gene expression test in single-cell RNA sequencing studies.",
+      "ts": "2026-12-11T20:31:06.872053+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772746v1": {
+      "title": "PhosphoLink: a benchmarked AI-agent framework for evidence-traceable curation of kinase-substrate and phosphatase-substrate relationships",
+      "ts": "2026-12-11T20:31:06.872053+00:00",
       "status": "skipped"
     }
   }
