@@ -1508,7 +1508,6 @@ def render_full_news_html(report: dict[str, Any], post: dict[str, Any]) -> str:
     <div class="actions-bar">
       <div>
         <a class="btn-primary" href="{src_url}" target="_blank" rel="noopener">مطالعه متن اصلی در منبع (Source) ↗</a>
-        <a class="btn-outline" href="/news" style="margin-right:8px;">آرشیو گزارش‌ها</a>
       </div>
       <button class="btn-outline" onclick="window.print()">🖨 چاپ / ذخیره PDF</button>
     </div>

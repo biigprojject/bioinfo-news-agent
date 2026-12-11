@@ -14,18 +14,18 @@ export default {
       });
     }
 
-    // 0.5) Public Full-Article Persian News HTML Viewer (/n/<slug> & /news archive)
-    if (request.method === "GET" && url.pathname.startsWith("/n/")) {
+    // 0.5) Public Full-Article Persian News HTML Viewer (/r/<slug> or /n/<slug>) — single article only, NO public archive
+    if (request.method === "GET" && (url.pathname.startsWith("/r/") || url.pathname.startsWith("/n/"))) {
       const slug = decodeURIComponent(url.pathname.slice(3)).replace(/[^a-zA-Z0-9._-]/g, "");
       if (!slug || !env.CHAT_MEMORY) {
-        return new Response(renderNewsNotFoundHtml(url.origin), {
+        return new Response(renderNewsNotFoundHtml(), {
           status: 404,
           headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" },
         });
       }
       const htmlPage = await env.CHAT_MEMORY.get(`news_page:${slug}`);
       if (!htmlPage) {
-        return new Response(renderNewsNotFoundHtml(url.origin), {
+        return new Response(renderNewsNotFoundHtml(), {
           status: 404,
           headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" },
         });
@@ -39,7 +39,15 @@ export default {
       });
     }
 
+    // Owner-only archive (/news requires ?token=... or X-Publish-Token; public visitors get 404)
     if (request.method === "GET" && (url.pathname === "/news" || url.pathname === "/news/")) {
+      const authorizedArchive = await isValidNewsPublishRequest(request, env, true);
+      if (!authorizedArchive) {
+        return new Response(renderNewsNotFoundHtml(), {
+          status: 404,
+          headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" },
+        });
+      }
       let items = [];
       if (env.CHAT_MEMORY) {
         try {
@@ -51,7 +59,7 @@ export default {
         status: 200,
         headers: {
           "Content-Type": "text/html; charset=utf-8",
-          "Cache-Control": "public, max-age=300",
+          "Cache-Control": "no-store",
         },
       });
     }
@@ -80,7 +88,7 @@ export default {
           });
         }
         const rawSlug = String(body?.slug || "").trim().replace(/[^a-zA-Z0-9._-]/g, "");
-        const slug = rawSlug || `news-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
+        const slug = rawSlug || `r-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
         await env.CHAT_MEMORY.put(`news_page:${slug}`, htmlContent, { expirationTtl: 31536000 });
 
         try {
@@ -99,8 +107,9 @@ export default {
           await env.CHAT_MEMORY.put("news_page_index", JSON.stringify(idxList.slice(0, 60)), { expirationTtl: 31536000 });
         } catch (_) {}
 
+        const publicBase = String(env.PUBLIC_NEWS_URL || "").trim().replace(/\/+$/, "") || url.origin;
         return new Response(
-          JSON.stringify({ ok: true, slug, url: `${url.origin}/n/${slug}` }),
+          JSON.stringify({ ok: true, slug, url: `${publicBase}/r/${slug}` }),
           { status: 200, headers: { "Content-Type": "application/json; charset=utf-8" } }
         );
       } catch (e) {
@@ -161,7 +170,10 @@ export default {
     }
 
     if (request.method === "GET") {
-      return new Response("Iran Bioinformatics Telegram Agent Webhook is running.", { status: 200 });
+      return new Response("آکادمی بیوانفورماتیک ایران | پایگاه انتشار گزارش‌های تخصصی", {
+        status: 200,
+        headers: { "Content-Type": "text/plain; charset=utf-8" },
+      });
     }
 
     if (request.method !== "POST") {
@@ -4274,8 +4286,13 @@ function timingSafeEqualStr(a, b) {
   return diff === 0;
 }
 
-async function isValidNewsPublishRequest(request, env) {
-  const supplied = String(request.headers.get("X-Publish-Token") || "").trim();
+async function isValidNewsPublishRequest(request, env, allowQueryToken = false) {
+  let supplied = String(request.headers.get("X-Publish-Token") || "").trim();
+  if (!supplied && allowQueryToken) {
+    try {
+      supplied = String(new URL(request.url).searchParams.get("token") || "").trim();
+    } catch (_) {}
+  }
   if (!supplied) return false;
   const explicitSecret = String(env.NEWS_PUBLISH_SECRET || "").trim();
   if (explicitSecret && timingSafeEqualStr(supplied, explicitSecret)) return true;
@@ -4285,7 +4302,7 @@ async function isValidNewsPublishRequest(request, env) {
   return timingSafeEqualStr(supplied, derived);
 }
 
-function renderNewsNotFoundHtml(origin) {
+function renderNewsNotFoundHtml() {
   return `<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -4297,15 +4314,13 @@ function renderNewsNotFoundHtml(origin) {
     body { margin: 0; font-family: Vazirmatn, Tahoma, sans-serif; background: #f6f7f9; color: #111827; display: grid; place-items: center; min-height: 100vh; padding: 24px; }
     .card { max-width: 520px; background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; padding: 32px; text-align: center; box-shadow: 0 8px 30px rgba(0,0,0,0.06); }
     h1 { font-size: 20px; margin: 0 0 10px; }
-    p { font-size: 14px; color: #4b5563; line-height: 1.8; margin: 0 0 20px; }
-    a { display: inline-block; background: #0f172a; color: #fff; text-decoration: none; padding: 10px 20px; border-radius: 10px; font-size: 14px; font-weight: 600; }
+    p { font-size: 14px; color: #4b5563; line-height: 1.8; margin: 0; }
   </style>
 </head>
 <body>
   <div class="card">
-    <h1>این گزارش خبری در دسترس نیست یا منقضی شده است</h1>
-    <p>می‌توانید فهرست تازه‌ترین گزارش‌های کامل علمی آکادمی بیوانفورماتیک ایران را در آرشیو اخبار مشاهده کنید.</p>
-    <a href="${escapeHtml(origin)}/news">مشاهده آرشیو گزارش‌های علمی</a>
+    <h1>این صفحه در دسترس نیست</h1>
+    <p>لطفاً از طریق لینک مستقیمِ همان خبر وارد گزارش کامل شوید.</p>
   </div>
 </body>
 </html>`;
