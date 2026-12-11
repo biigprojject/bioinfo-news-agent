@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-12",
-  "daily_post_count": 10,
+  "daily_post_count": 15,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -150,6 +150,81 @@
     "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209": {
       "title": "A better way to identify unknown molecules",
       "ts": "2026-12-11T21:55:46.827756+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772706v1": {
+      "title": "Structure-based prediction of kinase signalling across evolution",
+      "ts": "2026-12-11T22:19:27.223001+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772799v1": {
+      "title": "MolDuet: Joint dual-target molecular generation with pocket-specific conformations",
+      "ts": "2026-12-11T22:19:27.223001+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43168463/": {
+      "title": "CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework.",
+      "ts": "2026-12-11T22:19:27.223001+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772087v1": {
+      "title": "LeukoFlux: Zero-Shot Perturbation Modeling for Drug Sensitivity and CAR-T Priming in AML",
+      "ts": "2026-12-11T22:19:27.223001+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03392-4": {
+      "title": "Prosit-PTM learns the unseen through data augmentation for PTM discovery",
+      "ts": "2026-12-11T22:19:27.223001+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03366-6": {
+      "title": "Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data",
+      "ts": "2026-12-11T22:19:27.223001+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43168461/": {
+      "title": "RPcontact: improving RNA-protein contact prediction using language models.",
+      "ts": "2026-12-11T22:19:27.223001+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772889v1": {
+      "title": "pyMut: a Python toolkit for integrated somatic mutation analysis of VCF and MAF data in cancer genomics",
+      "ts": "2026-12-11T22:19:27.223001+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43168465/": {
+      "title": "Condition assignment determines the appropriate differential gene expression test in single-cell RNA sequencing studies.",
+      "ts": "2026-12-11T22:19:27.223001+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015010": {
+      "title": "Musculoskeletal simulations reveal how kinematic degrees of freedom and effort shape shoulder neuromuscular control",
+      "ts": "2026-12-11T22:19:27.223001+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772863v1": {
+      "title": "GToTree v2: a user-friendlier workflow for phylogenomics",
+      "ts": "2026-12-11T22:19:27.223001+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772835v1": {
+      "title": "SeqRate infers transcriptional kinetics from total RNA sequencing",
+      "ts": "2026-12-11T22:19:27.223001+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772746v1": {
+      "title": "PhosphoLink: a benchmarked AI-agent framework for evidence-traceable curation of kinase-substrate and phosphatase-substrate relationships",
+      "ts": "2026-12-11T22:19:27.223001+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03330-4": {
+      "title": "PennPRS: a centralized cloud computing platform for efficient polygenic risk score training",
+      "ts": "2026-12-11T22:19:27.223001+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/fda-tech-chief-eyes-more-postmarket-oversight-for-gen-ai-powered-medical-devices": {
+      "title": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices",
+      "ts": "2026-12-11T22:19:27.223001+00:00",
       "status": "skipped"
     }
   }
