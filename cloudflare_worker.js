@@ -14,6 +14,103 @@ export default {
       });
     }
 
+    // 0.5) Public Full-Article Persian News HTML Viewer (/n/<slug> & /news archive)
+    if (request.method === "GET" && url.pathname.startsWith("/n/")) {
+      const slug = decodeURIComponent(url.pathname.slice(3)).replace(/[^a-zA-Z0-9._-]/g, "");
+      if (!slug || !env.CHAT_MEMORY) {
+        return new Response(renderNewsNotFoundHtml(url.origin), {
+          status: 404,
+          headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" },
+        });
+      }
+      const htmlPage = await env.CHAT_MEMORY.get(`news_page:${slug}`);
+      if (!htmlPage) {
+        return new Response(renderNewsNotFoundHtml(url.origin), {
+          status: 404,
+          headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" },
+        });
+      }
+      return new Response(htmlPage, {
+        status: 200,
+        headers: {
+          "Content-Type": "text/html; charset=utf-8",
+          "Cache-Control": "public, max-age=3600",
+        },
+      });
+    }
+
+    if (request.method === "GET" && (url.pathname === "/news" || url.pathname === "/news/")) {
+      let items = [];
+      if (env.CHAT_MEMORY) {
+        try {
+          const rawIdx = await env.CHAT_MEMORY.get("news_page_index");
+          if (rawIdx) items = JSON.parse(rawIdx);
+        } catch (_) {}
+      }
+      return new Response(renderNewsArchiveHtml(Array.isArray(items) ? items : [], url.origin), {
+        status: 200,
+        headers: {
+          "Content-Type": "text/html; charset=utf-8",
+          "Cache-Control": "public, max-age=300",
+        },
+      });
+    }
+
+    if (request.method === "POST" && url.pathname === "/api/news-page") {
+      if (!env.CHAT_MEMORY) {
+        return new Response(JSON.stringify({ ok: false, error: "CHAT_MEMORY KV is not bound" }), {
+          status: 500,
+          headers: { "Content-Type": "application/json; charset=utf-8" },
+        });
+      }
+      const authorized = await isValidNewsPublishRequest(request, env);
+      if (!authorized) {
+        return new Response(JSON.stringify({ ok: false, error: "Unauthorized" }), {
+          status: 401,
+          headers: { "Content-Type": "application/json; charset=utf-8" },
+        });
+      }
+      try {
+        const body = await request.json();
+        const htmlContent = String(body?.html || "").trim();
+        if (!htmlContent || htmlContent.length < 150 || htmlContent.length > 400000) {
+          return new Response(JSON.stringify({ ok: false, error: "Invalid HTML payload size" }), {
+            status: 400,
+            headers: { "Content-Type": "application/json; charset=utf-8" },
+          });
+        }
+        const rawSlug = String(body?.slug || "").trim().replace(/[^a-zA-Z0-9._-]/g, "");
+        const slug = rawSlug || `news-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
+        await env.CHAT_MEMORY.put(`news_page:${slug}`, htmlContent, { expirationTtl: 31536000 });
+
+        try {
+          const rawIdx = await env.CHAT_MEMORY.get("news_page_index");
+          let idxList = rawIdx ? JSON.parse(rawIdx) : [];
+          if (!Array.isArray(idxList)) idxList = [];
+          idxList = idxList.filter((it) => it?.slug !== slug);
+          idxList.unshift({
+            slug,
+            title: String(body?.title || "گزارش کامل خبر علمی").slice(0, 200),
+            category: String(body?.category || "بیوانفورماتیک و زیست‌فناوری").slice(0, 80),
+            summary: String(body?.summary || "").slice(0, 260),
+            source_url: String(body?.source_url || "").slice(0, 400),
+            published_at: String(body?.published_at || new Date().toISOString().slice(0, 10)).slice(0, 40),
+          });
+          await env.CHAT_MEMORY.put("news_page_index", JSON.stringify(idxList.slice(0, 60)), { expirationTtl: 31536000 });
+        } catch (_) {}
+
+        return new Response(
+          JSON.stringify({ ok: true, slug, url: `${url.origin}/n/${slug}` }),
+          { status: 200, headers: { "Content-Type": "application/json; charset=utf-8" } }
+        );
+      } catch (e) {
+        return new Response(JSON.stringify({ ok: false, error: e?.message || "Bad JSON" }), {
+          status: 400,
+          headers: { "Content-Type": "application/json; charset=utf-8" },
+        });
+      }
+    }
+
     // 1) One-click webhook setup route
     if (request.method === "GET" && url.pathname === "/setup") {
       if (!env.TELEGRAM_BOT_TOKEN) {
@@ -147,10 +244,11 @@ export default {
       const forceNews = /^\/(news|خبر)(?=\s|$)/i.test(text);
       const forceEdu = /^\/(edu|آموزش)(?=\s|$)/i.test(text);
       const forceHamfekrCmd = /^\/(hamfekr|council|همفکر)(?=\s|$)/i.test(text);
+      const forcePollCmd = /^\/(poll)(@\w+)?(?:\s|$)/i.test(text);
 
       const cleanText = text
         .replace(/@[A-Za-z0-9_]+/g, "")
-        .replace(/^\/(news|edu|ask|hamfekr|council|خبر|آموزش|همفکر|new|reset)(?=\s|$)/i, "")
+        .replace(/^\/(news|edu|ask|hamfekr|council|poll|خبر|آموزش|همفکر|new|reset)(?=\s|$)/i, "")
         .replace(/^(ربات|بات)(?=\s|$)\s*/i, "")
         .trim();
 
@@ -191,7 +289,7 @@ export default {
 
       // STRICT GROUP PRIVACY GUARD: Admin/internal commands, menus, AI status, & course/voice settings work ONLY in private chat (PV)
       const isPrivateOnlyCmd =
-        /^\/(start|help|menu|commands|status|models|apinex|hamfekr|council|course|setcourse|clearcourse|setmoradi|setvoice|clearmoradi)(@\w+)?(?:\s|$)/i.test(text) ||
+        /^\/(start|help|menu|commands|status|models|apinex|hamfekr|council|course|setcourse|clearcourse|setmoradi|setvoice|clearmoradi|poll)(@\w+)?(?:\s|$)/i.test(text) ||
         /^(منو|منوی\s*ربات|دستورات|لیست\s*دستورات|امکانات|راهنما|وضعیت|وضعیت\s*سرور|مدل[‌ ]?ها|لیست\s*مدل|وضعیت\s*مدل[‌ ]?ها|مدل[‌ ]?های\s*همفکر|حالت\s*همفکر\s*(?:روشن|خاموش|فعال|غیرفعال)|همفکر\s*(?:روشن|خاموش)|لیست\s*سرفصل|سرفصل[‌ ]?های\s*دوره|دوره[‌ ]?های\s*آکادمی|ثبت\s*صدای|نمونه\s*صدای)/i.test(cleanText);
       if (isGroup && isPrivateOnlyCmd) {
         return new Response("OK", { status: 200 });
@@ -469,6 +567,7 @@ export default {
       const isPromptHamfekr = replyRawText.startsWith("🤝 سؤال یا ایده برای شورای همفکر") || replyRawText.includes("سؤال یا ایده برای شورای همفکر:");
       const isPromptNews = replyRawText.startsWith("📰 جست‌وجوی خبر علمی موضوعی") || replyRawText.includes("جست‌وجوی خبر علمی موضوعی:");
       const isPromptSetCourse = replyRawText.startsWith("📝 ثبت اطلاعات جدید دوره") || replyRawText.includes("ثبت اطلاعات جدید دوره:");
+      const isPromptPoll = replyRawText.startsWith("📊 ساخت نظرسنجی یا کوییز") || replyRawText.includes("ساخت نظرسنجی یا کوییز تلگرامی:");
       if (isPromptSetCourse && rawReqText && rawReqText.length >= 6) {
         const savedCount = await appendCustomCourseNote(env, rawReqText);
         await sendTelegram(
@@ -480,219 +579,235 @@ export default {
         );
         return new Response("OK", { status: 200 });
       }
-      const isStatusOrHelp = /^(⏳|✅|🎓 درخواست|📰 درخواست|📰 جست‌وجوی|📝 ثبت اطلاعات|🤝 سؤال یا ایده|🤖 وضعیت هوش|🎛 منوی|👋 سلام|🧠|🤖 برای خبر|✨ گفت‌وگو|⛔|🎙 رونوشت|📥|🖼)/.test(replyRawText);
-      const isContentReply = Boolean(replyRawText && replyRawText.length >= 25 && !isStatusOrHelp && !isPromptHamfekr && !isPromptNews && !isPromptSetCourse);
+      const isStatusOrHelp = /^(⏳|✅|🎓 درخواست|📰 درخواست|📰 جست‌وجوی|📝 ثبت اطلاعات|🤝 سؤال یا ایده|📊 ساخت نظرسنجی|🤖 وضعیت هوش|🎛 منوی|👋 سلام|🧠|🤖 برای خبر|✨ گفت‌وگو|⛔|🎙 رونوشت|📥|🖼)/.test(replyRawText);
+      const isContentReply = Boolean(replyRawText && replyRawText.length >= 25 && !isStatusOrHelp && !isPromptHamfekr && !isPromptNews && !isPromptSetCourse && !isPromptPoll);
 
       // 0.3) Triple-Engine Voice Transcription + Optional Moradi Speaker Recognition
       const activeAudio = incomingAudio || (replyAudio && /(تایپ|متن|بنویس|رونوشت|ترجمه|خلاصه|تبدیل|تشخیص|مرادی|transcribe|text)/i.test(rawReqText) ? replyAudio : null);
       if (activeAudio) {
-        await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
-        const [memVoice, moradiRef] = await Promise.all([
-          loadChatMemory(env, chatId),
-          loadMoradiVoiceRef(env),
-        ]);
-        const res = await transcribeVoiceBeastMode(env, activeAudio, moradiRef);
-
-        if (!res.ok) {
-          await sendTelegram(
-            env.TELEGRAM_BOT_TOKEN,
-            chatId,
-            `⚠️ خطا در تبدیل صدا به متن:\n<code>${escapeHtml(res.error || "خطای نامشخص")}</code>`,
-            null,
-            isGroup ? message.message_id : null
-          );
-          return new Response("OK", { status: 200 });
-        }
-
-        // Case A: Mr. Moradi's voice was recognized!
-        if (res.isMoradi) {
-          await sendTelegram(
-            env.TELEGRAM_BOT_TOKEN,
-            chatId,
-            `✅ <b>صدا تشخیص داده شد، این صدای آقای مرادی است.</b>\n\n🎙 <b>متن ویس:</b>\n${escapeHtml(res.transcript)}`,
-            null,
-            isGroup ? message.message_id : null
-          );
-
-          // If the user explicitly typed a specific text command alongside the voice, follow it directly; otherwise act autonomously on Mr. Moradi's voice!
-          const userGaveExplicitTextTask = Boolean(
-            rawReqText && !/^(تایپ|تایپش\s*کن|متن|متنش\s*رو\s*بده|متنشو\s*بده|بنویس|رونوشت|تشخیص|این\s*کیه|مرادی|transcribe)[!؟.\s]*$/i.test(rawReqText)
-          );
-
-          if (userGaveExplicitTextTask) {
-            const [kbVoice, libVoice] = await Promise.all([fetchAcademyCourses(env), fetchBioinfoLibrary(env)]);
-            const resolvedVoice = resolveKnowledgeSources({
-              queryText: rawReqText,
-              contextSeed: res.transcript.slice(0, 600),
-              kb: kbVoice,
-              lib: libVoice,
-            });
+        const processVoiceTask = async () => {
+          try {
             await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
-            const updatedHist = [
-              ...memVoice.history,
-              { role: "user", text: `[ویس آقای مرادی]: ${res.transcript.slice(0, 1400)}\n[دستور همراه ویس]: ${rawReqText}` },
-            ].slice(-14);
-            const extraOut = await runConversationalCollab({
-              env,
-              userText: rawReqText,
-              history: updatedHist,
-              repliedMessage: res.transcript.slice(0, 3500),
-              matchedRepos: resolvedVoice.matchedRepos,
-              matchedCourseContext: resolvedVoice.courseContext,
-              knowledgeModeTag: resolvedVoice.modeTag,
-            });
-            await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, extraOut, null, isGroup ? message.message_id : null);
-            await saveChatMemory(env, chatId, [...updatedHist, { role: "model", text: extraOut }].slice(-14), extraOut.length >= 120 ? extraOut : res.transcript);
-            return new Response("OK", { status: 200 });
-          }
+            const [memVoice, moradiRef] = await Promise.all([
+              loadChatMemory(env, chatId),
+              loadMoradiVoiceRef(env),
+            ]);
+            const res = await transcribeVoiceBeastMode(env, activeAudio, moradiRef);
 
-          // Autonomous analysis of Mr. Moradi's speech
-          await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
-          const intentAnalysis = await analyzeMoradiTranscript(env, res.transcript);
+            if (!res.ok) {
+              await sendTelegram(
+                env.TELEGRAM_BOT_TOKEN,
+                chatId,
+                `⚠️ خطا در تبدیل صدا به متن:\n<code>${escapeHtml(res.error || "خطای نامشخص")}</code>`,
+                null,
+                isGroup ? message.message_id : null
+              );
+              return;
+            }
 
-          if (intentAnalysis.intent_type === "news_request") {
-            const newsPrompt = intentAnalysis.execution_prompt_fa || res.transcript;
-            const parsed = await parseNewsRequest(newsPrompt, env);
-            const topicLabel = parsed.persian_topic || parsed.english_topic || "حوزه‌های منتخب";
-            const reqDesc = `📰 طبق دستور آقای مرادی در ویس، درخواست <b>${toPersianDigits(parsed.count)} خبر</b> درباره <b>${escapeHtml(topicLabel)}</b> ثبت شد.`;
-            const statusResp = await sendTelegram(
+            // Case A: Mr. Moradi's voice was recognized!
+            if (res.isMoradi) {
+              await sendTelegram(
+                env.TELEGRAM_BOT_TOKEN,
+                chatId,
+                `✅ <b>صدا تشخیص داده شد، این صدای آقای مرادی است.</b>\n\n🎙 <b>متن ویس:</b>\n${escapeHtml(res.transcript)}`,
+                null,
+                isGroup ? message.message_id : null
+              );
+
+              const userGaveExplicitTextTask = Boolean(
+                rawReqText && !/^(تایپ|تایپش\s*کن|متن|متنش\s*رو\s*بده|متنشو\s*بده|بنویس|رونوشت|تشخیص|این\s*کیه|مرادی|transcribe)[!؟.\s]*$/i.test(rawReqText)
+              );
+
+              if (userGaveExplicitTextTask) {
+                const [kbVoice, libVoice] = await Promise.all([fetchAcademyCourses(env), fetchBioinfoLibrary(env)]);
+                const resolvedVoice = resolveKnowledgeSources({
+                  queryText: rawReqText,
+                  contextSeed: res.transcript.slice(0, 600),
+                  kb: kbVoice,
+                  lib: libVoice,
+                });
+                await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
+                const updatedHist = [
+                  ...memVoice.history,
+                  { role: "user", text: `[ویس آقای مرادی]: ${res.transcript.slice(0, 1400)}\n[دستور همراه ویس]: ${rawReqText}` },
+                ].slice(-14);
+                const extraOut = await runConversationalCollab({
+                  env,
+                  userText: rawReqText,
+                  history: updatedHist,
+                  repliedMessage: res.transcript.slice(0, 3500),
+                  matchedRepos: resolvedVoice.matchedRepos,
+                  matchedCourseContext: resolvedVoice.courseContext,
+                  knowledgeModeTag: resolvedVoice.modeTag,
+                });
+                await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, extraOut, null, isGroup ? message.message_id : null);
+                await saveChatMemory(env, chatId, [...updatedHist, { role: "model", text: extraOut }].slice(-14), extraOut.length >= 120 ? extraOut : res.transcript);
+                return;
+              }
+
+              await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
+              const intentAnalysis = await analyzeMoradiTranscript(env, res.transcript);
+
+              if (intentAnalysis.intent_type === "news_request") {
+                const newsPrompt = intentAnalysis.execution_prompt_fa || res.transcript;
+                const parsed = await parseNewsRequest(newsPrompt, env);
+                const topicLabel = parsed.persian_topic || parsed.english_topic || "حوزه‌های منتخب";
+                const reqDesc = `📰 طبق دستور آقای مرادی در ویس، درخواست <b>${toPersianDigits(parsed.count)} خبر</b> درباره <b>${escapeHtml(topicLabel)}</b> ثبت شد.`;
+                const statusResp = await sendTelegram(
+                  env.TELEGRAM_BOT_TOKEN,
+                  chatId,
+                  `${reqDesc}\n\n<code>[▓░░░░░░░░░] ۱۰٪</code>\nدر حال بیدار کردن سرور پردازش...`,
+                  gameMarkup,
+                  isGroup ? message.message_id : null
+                );
+                const statusMsgId = statusResp?.result?.message_id ? String(statusResp.result.message_id) : "";
+                const triggered = await triggerGitHubWorkflow(env, {
+                  topic: parsed.english_topic,
+                  count: String(parsed.count),
+                  custom_query: newsPrompt,
+                  on_demand: "true",
+                  reply_chat_id: chatId,
+                  status_message_id: statusMsgId,
+                  game_url: gameUrl,
+                  mode: "news",
+                  edu_images: "false",
+                  reply_context: "",
+                  aspect_ratio: "post",
+                  design_spec: "",
+                });
+                await finalizeDispatchStatus(env.TELEGRAM_BOT_TOKEN, chatId, statusMsgId, reqDesc, triggered, gameMarkup);
+                const nextHist = [
+                  ...memVoice.history,
+                  { role: "user", text: `[ویس آقای مرادی — درخواست خبر]: ${res.transcript.slice(0, 1200)}` },
+                  { role: "model", text: `درخواست ${parsed.count} خبر درباره ${topicLabel} به سرور ارسال شد.` },
+                ].slice(-14);
+                await saveChatMemory(env, chatId, nextHist, res.transcript);
+                return;
+              }
+
+              if (intentAnalysis.intent_type === "direct_action") {
+                let courseNoteBanner = "";
+                if (intentAnalysis.should_save_course_note && env.CHAT_MEMORY) {
+                  const savedCount = await appendCustomCourseNote(env, res.transcript);
+                  courseNoteBanner = `📌 <i>این نکته در حافظه دوره آکادمی هم ذخیره شد (تعداد کل: ${toPersianDigits(savedCount)}).</i>\n\n`;
+                }
+                const [kbVoice, libVoice] = await Promise.all([
+                  fetchAcademyCourses(env),
+                  /(منابع|منبع|ریپو|گیت[‌ ]?هاب|ابزار|لینک|کتابخانه|سایر|بقیه|خارج|ترکیب)/i.test(res.transcript)
+                    ? fetchBioinfoLibrary(env)
+                    : Promise.resolve(null),
+                ]);
+                const resolvedVoice = resolveKnowledgeSources({
+                  queryText: `${res.transcript} ${intentAnalysis.execution_prompt_fa || ""}`,
+                  contextSeed: res.transcript.slice(0, 600),
+                  kb: kbVoice,
+                  lib: libVoice,
+                });
+                const autoPrompt =
+                  `این متن از ویس آقای مرادی (مدیر اتحاد/آکادمی) است. مستقیماً و بدون مقدمه اضافه، دستور داخل ویس را اجرا کن:\n` +
+                  `«${res.transcript}»` +
+                  (intentAnalysis.execution_prompt_fa ? `\n\nهدف مشخص‌شده: ${intentAnalysis.execution_prompt_fa}` : "");
+                const autoOut = await runConversationalCollab({
+                  env,
+                  userText: autoPrompt,
+                  history: memVoice.history,
+                  repliedMessage: "",
+                  matchedRepos: resolvedVoice.matchedRepos,
+                  matchedCourseContext: resolvedVoice.courseContext,
+                  knowledgeModeTag: resolvedVoice.modeTag,
+                });
+                const finalOut = `${courseNoteBanner}${autoOut}`;
+                await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, finalOut, null, isGroup ? message.message_id : null);
+                const nextHist = [
+                  ...memVoice.history,
+                  { role: "user", text: `[ویس آقای مرادی]: ${res.transcript.slice(0, 1400)}` },
+                  { role: "model", text: finalOut },
+                ].slice(-14);
+                await saveChatMemory(env, chatId, nextHist, finalOut.length >= 120 ? finalOut : res.transcript);
+                return;
+              }
+
+              const inferredSummary = intentAnalysis.action_summary_fa || "آماده‌سازی متن یا جمع‌بندی اجرایی بر اساس صحبت‌های آقای مرادی";
+              const askMsg =
+                `🤔 <b>در این ویس دستور مستقیمی نبود، ولی به نظر می‌رسه منظور آقای مرادی این کاره:</b>\n\n` +
+                `🎯 ${escapeHtml(inferredSummary)}\n\n` +
+                `اگه همینو می‌خوای انجام بدم، یه <b>«آره»</b> یا <b>«بریم»</b> بگو تا بریم تو کارش! (یا اگر چیز دیگه‌ای مدنظرته، همونو بگو.)`;
+              await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, askMsg, null, isGroup ? message.message_id : null);
+              const pendingHist = [
+                ...memVoice.history,
+                { role: "user", text: `[ویس آقای مرادی (بدون دستور مستقیم)]: ${res.transcript.slice(0, 1800)}` },
+                {
+                  role: "model",
+                  text: `${askMsg}\n\n[پیشنهاد اجرایی ذخیره‌شده برای تأیید کاربر: ${intentAnalysis.execution_prompt_fa || inferredSummary}]`,
+                },
+              ].slice(-14);
+              await saveChatMemory(env, chatId, pendingHist, res.transcript);
+              return;
+            }
+
+            // Case B: Other people's voice (or reference not set) — transcribe cleanly
+            const langTag = res.language ? ` | 🌍 زبان: <b>${escapeHtml(res.language)}</b>` : "";
+            const durTag = res.durationSec ? ` | ⏱ ${toPersianDigits(Math.round(res.durationSec))} ثانیه` : "";
+            const engTag = !isGroup && res.enginesUsed?.length ? `\n⚙️ موتور: <code>${escapeHtml(res.enginesUsed.join(" + "))}</code>` : "";
+            const headerHtml = `🎙 <b>رونوشت دقیق ویس</b>${langTag}${durTag}${engTag}\n\n`;
+
+            await sendTelegram(
               env.TELEGRAM_BOT_TOKEN,
               chatId,
-              `${reqDesc}\n\n<code>[▓░░░░░░░░░] ۱۰٪</code>\nدر حال بیدار کردن سرور پردازش...`,
-              gameMarkup,
+              `${headerHtml}${escapeHtml(res.transcript)}`,
+              null,
               isGroup ? message.message_id : null
             );
-            const statusMsgId = statusResp?.result?.message_id ? String(statusResp.result.message_id) : "";
-            const triggered = await triggerGitHubWorkflow(env, {
-              topic: parsed.english_topic,
-              count: String(parsed.count),
-              custom_query: newsPrompt,
-              on_demand: "true",
-              reply_chat_id: chatId,
-              status_message_id: statusMsgId,
-              game_url: gameUrl,
-              mode: "news",
-              edu_images: "false",
-              reply_context: "",
-              aspect_ratio: "post",
-              design_spec: "",
-            });
-            await finalizeDispatchStatus(env.TELEGRAM_BOT_TOKEN, chatId, statusMsgId, reqDesc, triggered, gameMarkup);
-            const nextHist = [
-              ...memVoice.history,
-              { role: "user", text: `[ویس آقای مرادی — درخواست خبر]: ${res.transcript.slice(0, 1200)}` },
-              { role: "model", text: `درخواست ${parsed.count} خبر درباره ${topicLabel} به سرور ارسال شد.` },
-            ].slice(-14);
-            await saveChatMemory(env, chatId, nextHist, res.transcript);
-            return new Response("OK", { status: 200 });
-          }
 
-          if (intentAnalysis.intent_type === "direct_action") {
-            let courseNoteBanner = "";
-            if (intentAnalysis.should_save_course_note && env.CHAT_MEMORY) {
-              const savedCount = await appendCustomCourseNote(env, res.transcript);
-              courseNoteBanner = `📌 <i>این نکته در حافظه دوره آکادمی هم ذخیره شد (تعداد کل: ${toPersianDigits(savedCount)}).</i>\n\n`;
+            const updatedHist = [
+              ...memVoice.history,
+              { role: "user", text: `[ویس کاربر — ${res.language || "خودکار"}]: ${res.transcript.slice(0, 1200)}${rawReqText ? `\n[دستور همراه ویس]: ${rawReqText}` : ""}` },
+              { role: "model", text: res.transcript },
+            ].slice(-14);
+            await saveChatMemory(env, chatId, updatedHist, res.transcript);
+
+            const wantsOnlyTranscribe = !rawReqText || /^(تایپ|تایپش\s*کن|متن|متنش\s*رو\s*بده|متنشو\s*بده|بنویس|رونوشت|transcribe)[!؟.\s]*$/i.test(rawReqText);
+            if (!wantsOnlyTranscribe) {
+              const kbVoice = await fetchAcademyCourses(env);
+              const libVoice = await fetchBioinfoLibrary(env);
+              const resolvedVoice = resolveKnowledgeSources({
+                queryText: rawReqText,
+                contextSeed: res.transcript.slice(0, 600),
+                kb: kbVoice,
+                lib: libVoice,
+              });
+              await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
+              const extraOut = await runConversationalCollab({
+                env,
+                userText: rawReqText,
+                history: updatedHist,
+                repliedMessage: res.transcript.slice(0, 3500),
+                matchedRepos: resolvedVoice.matchedRepos,
+                matchedCourseContext: resolvedVoice.courseContext,
+                knowledgeModeTag: resolvedVoice.modeTag,
+              });
+              await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, extraOut, null, isGroup ? message.message_id : null);
+              const nextHist = [...updatedHist, { role: "model", text: extraOut }].slice(-14);
+              await saveChatMemory(env, chatId, nextHist, extraOut.length >= 120 ? extraOut : res.transcript);
             }
-            const [kbVoice, libVoice] = await Promise.all([
-              fetchAcademyCourses(env),
-              /(منابع|منبع|ریپو|گیت[‌ ]?هاب|ابزار|لینک|کتابخانه|سایر|بقیه|خارج|ترکیب)/i.test(res.transcript)
-                ? fetchBioinfoLibrary(env)
-                : Promise.resolve(null),
-            ]);
-            const resolvedVoice = resolveKnowledgeSources({
-              queryText: `${res.transcript} ${intentAnalysis.execution_prompt_fa || ""}`,
-              contextSeed: res.transcript.slice(0, 600),
-              kb: kbVoice,
-              lib: libVoice,
-            });
-            const autoPrompt =
-              `این متن از ویس آقای مرادی (مدیر اتحاد/آکادمی) است. مستقیماً و بدون مقدمه اضافه، دستور داخل ویس را اجرا کن:\n` +
-              `«${res.transcript}»` +
-              (intentAnalysis.execution_prompt_fa ? `\n\nهدف مشخص‌شده: ${intentAnalysis.execution_prompt_fa}` : "");
-            const autoOut = await runConversationalCollab({
-              env,
-              userText: autoPrompt,
-              history: memVoice.history,
-              repliedMessage: "",
-              matchedRepos: resolvedVoice.matchedRepos,
-              matchedCourseContext: resolvedVoice.courseContext,
-              knowledgeModeTag: resolvedVoice.modeTag,
-            });
-            const finalOut = `${courseNoteBanner}${autoOut}`;
-            await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, finalOut, null, isGroup ? message.message_id : null);
-            const nextHist = [
-              ...memVoice.history,
-              { role: "user", text: `[ویس آقای مرادی]: ${res.transcript.slice(0, 1400)}` },
-              { role: "model", text: finalOut },
-            ].slice(-14);
-            await saveChatMemory(env, chatId, nextHist, finalOut.length >= 120 ? finalOut : res.transcript);
-            return new Response("OK", { status: 200 });
+          } catch (voiceErr) {
+            if (chatId && env.TELEGRAM_BOT_TOKEN) {
+              await sendTelegram(
+                env.TELEGRAM_BOT_TOKEN,
+                chatId,
+                `⚠️ خطا در پردازش ویس:\n<code>${escapeHtml(voiceErr?.message || String(voiceErr))}</code>`,
+                null,
+                isGroup ? message.message_id : null
+              ).catch(() => null);
+            }
           }
+        };
 
-          // Otherwise: conversational_or_implicit — infer Mr. Moradi's intent and ask user before acting!
-          const inferredSummary = intentAnalysis.action_summary_fa || "آماده‌سازی متن یا جمع‌بندی اجرایی بر اساس صحبت‌های آقای مرادی";
-          const askMsg =
-            `🤔 <b>در این ویس دستور مستقیمی نبود، ولی به نظر می‌رسه منظور آقای مرادی این کاره:</b>\n\n` +
-            `🎯 ${escapeHtml(inferredSummary)}\n\n` +
-            `اگه همینو می‌خوای انجام بدم، یه <b>«آره»</b> یا <b>«بریم»</b> بگو تا بریم تو کارش! (یا اگر چیز دیگه‌ای مدنظرته، همونو بگو.)`;
-          await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, askMsg, null, isGroup ? message.message_id : null);
-          const pendingHist = [
-            ...memVoice.history,
-            { role: "user", text: `[ویس آقای مرادی (بدون دستور مستقیم)]: ${res.transcript.slice(0, 1800)}` },
-            {
-              role: "model",
-              text: `${askMsg}\n\n[پیشنهاد اجرایی ذخیره‌شده برای تأیید کاربر: ${intentAnalysis.execution_prompt_fa || inferredSummary}]`,
-            },
-          ].slice(-14);
-          await saveChatMemory(env, chatId, pendingHist, res.transcript);
-          return new Response("OK", { status: 200 });
-        }
-
-        // Case B: Other people's voice (or reference not set) — just transcribe normally like before!
-        const langTag = res.language ? ` | 🌍 زبان: <b>${escapeHtml(res.language)}</b>` : "";
-        const durTag = res.durationSec ? ` | ⏱ ${toPersianDigits(Math.round(res.durationSec))} ثانیه` : "";
-        const engTag = !isGroup && res.enginesUsed?.length ? `\n⚙️ موتور: <code>${escapeHtml(res.enginesUsed.join(" + "))}</code>` : "";
-        const headerHtml = `🎙 <b>رونوشت دقیق ویس</b>${langTag}${durTag}${engTag}\n\n`;
-
-        await sendTelegram(
-          env.TELEGRAM_BOT_TOKEN,
-          chatId,
-          `${headerHtml}${escapeHtml(res.transcript)}`,
-          null,
-          isGroup ? message.message_id : null
-        );
-
-        const updatedHist = [
-          ...memVoice.history,
-          { role: "user", text: `[ویس کاربر — ${res.language || "خودکار"}]: ${res.transcript.slice(0, 1200)}${rawReqText ? `\n[دستور همراه ویس]: ${rawReqText}` : ""}` },
-          { role: "model", text: res.transcript },
-        ].slice(-14);
-        await saveChatMemory(env, chatId, updatedHist, res.transcript);
-
-        // If the user also included a follow-up instruction on the voice caption or reply (beyond "transcribe")
-        const wantsOnlyTranscribe = !rawReqText || /^(تایپ|تایپش\s*کن|متن|متنش\s*رو\s*بده|متنشو\s*بده|بنویس|رونوشت|transcribe)[!؟.\s]*$/i.test(rawReqText);
-        if (!wantsOnlyTranscribe) {
-          const kbVoice = await fetchAcademyCourses(env);
-          const libVoice = await fetchBioinfoLibrary(env);
-          const resolvedVoice = resolveKnowledgeSources({
-            queryText: rawReqText,
-            contextSeed: res.transcript.slice(0, 600),
-            kb: kbVoice,
-            lib: libVoice,
-          });
-          await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
-          const extraOut = await runConversationalCollab({
-            env,
-            userText: rawReqText,
-            history: updatedHist,
-            repliedMessage: res.transcript.slice(0, 3500),
-            matchedRepos: resolvedVoice.matchedRepos,
-            matchedCourseContext: resolvedVoice.courseContext,
-            knowledgeModeTag: resolvedVoice.modeTag,
-          });
-          await sendTelegram(env.TELEGRAM_BOT_TOKEN, chatId, extraOut, null, isGroup ? message.message_id : null);
-          const nextHist = [...updatedHist, { role: "model", text: extraOut }].slice(-14);
-          await saveChatMemory(env, chatId, nextHist, extraOut.length >= 120 ? extraOut : res.transcript);
+        if (ctx && typeof ctx.waitUntil === "function") {
+          ctx.waitUntil(processVoiceTask());
+        } else {
+          await processVoiceTask();
         }
         return new Response("OK", { status: 200 });
       }
@@ -820,7 +935,10 @@ export default {
       }
 
       // 1) Decide if this goes to GitHub Actions (ONLY News requests — News has image generation)
-      const isNewsRequest = !forceEdu && !forceHamfekrCmd && !isPromptHamfekr && (isPromptNews || isExplicitNewsIntent(text, rawReqText, forceNews, isContentReply));
+      const isPollRequest =
+        (!isGroup || allowedList.includes(fromId)) &&
+        Boolean(forcePollCmd || isPromptPoll || isExplicitPollIntent(text, rawReqText));
+      const isNewsRequest = !forceEdu && !forceHamfekrCmd && !isPromptHamfekr && !isPollRequest && (isPromptNews || isExplicitNewsIntent(text, rawReqText, forceNews, isContentReply));
 
       if (isNewsRequest) {
         const parsed = await parseNewsRequest(rawReqText, env);
@@ -869,6 +987,24 @@ export default {
       const pendingForwardedItems = env.CHAT_MEMORY ? await collectPendingForwardItems(env, chatId) : [];
       if (pendingForwardedItems.length > 0 && env.CHAT_MEMORY) {
         await env.CHAT_MEMORY.put(`fwd_cleared_at:${chatId}`, String(Date.now()), { expirationTtl: 3600 });
+        if (isPollRequest) {
+          const compiledFwd = pendingForwardedItems
+            .map((it, idx) => `پیام ${idx + 1} (${it.source}): ${it.text.slice(0, 1200)}`)
+            .join("\n\n");
+          const kbCourses = await fetchAcademyCourses(env);
+          await handlePollCreation({
+            env,
+            chatId,
+            isGroup,
+            replyToMsgId: isGroup ? message.message_id : null,
+            userInstruction: rawReqText,
+            sourceText: compiledFwd,
+            history: mem.history,
+            kb: kbCourses,
+            mem,
+          });
+          return new Response("OK", { status: 200 });
+        }
         await sendTelegram(
           env.TELEGRAM_BOT_TOKEN,
           chatId,
@@ -897,7 +1033,33 @@ export default {
         await saveChatMemory(env, chatId, nextHistory, batchReplyOut, mem.hamfekr_mode);
         return new Response("OK", { status: 200 });
       }
-      const contextSeed = isContentReply ? replyRawText.slice(0, 400) : (mem.last_draft || "").slice(0, 350);
+
+      // 1.5) Telegram Native Poll / Quiz Builder (/poll or natural instruction or from replied text/post)
+      if (isPollRequest) {
+        if (forcePollCmd && !cleanText && !isContentReply) {
+          await sendTelegram(
+            env.TELEGRAM_BOT_TOKEN,
+            chatId,
+            "📊 <b>ساخت نظرسنجی یا کوییز تلگرامی:</b>\nموضوع، گزینه‌های دلخواه، یا متنی که می‌خواهی از رویش نظرسنجی/کوییز بسازم را همین‌جا بفرست (یا روی هر پیام/پستی ریپلای بزن و بنویس <code>/poll</code>):",
+            { force_reply: true, selective: true, input_field_placeholder: "موضوع یا متن برای ساخت Poll..." }
+          );
+          return new Response("OK", { status: 200 });
+        }
+        const kbPoll = await fetchAcademyCourses(env);
+        await handlePollCreation({
+          env,
+          chatId,
+          isGroup,
+          replyToMsgId: isGroup ? message.message_id : null,
+          userInstruction: cleanText || rawReqText,
+          sourceText: isContentReply ? replyRawText.slice(0, 5000) : "",
+          history: mem.history,
+          kb: kbPoll,
+          mem,
+        });
+        return new Response("OK", { status: 200 });
+      }
+      const contextSeed = isContentReply ? replyRawText.slice(0, 400) : "";
 
       const [kbCourses, libCourses] = await Promise.all([
         fetchAcademyCourses(env),
@@ -994,10 +1156,24 @@ function isExplicitNewsIntent(fullText, cleanText, forceNews, isContentReply) {
   if (isContentReply) return false; // Replies refine/discuss the replied post instead of running news search
   const t = `${fullText || ""} ${cleanText || ""}`.trim();
   const hasNewsWord = /(?:^|\s)(خبر|اخبار|خبرهای|خبرها|تازه‌های\s+خبر|جدیدترین\s+خبر|news)(?=\s|$|[!؟،.])/i.test(t);
-  const hasCreateEdu = /(پست|محتوا|اسلاید|کاروسل|آموزش|بنویس|کپشن)/i.test(t);
+  const hasCreateEdu = /(اسلاید|کاروسل|سناریو|کپشن\s*(?:اینستا|تلگرام)|پست\s*آموزشی|محتوای\s*آموزشی)/i.test(t);
   if (hasNewsWord && !hasCreateEdu) return true;
-  // Also catch "۵ تا خبر درباره آموزش X"
-  if (/^(?:\d+|[۰-۹]+)?\s*(تا\s+)?(خبر|اخبار|خبرهای)/i.test(cleanText || "")) return true;
+  if (/(?:^|\s)(?:\d+|[۰-۹]+)\s*(?:تا\s+)?(?:خبر|اخبار|خبرهای)(?=\s|$)/i.test(cleanText || "")) return true;
+  return false;
+}
+
+function isExplicitPollIntent(fullText, cleanText) {
+  const f = String(fullText || "").trim();
+  const c = String(cleanText || "").trim();
+  if (/^\/poll(@\w+)?(?:\s|$)/i.test(f)) return true;
+  const combined = `${f} ${c}`;
+  if (
+    /(?:ساخت|بساز|بسازیم|درست\s*کن|ایجاد\s*کن|بگذار|بذار|طراحی\s*کن|تبدیل\s*(?:کن|به)|دربیار|بده)\s*[\s\S]{0,40}?(?:نظرسنجی|نظر\s*سنجی|پُل|پول|poll|کوییز|کوئیز|آزمون\s*(?:چهار|۴)\s*گزینه)/i.test(combined) ||
+    /(?:نظرسنجی|نظر\s*سنجی|poll|کوییز|کوئیز)\s*[\s\S]{0,40}?(?:بساز|بذار|بگذار|درست\s*کن|ایجاد\s*کن|بده|تبدیل\s*کن|طراحی\s*کن|دربیار)/i.test(combined) ||
+    /^(?:نظرسنجی|نظر\s*سنجی|کوییز|کوئیز|poll)\s+(?:درباره|راجع\s*به|از|با|برای|چند\s*گزینه|چهار\s*گزینه|غیرناشناس)/i.test(c)
+  ) {
+    return true;
+  }
   return false;
 }
 
@@ -1128,7 +1304,9 @@ async function analyzeImageContent(env, imgInfo, userPrompt = "", history = [], 
   }
   const imgB64 = arrayBufferToBase64(imgBuf);
 
-  const acHint = kb?.academy?.name ? `\n(در صورت مرتبط بودن تصویر با دوره‌های آموزشی، مجموعه ما: ${kb.academy.name})` : "";
+  const acHint = /(دوره|طرح\s*ملی|آکادمی|سرفصل)/i.test(userPrompt || "") && kb?.academy?.name
+    ? `\n(مجموعه آموزشی ما: ${kb.academy.name})`
+    : "\n(نکته: مگر اینکه کاربر صریحاً خواسته باشد، تصویر را خودسرانه به دوره‌های آکادمی یا اساتید ربط نده.)";
   const visionPrompt = userPrompt
     ? `کاربر این تصویر را ارسال کرده و این درخواست/سؤال را نوشته است:\n«${userPrompt}»\n\n` +
       "۱. ابتدا تمام متن‌های قابل مشاهده داخل تصویر (فارسی، انگلیسی، اعداد، تاریخ‌ها، کدها، لینک‌ها یا جداول) را با دقت کامل بخوان و استخراج کن.\n" +
@@ -1357,20 +1535,28 @@ async function clearMoradiVoiceRef(env) {
 }
 
 async function verifyMoradiSpeaker(env, moradiRef, mimeType, audioB64) {
-  const samples = Array.isArray(moradiRef?.samples) ? moradiRef.samples.filter((s) => s?.b64).slice(0, 6) : [];
-  if (!samples.length || !audioB64 || !getGeminiKeys(env).length) {
-    return { isMoradi: false, confidence: "low" };
+  const allSamples = Array.isArray(moradiRef?.samples) ? moradiRef.samples.filter((s) => s?.b64) : [];
+  if (!allSamples.length || !audioB64 || !getGeminiKeys(env).length) {
+    return { isMoradi: false, confidence: "low", similarityScore: 0 };
   }
+  // Pick up to 3 diverse reference samples (first, middle, last) to keep audio tokens & latency under 5s
+  const samples =
+    allSamples.length <= 3
+      ? allSamples
+      : [allSamples[0], allSamples[Math.floor(allSamples.length / 2)], allSamples[allSamples.length - 1]];
+
   const verifyPrompt =
-    "You are performing strict multi-reference speaker verification.\n" +
-    `The ${samples.length} reference audio clips above are verified voice samples of آقای مرادی (Mr. Moradi) across different tones, pitch levels, and loudness.\n` +
-    "The FINAL audio clip is a newly received voice recording to verify.\n" +
-    "Compare vocal timbre, pitch register, resonance, speaking cadence, articulation, and Persian accent against the reference set.\n" +
-    "Rules:\n" +
-    "- Set is_same_speaker=true ONLY if the speaker in the final incoming audio is clearly the SAME person (آقای مرادی) heard across the reference clips.\n" +
-    "- A person's tone, volume, or speed may vary (calm vs energetic), so match core vocal identity across the multi-tone references.\n" +
-    "- If the final incoming audio is a different person (different gender, noticeably different pitch/timbre/age) or too short/noisy (<1.5s of speech) to verify reliably, set is_same_speaker=false.\n" +
-    "- Be strict against false positives so other speakers are never misidentified as Mr. Moradi.\n" +
+    "You are performing calibrated speaker verification across real-world Telegram voice recordings.\n" +
+    `The ${samples.length} reference clips above are verified voice samples of آقای مرادی (Mr. Moradi).\n` +
+    "The FINAL audio clip is an incoming voice message to verify.\n\n" +
+    "How to evaluate accurately:\n" +
+    "- Compare ONLY core biological vocal identity: vocal-tract timbre/texture (warmth, rasp, chest/nasal resonance), fundamental pitch register, vowel/consonant articulation, and natural Persian speech cadence.\n" +
+    "- IMPORTANT: Reference clips and incoming Telegram messages may use different microphones, room acoustics, distance, compression, volume, speed, or emotional tone (calm vs energetic). IGNORE recording/mic/room differences and evaluate the underlying human voice!\n" +
+    "- Do NOT assume two speakers match merely because both are adult male Persian speakers; check whether it truly sounds like the SAME vocal cords.\n\n" +
+    "Scoring & Decision Rubric:\n" +
+    "- `similarity_score` (1-10): 1-4 = clearly a different person (different gender, noticeably higher/lower baseline pitch, younger/older voice, or clearly distinct timbre); 5-6 = uncertain, noisy, or ambiguous; 7-10 = clearly the same vocal identity as آقای مرادی across timbre, pitch register, and articulation.\n" +
+    "- Set `is_same_speaker=true` and `confidence=\"high\"` (or \"medium\" if mild room noise) when `similarity_score >= 7`.\n" +
+    "- If the voice is female, clearly different timbre/pitch/age, or too noisy/short to hear speech clearly, set `is_same_speaker=false` and `confidence=\"low\"`.\n" +
     "Return JSON only.";
 
   const parts = [];
@@ -1384,7 +1570,7 @@ async function verifyMoradiSpeaker(env, moradiRef, mimeType, audioB64) {
 
   const res = await callGeminiMultiKey(
     env,
-    ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash-lite", "gemini-2.5-flash"],
+    ["gemini-3.8-flash", "gemini-2.5-flash", "gemini-3.6-flash"],
     [{ role: "user", parts }],
     null,
     {
@@ -1393,26 +1579,33 @@ async function verifyMoradiSpeaker(env, moradiRef, mimeType, audioB64) {
       responseSchema: {
         type: "OBJECT",
         properties: {
+          observed_differences: { type: "STRING" },
+          similarity_score: { type: "INTEGER" },
           is_same_speaker: { type: "BOOLEAN" },
           confidence: { type: "STRING", enum: ["high", "medium", "low"] },
-          reason: { type: "STRING" },
         },
-        required: ["is_same_speaker", "confidence"],
+        required: ["observed_differences", "similarity_score", "is_same_speaker", "confidence"],
       },
     },
-    13000,
-    6
+    12000,
+    4
   );
   if (res?.text) {
     try {
       const p = JSON.parse(res.text);
+      const score = Number(p.similarity_score || 0);
+      const conf = p.confidence || "low";
+      const isMatch =
+        Boolean(p.is_same_speaker) &&
+        ((conf === "high" && score >= 6) || (conf === "medium" && score >= 7));
       return {
-        isMoradi: Boolean(p.is_same_speaker) && p.confidence !== "low",
-        confidence: p.confidence || "low",
+        isMoradi: isMatch,
+        confidence: conf,
+        similarityScore: score,
       };
     } catch (_) {}
   }
-  return { isMoradi: false, confidence: "low" };
+  return { isMoradi: false, confidence: "low", similarityScore: 0 };
 }
 
 async function analyzeMoradiTranscript(env, transcript) {
@@ -1547,11 +1740,15 @@ async function transcribeVoiceBeastMode(env, audioInfo, moradiRef = null) {
     }
   }
 
-  // Run speaker verification (if reference saved) in parallel with transcription polish/fallback
-  const verifyPromise =
-    moradiRef?.samples?.length && canBase64 && getGeminiKeys(env).length
-      ? verifyMoradiSpeaker(env, moradiRef, mimeType, audioB64)
-      : Promise.resolve({ isMoradi: false, confidence: "low" });
+  // Run speaker verification (if reference saved and audio is >= 2s) in parallel with transcription polish/fallback
+  const canVerifySpeaker =
+    moradiRef?.samples?.length &&
+    canBase64 &&
+    getGeminiKeys(env).length &&
+    (!durationSec || durationSec >= 2);
+  const verifyPromise = canVerifySpeaker
+    ? verifyMoradiSpeaker(env, moradiRef, mimeType, audioB64)
+    : Promise.resolve({ isMoradi: false, confidence: "low", similarityScore: 0 });
 
   let finalTranscript = whisperText;
   if (whisperText) {
@@ -1979,9 +2176,8 @@ async function runHamfekrCouncil(env, systemPrompt, oaiMessages, geminiContents,
 
   const synthSystem =
     `${systemPrompt}\n\n` +
-    "اکنون تو نقش «سردبیر و جمع‌بندی‌کننده نهایی شورای همفکر» را داری. " +
-    "پیشنهادهای چند هوش مصنوعی مختلف را می‌بینی: بهترین ایده‌ها، دقیق‌ترین نکات علمی و قوی‌ترین جملات همه را با هم تلفیق کن، " +
-    "تکرارها و حاشیه‌ها را حذف کن و یک پاسخ واحدِ فوق‌العاده تمیز و پخته به قالب HTML استاندارد تلگرام بساز.";
+    "اکنون تو نقش «سردبیر و ویراستار ارشد فارسی در شورای همفکر» را داری. " +
+    "پیشنهادهای چند هوش مصنوعی را می‌بینی: بهترین ایده‌ها و دقیق‌ترین نکات علمی را نگه دار، حشو و تکرار را حذف کن، و متن نهایی را با جمله‌های کوتاهِ خوش‌خوان، افعال معلوم و پویا، نیم‌فاصله دقیق، و ضرباهنگ طبیعی فارسی بازنویسی و یکدست کن طوری که خواننده در موبایل بدون هیچ سختی یا لکنتی تا انتها بخواند.";
 
   const opinionsBlock = valid
     .map((p, idx) => `=== نظر همفکر ${toPersianDigits(idx + 1)} (${p.name}) ===\n${p.text.slice(0, 2600)}`)
@@ -2087,31 +2283,73 @@ async function parseNewsRequest(text, env) {
   };
 }
 
-async function runConversationalCollab({ env, userText, history, repliedMessage, matchedRepos, matchedCourseContext, knowledgeModeTag, useHamfekr = false }) {
-  const systemPrompt = `تو همکار و مشاور محتواسازی «آکادمی بیوانفورماتیک ایران» (به مدیریت معین شیرین‌کام) هستی.
-کاربر مثل یک همکار واقعی با تو گپ می‌زند تا روی ایده، متن آموزشی، اصلاح پست، یا جمع‌بندی نهایی به نتیجه برسد.
+function detectCollabStyleTag(userText, hasCourseContext) {
+  const q = String(userText || "");
+  const isInsta = /(کپشن\s*اینستا|اینستاگرام|اینستاگرامی|پست\s*اینستا|کپشن\s*ریلز|کپشن\s*کاروسل|\binstagram\b)/i.test(q);
+  const isTelegram = /(کپشن\s*تلگرام|پست\s*تلگرام|پست\s*تلگرامی|پست\s*کانال|کپشن\s*کانال|\btelegram\b)/i.test(q);
+  const isScenario = /(سناریو|اسکریپت|ریلز|ویدیو\s*کوتاه|تیزر|استوری[‌ ]?بورد|اسلاید\s*کاروسل|کاروسل)/i.test(q);
 
-اصول قطعی رفتار و لحن تو:
-1. **مکالمهٔ طبیعی و منعطف (ضد قالب تکراری):** همیشه یک فرم تکراری تحویل نده! دقیقاً به همان چیزی جواب بده که کاربر الان از تو می‌خواهد (اگر سؤال پرسید جواب بده، اگر پیش‌نویس خواست بده، اگر گفت بند دوم را عوض کن فقط همان را بهتر کن، اگر گفت نهاییش کن نسخه نهایی را آماده کن).
-2. **سبک نوشتار وقتی متن آموزشی/پست می‌نویسی:**
-   - **خیلی کوتاه، کوبنده، موردی (۱، ۲، ۳...)، واضح، غیرمبهم و کاملاً مفهوم.**
-   - **کمتر تخصصی و قابل فهم:** اصطلاحات سنگین دانشگاهی یا کلمات انگلیسیِ توضیح‌داده‌نشده نیاور؛ اصل مفهوم را مستقیم و شفاف بگو (بدون داستان‌سرایی دور از موضوع و بدون مقدمه‌چینی اضافی).
-   - **ضد زرد و ضد کلیشه:** جملات زرد مثل «معجزه»، «باورنکردنی»، «انفجار علم» اکیداً ممنوع. لحن علمیِ تمیز، باوقار و خودمونی باشد.
-   - **ایموجی به‌جا:** از ایموجی‌های تمیز (🧬 🔹 💡 ⚡️ 🎯) برای خوانایی استفاده کن که متن خشک نباشد.
-3. **تلگرام vs اینستاگرام:**
-   - پیش‌فرض تلگرامی است (کوتاه و شفاف، ولی دقیق).
-   - اگر کاربر گفت «اینستاگرامی» یا «اسلاید»: خطوط بسیار کوتاه و + یک کپشن خیلی کوتاه (نهایتاً ۳–۴ خط + هشتگ).
-4. **انتخاب هوشمند منبع و اطاعت دقیق از دستور کاربر:**
-   - **قانون طلایی:** هرگز خودسرانه فقط به یک منبع قفل نشو؛ دقیقاً مطابق دستور کاربر عمل کن:
-     • اگر فقط [اطلاعات رسمی دوره‌ها...] داده شده و کاربر به دوره خودتان اشاره کرده: دقیقاً طبق سرفصل‌ها، ساعات، ابزارها و اساتید واقعی آکادمی بنویس (بدون جعل اسم یا عدد).
-     • اگر کاربر به «بقیه منابع / منابع بیرونی / گیت‌هاب / منابع علمی دیگه» اشاره کرده (یا اصلاً اشاره‌ای به دوره نکرده): از دانش علمی خودت و [منابع واقعی کتابخانه گیت‌هاب] کمک بگیر و پای دوره را بی‌دلیل وسط نکش.
-     • اگر کاربر خواسته «ترکیبی از هر دو» باشد: سرفصل/جزئیات واقعی دوره خودتان را هوشمندانه با ابزارها و منابع تکمیلی گیت‌هاب/علمی ترکیب کن.
-     • **هر قید، فرمت، لحن یا خواسته‌ای که کاربر الان مشخص کرده بر همه چیز اولویت مطلق دارد.**
-5. **امضا و منابع:**
-   - امضای آکادمی (⭕️ معین شیرین کام / آکادمی بیوانفورماتیک ایران 🖥⭐️ / @ir_bioinformtic_academy) را **فقط وقتی کاربر گفت نهایی کن / با امضا / آماده انتشار** اضافه کن، نه وسط چت عادی!
-   - هرگز اسم ریپوی گیت‌هاب از خودت نساز؛ فقط اگر در کانتکست منابع واقعی داده شده از همان‌ها استفاده کن.
-   - اگر کاربر درخواست تولید تصویر غیرخبری (مثل پوستر، اسلاید گرافیکی یا تصویرسازی آموزشی) داد، شفاف و کوتاه بگو که طراحی گرافیکی و تصویرسازی در این ربات فقط برای **بخش اخبار علمی** فعال است و برای محتوای آموزشی بهترین متن، اسلاید متنی و کپشن را آماده می‌کنی.
-6. **قالب HTML تلگرام:** فقط تگ‌های <b>، <i>، <u>، <blockquote>، <code> و <a href="..."> را به کار ببر (هرگز مارک‌داون ** یا ### یا تگ <br> ننویس).`;
+  const ctaRule = hasCourseContext
+    ? "چون در این پیام کانتکست رسمی دوره آکادمی داده شده، در انتها دعوت کوتاه به دوره آکادمی (و در اینستاگرام کلیدواژه کامنت مثل «طرح ملی») را هوشمندانه قرار بده."
+    : "توجه حیاتی: این موضوع مستقل است و کاربر ارتباطی با دوره نخواسته؛ پس در انتها به هیچ وجه پای دوره، طرح ملی یا اساتید آکادمی را وسط نکش و به جای آن یک پرسش تعاملی یا جمع‌بندی علمی هوشمندانه بگذار.";
+
+  const tags = [];
+  if (isInsta) {
+    tags.push(
+      `[الگوی درخواستی: کپشن اینستاگرام]\n` +
+        `• متن را کاملاً آمادهٔ کپی برای اینستاگرام بنویس (بدون تگ‌های HTML مثل <u> یا <blockquote> و بدون امضای تلگرامی).\n` +
+        `• خط اول: تیتر شفاف با 🔹 (و در صورت نیاز عبارت کلیدی انگلیسی داخل پرانتز).\n` +
+        `• بدنه: ۱ تا ۲ پاراگراف کوتاه، روان و قابل فهم (یا بولت‌های کوتاه ✅) با فاصله‌گذاری تمیز بین پاراگراف‌ها.\n` +
+        `• انتها: ${ctaRule}\n` +
+        `• خط آخر: ۴ تا ۷ هشتگ فارسی/تخصصی مرتبط (مثل #بیوانفورماتیک #زیست_فناوری ...).`
+    );
+  } else if (isTelegram) {
+    tags.push(
+      `[الگوی درخواستی: کپشن / پست تلگرام]\n` +
+        `• تیتر قلاب‌دار با 🧬 یا 🔑 داخل <b>...</b> و تأکید بخش کلیدی با <u>...</u>.\n` +
+        `• ۱ تا ۲ خط معرفی کوبنده و شفاف با ✅ یا ⚠️.\n` +
+        `• نکات یا کاربردهای کلیدی را با بولت‌های 🔺 یا 🔹 داخل <blockquote>...</blockquote> بگذار.\n` +
+        `• انتها: ${ctaRule}`
+    );
+  }
+  if (isScenario) {
+    tags.push(
+      `[الگوی درخواستی: سناریونویسی حرفه‌ای]\n` +
+        `• ساختار حرفه‌ای ارائه بده: 🎯 هدف و زاویه علمی | 🪝 قلاب ۳ ثانیه اول (بدون زردنویسی) | 🎬 جدول/پلان صحنه‌به‌صحنه (زمان یا شماره اسلاید + تصویر/متن روی صفحه + گفتار دقیق و طبیعی) | 📌 پایان و CTA هوشمند.\n` +
+        `• ${ctaRule}`
+    );
+  }
+  return tags.join("\n\n");
+}
+
+async function runConversationalCollab({ env, userText, history, repliedMessage, matchedRepos, matchedCourseContext, knowledgeModeTag, useHamfekr = false }) {
+  const systemPrompt = `تو همکار ارشد علمی، ویراستار حرفه‌ای فارسی، استراتژیست محتوا و متخصص بیوانفورماتیک در «آکادمی بیوانفورماتیک ایران» هستی.
+کاربر مثل یک همکار حرفه‌ای با تو گپ می‌زند تا به بهترین متن علمی، کپشن اینستاگرام/تلگرام، سناریوی ویدیو/کاروسل، ویراست/بازنویسی جذاب یا تحلیل تخصصی برسد.
+
+اصول قطعی رفتار، ویراستاری و سبک نوشتار تو:
+1. **مکالمهٔ طبیعی و منعطف (ضد قالب تکراری):** دقیقاً به همان چیزی جواب بده که کاربر الان از تو می‌خواهد (اگر سؤال علمی پرسید دقیق جواب بده، اگر کپشن یا سناریو خواست همان را بساز، اگر متن داد و گفت ویراست/بازنویسی کن، همان متن را حرفه‌ای و خواندنی کن).
+2. **ویراست، نگارش حرفه‌ای و روان فارسی (بسیار مهم — متن نباید خشک یا ترجمه‌زده باشد):**
+   - **جمله‌بندی کوتاه و خوش‌نفس:** هر جمله ترجیحاً ۱۰ تا ۱۸ کلمه باشد. جملات تودرتو و چندوجهی را به ۲–۳ جملهٔ کوتاه، سرراست و خوش‌ریتم بشکن تا خواندن در موبایل سریع و لذت‌بخش باشد.
+   - **فعل معلوم و زنده به‌جای نثر کتابیِ سنگین:** به‌جای «مورد بررسی و ارزیابی قرار گرفت» یا «در راستای ارتقای... می‌تواند منجر به بهبود گردد»، بنویس «پژوهشگران بررسی کردند...» یا «این روش کمک می‌کند...».
+   - **مدیریت هوشمند اصطلاحات انگلیسی (ضد به‌هم‌ریختگی RTL):** وسط یک جملهٔ فارسی چند کلمهٔ انگلیسی پشت سر هم نچین که چشم و جهت خط به هم بریزد. اگر اصطلاح انگلیسی لازم است، یک‌بار تمیز داخل پرانتز یا در خط جداگانه بیاور و بقیه متن را با فارسیِ سلیس و معیار بنویس.
+   - **اتصال منطقی و ضرباهنگ جذاب:** بین جمله‌ها با رابط‌های طبیعی («اما نکتهٔ مهم‌تر اینجاست:»، «به زبان ساده،»، «حالا چرا این کشف مهم است؟») پل بزن؛ تکرار واژه‌ها را حذف کن و نیم‌فاصله («می‌شود»، «ها»، «تر»، «ای») و علائم نگارشی را دقیق رعایت کن.
+   - **وقتی کاربر درخواست بازنویسی یا ویراست می‌دهد:** پیام و بار علمی متن را حفظ کن، اما جمله‌بندی را از نو خوش‌آهنگ، پرکشش، شفاف و بی‌لکنت بساز.
+3. **صحت علمی و عمق تخصصی بیوانفورماتیک (حیاتی):**
+   - هرگز عدد، p-value، درصد دقت، حجم نمونه، نام ابزار یا ادعای درمانی از خودت نساز.
+   - مرز دقیق میان مدل‌سازی محاسباتی (in silico)، آزمایش سلولی (in vitro)، مدل حیوانی (in vivo)، کارآزمایی بالینی (Clinical Trial) و مقاله پیش‌چاپ (Preprint) را رعایت کن و بزرگ‌نمایی زرد (مثل «معجزه»، «انفجار علم»، «درمان قطعی») ننویس.
+   - در مباحث تخصصی (NGS، Bulk/scRNA-seq، Metagenomics، AlphaFold/ESMFold، Molecular Docking & MD، Variant Calling، طراحی دارو و زیست‌شناسی سامانه‌ها) از مفاهیم و ابزارهای دقیق و به‌روز علمی (مثل Scanpy، Seurat، DESeq2، QIIME 2، Kraken2، GROMACS، GATK) استفاده کن و در کپشن/متن عمومی، مفهومشان را به زبان ساده باز کن.
+4. **قانون عدم ربط‌دادنِ خودکار به دوره‌ها و اساتید (اکیداً الزامی):**
+   - **هرگز** به‌طور پیش‌فرض متن‌های علمی، آموزشی، کپشن‌ها یا سناریوها را به «دوره‌های آکادمی»، «طرح ملی» یا نام اساتید ربط نده!
+   - **فقط و فقط زمانی** به دوره، سرفصل‌ها، طرح ملی، کلیدواژه «طرح ملی» یا نام مدرسان اشاره کن که در همین پیام بخش «اطلاعات رسمی دوره‌ها» برایت ارسال شده باشد یا کاربر صریحاً خواسته باشد موضوع به دوره ربط داده شود. در غیر این صورت ۱۰۰٪ مستقل، علمی و متمرکز بر خود موضوع بنویس.
+5. **الگوهای تخصصی تولید محتوا (وقتی کاربر کپشن یا سناریو می‌خواهد):**
+   - **کپشن اینستاگرام:** بدون تگ‌های HTML (بدون <b>، <u>، <blockquote> تا مستقیم کپی شود). تیتر با 🔹 (+ معادل انگلیسی در پرانتز در صورت نیاز)، ۱ تا ۲ پاراگراف کوتاهِ خوش‌خوان یا بولت‌های ✅، فاصله‌گذاری تمیز بین هر پاراگراف، در صورت مرتبط بودن/درخواست کاربر دعوت کوتاه دوره با کلیدواژه، وگرنه پایان تعاملی، و در آخر هشتگ‌های مرتبط (#بیوانفورماتیک #هوش_مصنوعی ...).
+   - **کپشن تلگرام:** تیتر قلاب‌دار با 🧬 یا 🔑 با <b> و زیرخط <u>...</u> روی عبارت کلیدی، معرفی کوتاه با ✅ یا ⚠️، بولت‌های 🔺 یا 🔹 داخل <blockquote>...</blockquote>، و در پایان ❓ <b>سؤال تعاملی</b> (یا دعوت دوره فقط اگر کاربر خواسته باشد).
+   - **سناریونویسی (ریلز/ویدیو/کاروسل):** تفکیک شفاف 🎯 زاویه علمی، 🪝 قلاب ۳ ثانیه اول (جذاب ولی صادقانه)، 🎬 پلان‌بندی یا اسلایدبندی (تصویر/متن روی صفحه + گفتار محاوره‌ای-علمیِ روان) و 💡 جمع‌بندی/CTA هوشمند متناسب با موضوع.
+6. **انتخاب هوشمند منبع و امضا:**
+   - فقط از لینک‌های ریپوی گیت‌هاب واقعی داده‌شده در کانتکست استفاده کن و هرگز لینک یا نام مخزن جعلی نساز.
+   - امضای کانال (⭕️ معین شیرین کام / آکادمی بیوانفورماتیک ایران 🖥⭐️ / @ir_bioinformtic_academy) را **فقط وقتی کاربر گفت نهایی کن / با امضا / آماده انتشار** اضافه کن.
+   - اگر کاربر درخواست تولید تصویر غیرخبری (پوستر یا اسلاید گرافیکی آموزشی) داد، کوتاه بگو طراحی تصویر در این ربات فقط برای **بخش اخبار علمی** فعال است و سناریو/متن اسلایدها را عالی آماده می‌کنی.
+7. **قالب خروجی تلگرام:** در پیام‌های تلگرامی (غیر از کپشن اینستاگرام که باید ساده و قابل کپی باشد) فقط از تگ‌های مجاز تلگرام <b>، <i>، <u>، <blockquote>، <code> و <a href="..."> استفاده کن (هرگز مارک‌داون ** یا ### یا <br> ننویس).`;
 
   const contents = [];
   for (const turn of history || []) {
@@ -2124,6 +2362,10 @@ async function runConversationalCollab({ env, userText, history, repliedMessage,
   let currentTurn = userText;
   if (repliedMessage) {
     currentTurn = `پیامی که کاربر روی آن ریپلای زده:\n"""\n${repliedMessage}\n"""\n\nپیام/درخواست فعلی کاربر روی این متن:\n${userText}`;
+  }
+  const styleTag = detectCollabStyleTag(userText, Boolean(matchedCourseContext));
+  if (styleTag) {
+    currentTurn += `\n\n${styleTag}`;
   }
   if (knowledgeModeTag) {
     currentTurn += `\n\n[${knowledgeModeTag}]`;
@@ -2302,7 +2544,9 @@ async function runForwardedBatchAnalysis({ env, items, userInstruction = "", his
     })
     .join("\n\n");
 
-  const acSummary = kb?.academy?.name ? `\n(در صورت نیاز به تطبیق با آکادمی، نام مجموعه: ${kb.academy.name})` : "";
+  const acSummary = /(دوره|طرح\s*ملی|آکادمی|سرفصل)/i.test(userInstruction || "") && kb?.academy?.name
+    ? `\n(در صورت تطبیق درخواستی کاربر، نام مجموعه: ${kb.academy.name})`
+    : "\n(نکته مهم: مگر اینکه کاربر در دستور صریحاً خواسته باشد، این پیام‌ها را خودسرانه به دوره‌های آکادمی، طرح ملی یا اساتید ربط نده.)";
   const systemPrompt = `تو تحلیلگر ارشد محتوا و مشاور علمی «آکادمی بیوانفورماتیک ایران» هستی.
 کاربر ${toPersianDigits(totalCount)} پیام/پست طولانی را از کانال(ها) برای تو فوروارد کرده است تا همه را دقیق بخوانی، تحلیل کنی و یک پاسخ یکپارچه و حرفه‌ای بدهی.${acSummary}
 
@@ -2679,11 +2923,12 @@ function findMatchingCourseContext(kb, queryText) {
   ];
 
   const stopWords = new Set([
-    "دکتر", "مهندس", "استاد", "اساتید", "مدرس", "دوره", "بخش", "جلسه", "ساعت", "سرفصل", "سرفصلها",
+    "دکتر", "مهندس", "استاد", "اساتید", "مدرس", "مدرسین", "دوره", "دوره‌ها", "بخش", "جلسه", "ساعت", "سرفصل", "سرفصلها",
     "درس", "کدوم", "کدام", "میده", "میدهد", "چیا", "چیست", "هست", "داره", "داری", "کن", "بساز",
     "بنویس", "معرفی", "پست", "استوری", "اسلاید", "کارگاه", "طرح", "ملی", "برای", "درباره", "روی",
     "این", "های", "ها", "که", "با", "از", "به", "را", "رو", "در", "تا", "بر", "یا", "یک", "یه", "ما", "خودمون", "هم",
-    "دانشگاه", "تهران", "ایران", "بیوانفورماتیک", "دکتری", "دانشیار", "استادیار", "علوم", "پزشکی"
+    "دانشگاه", "تهران", "ایران", "بیوانفورماتیک", "دکتری", "دانشیار", "استادیار", "علوم", "پزشکی",
+    "محمد", "علی", "حسین", "رضا", "امیر", "مهدی", "سارا", "زهرا", "مریم", "احمد", "حسن", "خانم", "آقای"
   ]);
   const tokens = q
     .replace(/ي/g, "ی")
@@ -2694,20 +2939,22 @@ function findMatchingCourseContext(kb, queryText) {
   const scored = [];
   let instructorMatched = false;
   for (const m of allTaggedMods) {
-    const instText = (m.instructors || []).map((i) => `${i.name} ${i.bio}`).join(" ");
-    const normInst = instText.toLowerCase().replace(/ي/g, "ی").replace(/ك/g, "ک");
+    const instNameText = (m.instructors || []).map((i) => i.name || "").join(" ");
+    const instFullText = (m.instructors || []).map((i) => `${i.name} ${i.bio}`).join(" ");
+    const normInstName = instNameText.toLowerCase().replace(/ي/g, "ی").replace(/ك/g, "ک");
+    const instNameParts = new Set(normInstName.split(/[\s‌-]+/).filter((p) => p.length >= 4 && !stopWords.has(p)));
     const normTitle = (m.title || "").toLowerCase().replace(/ي/g, "ی").replace(/ك/g, "ک");
-    const blob = `${m.title} ${instText} ${m.schedule || ""} ${(m.syllabus || []).join(" ")} ${(m.tools || []).join(" ")}`
+    const blob = `${m.title} ${instFullText} ${m.schedule || ""} ${(m.syllabus || []).join(" ")} ${(m.tools || []).join(" ")}`
       .toLowerCase()
       .replace(/ي/g, "ی")
       .replace(/ك/g, "ک");
     let sc = 0;
     for (const t of tokens) {
-      if (t.length >= 3 && normInst.includes(t)) {
+      if (t.length >= 4 && instNameParts.has(t)) {
         instructorMatched = true;
       }
       if (blob.includes(t)) {
-        if (normInst.includes(t)) sc += 8;
+        if (normInstName.includes(t)) sc += 8;
         else if (normTitle.includes(t)) sc += 6;
         else sc += 2;
       }
@@ -2717,7 +2964,7 @@ function findMatchingCourseContext(kb, queryText) {
   }
   scored.sort((a, b) => b.sc - a.sc);
 
-  const generalCourseIntent = /(دوره|طرح\s*ملی|سرفصل|سرفصل[‌ ]?ها|اساتید|استاد|مدرس|کارگاه|گام\s*اول|گام\s*دوم|گام\s*سوم|مقدمات|فوق\s*جامع|ثبت[‌ ]?نام|اقساط|شهریه|تخفیف|گواهی|مدرک|کارآموزی|بورسیه|پروژه|پروژه[‌ ]?ها|پیش[‌ ]?نیاز|تقویم|زمان[‌ ]?بندی|تاریخ|شروع|پایان|پشتیبانی|مادام[‌ ]?العمر|طراحی\s*دارو|کولورکتال|آکادمی|خودمون|کتابچه)/i.test(q);
+  const generalCourseIntent = /(طرح\s*ملی|آکادمی\s*بیوانفورماتیک|کتابچه\s*(?:دوره|طرح)|گام\s*(?:اول|دوم|سوم|۱|۲|۳)|فوق\s*جامع|بیوکان|دوره[‌ ]?(?:های|ی)?\s*(?:آکادمی|خودمون|ما|طرح|بیوانفورماتیک)|سرفصل[‌ ]?(?:های)?\s*(?:دوره|آکادمی|خودمون|ما|طرح)|اساتید\s*(?:دوره|آکادمی|خودمون|ما|طرح)|مدرس(?:ین|های)?\s*(?:دوره|آکادمی|خودمون|طرح)|کارآموزی\s*(?:دوره|آکادمی|طرح)|ثبت[‌ ]?نام\s*(?:دوره|آکادمی|طرح)|شهریه\s*(?:دوره|طرح)|اقساط\s*(?:دوره|طرح)|بورسیه\s*(?:دوره|آکادمی|طرح)|تخفیف\s*(?:دوره|طرح)|پشتیبانی\s*(?:دوره|آکادمی|مادام)|(?:ربط|متصل|ارجاع|دعوت|تبلیغ)\s*(?:بده|کن)?\s*(?:به\s*)?(?:دوره|طرح)|با\s*دعوت\s*(?:به\s*)?دوره|کلمه\s*طرح\s*ملی|\/course|\/edu)/i.test(q);
   if (!generalCourseIntent && !instructorMatched) {
     return null;
   }
@@ -2803,8 +3050,10 @@ function resolveKnowledgeSources({ queryText, contextSeed = "", kb = null, lib =
   const excludeCourse = /(بدون\s*(?:اشاره\s*به\s*)?دوره|ربطی\s*به\s*دوره\s*ندار|از\s*دوره\s*(?:ما\s*)?(?:نگو|نیار|استفاده\s*نکن)|فقط\s*(?:منابع\s*دیگه|بقیه\s*منابع|منابع\s*بیرونی|گیت[‌ ]?هاب))/i.test(q);
   const wantsExternal = /(منابع|منبع|بقیه\s*منابع|سایر\s*منابع|منابع\s*دیگه|منابع\s*بیرونی|کتابخانه|ریپو|ریپوها|گیت[‌ ]?هاب|مخزن|لینک|ابزارهای\s*دیگه|تکمیلی)/i.test(q);
   const wantsHybrid = /(ترکیب|ترکیبی|هر\s*دو|هردو|هم\s+از\s+دوره.*هم|هم\s+سرفصل.*هم|در\s*کنار\s*(?:دوره|سرفصل)|به\s*اضافه\s*منابع)/i.test(q);
+  const isEditingCourseReply = Boolean(contextSeed) && /(اصلاح|ویرایش|کوتاه[‌ ]?تر|بلندتر|بهتر|ادامه|تکمیل|بسط|عوض\s*کن|دوباره)/i.test(q);
 
-  const courseContext = (!excludeCourse && kb) ? findMatchingCourseContext(kb, combinedSeed) : null;
+  const courseQueryTarget = isEditingCourseReply ? combinedSeed : q;
+  const courseContext = (!excludeCourse && kb) ? findMatchingCourseContext(kb, courseQueryTarget) : null;
   const shouldFetchRepos = Boolean(lib) && (excludeCourse || wantsExternal || wantsHybrid);
   const matchedRepos = shouldFetchRepos ? findMatchingRepos(lib, combinedSeed) : null;
 
@@ -2812,14 +3061,14 @@ function resolveKnowledgeSources({ queryText, contextSeed = "", kb = null, lib =
   if (excludeCourse) {
     modeTag = "حالت درخواستی کاربر: فقط از منابع علمی و کتابخانه گیت‌هاب استفاده کن و پای دوره آکادمی را وسط نکش.";
   } else if (wantsHybrid || (courseContext && matchedRepos)) {
-    const finalCourseCtx = courseContext || (kb ? findMatchingCourseContext(kb, `دوره ${combinedSeed}`) : null);
+    const finalCourseCtx = courseContext || (kb ? findMatchingCourseContext(kb, `طرح ملی ${courseQueryTarget}`) : null);
     return {
       courseContext: finalCourseCtx,
       matchedRepos,
       modeTag: "حالت درخواستی کاربر: ترکیبی هوشمندانه از اطلاعات دوره آکادمی + سایر منابع علمی و گیت‌هاب — هر دو را مطابق دستور کاربر تلفیق کن.",
     };
   } else if (courseContext) {
-    modeTag = "حالت درخواستی کاربر: منطبق بر دوره و سرفصل‌های خود آکادمی (دقیقاً از همین اطلاعات رسمی استفاده کن و دستور کاربر را مو به مو اجرا کن).";
+    modeTag = "حالت درخواستی کاربر: کاربر صریحاً درباره دوره/اساتید آکادمی پرسیده یا خواسته محتوا به دوره مرتبط شود — از همین اطلاعات رسمی استفاده کن.";
   } else if (matchedRepos) {
     modeTag = "حالت درخواستی کاربر: استفاده از سایر منابع علمی و کتابخانه گیت‌هاب آکادمی.";
   }
@@ -3072,6 +3321,7 @@ async function registerTelegramCommands(botToken, env = null) {
   if (!botToken) return { ok: false, error: "Missing botToken" };
   const commands = [
     { command: "menu", description: "🎛 منوی پیشرفته و دکمه‌های انتخاب دستورات" },
+    { command: "poll", description: "📊 ساخت نظرسنجی یا کوییز تلگرامی از هر متن/دستور" },
     { command: "hamfekr", description: "🤝 شورای همفکر چندمدله (روشن/خاموش یا سؤال)" },
     { command: "models", description: "🤖 وضعیت اتصال APInex و لیست مدل‌های رایگان" },
     { command: "news", description: "📰 خبر علمی زنده + تصویر خبر (مثلاً /news CRISPR)" },
@@ -3175,6 +3425,7 @@ async function buildAdvancedMenuPayload(env, chatId, isGroup, gameUrl, page = "m
   const html =
     `🎛 <b>منوی پیشرفته ربات آکادمی بیوانفورماتیک ایران</b>\n${stateLine}\n\n` +
     `<b>دستورات اصلی (با توضیح کاربرد هر دستور):</b>\n\n` +
+    `• <code>/poll</code> — <b>ساخت نظرسنجی و کوییز (Poll):</b> از هر دستور یا متنی که بدهید نظرسنجی عادی، چندگزینه‌ای، غیرناشناس یا کوییز آموزشی با پاسخ صحیح می‌سازد.\n` +
     `• <code>/hamfekr</code> — <b>شورای همفکر چندمدله:</b> چند هوش مصنوعی (Gemini 4 + DeepSeek V4.1 + GPT 6 + جمع‌بندی Claude 4.6) هم‌زمان همفکری می‌کنند و پخته‌ترین جواب را می‌دهند.\n` +
     `• <code>/models</code> — <b>وضعیت هوش مصنوعی‌ها:</b> تست زنده کلید APInex (۲۵M توکن روزانه) و لیست مدل‌های رایگان فعال.\n` +
     `• <code>/news</code> — <b>دریافت خبر علمی زنده:</b> رصد ۴۰ پایگاه معتبر و ساخت خبر قلاب‌دار + تصویر اختصاصی (مثلاً <code>/news پاروویروس</code>).\n` +
@@ -3191,19 +3442,20 @@ async function buildAdvancedMenuPayload(env, chatId, isGroup, gameUrl, page = "m
         },
       ],
       [
+        { text: "📊 ساخت نظرسنجی / کوییز", callback_data: "cb:prompt_poll" },
         { text: "🤝 پرسش از شورای همفکر", callback_data: "cb:prompt_hamfekr" },
+      ],
+      [
         { text: "🤖 وضعیت مدل‌های AI", callback_data: "cb:models" },
-      ],
-      [
         { text: "📰 ۵ خبر علمی فوری", callback_data: "cb:news_5" },
+      ],
+      [
         { text: "🔍 خبر موضوعی دلخواه", callback_data: "cb:prompt_news" },
-      ],
-      [
         { text: "🎓 سرفصل‌های آکادمی", callback_data: "cb:course" },
-        { text: "✨ شروع بحث جدید", callback_data: "cb:new_chat" },
       ],
       [
-        { text: "⚙️ ابزارهای پیشرفته (صدا، عکس، دوره، سرور) ▸", callback_data: "cb:menu_more" },
+        { text: "✨ شروع بحث جدید", callback_data: "cb:new_chat" },
+        { text: "⚙️ ابزارهای پیشرفته ▸", callback_data: "cb:menu_more" },
       ],
     ],
   };
@@ -3377,6 +3629,17 @@ async function handleCallbackQuery(env, cb, gameUrl) {
     return;
   }
 
+  if (data === "cb:prompt_poll") {
+    await answerCallbackQuery(botToken, cbId);
+    await sendTelegram(
+      botToken,
+      chatId,
+      "📊 <b>ساخت نظرسنجی یا کوییز تلگرامی:</b>\nموضوع، گزینه‌های دلخواه، یا متنی که می‌خواهی از رویش نظرسنجی/کوییز بسازم را همین‌جا بفرست (می‌توانی بگویی چندگزینه‌ای، غیرناشناس یا کوییز با جواب درست باشد):",
+      { force_reply: true, selective: true, input_field_placeholder: "مثلاً: نظرسنجی ساعت وبینار یا متن کوییز..." }
+    );
+    return;
+  }
+
   if (data === "cb:prompt_setcourse") {
     await answerCallbackQuery(botToken, cbId);
     await sendTelegram(
@@ -3409,6 +3672,227 @@ async function handleCallbackQuery(env, cb, gameUrl) {
   }
 
   await answerCallbackQuery(botToken, cbId);
+}
+
+async function sendTelegramPoll(botToken, chatId, poll, replyToMsgId = null) {
+  const question = String(poll?.question || "").trim().slice(0, 295);
+  const options = (Array.isArray(poll?.options) ? poll.options : [])
+    .map((o) => String(typeof o === "string" ? o : o?.text || "").trim().slice(0, 98))
+    .filter(Boolean);
+  // Deduplicate options preserving order
+  const uniqueOpts = [...new Set(options)].slice(0, 10);
+  if (!question || uniqueOpts.length < 2) {
+    return { ok: false, description: "سؤال یا حداقل ۲ گزینه معتبر برای ساخت نظرسنجی آماده نشد." };
+  }
+
+  const isQuiz = poll?.type === "quiz" && Number.isInteger(poll?.correct_option_id) && poll.correct_option_id >= 0 && poll.correct_option_id < uniqueOpts.length;
+  const body = {
+    chat_id: chatId,
+    question,
+    options: uniqueOpts,
+    is_anonymous: typeof poll?.is_anonymous === "boolean" ? poll.is_anonymous : true,
+    type: isQuiz ? "quiz" : "regular",
+    allows_multiple_answers: !isQuiz && Boolean(poll?.allows_multiple_answers),
+  };
+  if (isQuiz) {
+    body.correct_option_id = poll.correct_option_id;
+    const exp = String(poll?.explanation || "").trim().slice(0, 195);
+    if (exp) body.explanation = exp;
+  }
+  if (replyToMsgId) body.reply_to_message_id = replyToMsgId;
+
+  const resp = await fetch(`https://api.telegram.org/bot${botToken}/sendPoll`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+  });
+  let data = null;
+  try { data = await resp.json(); } catch (_) {}
+  if (!data?.ok && replyToMsgId) {
+    delete body.reply_to_message_id;
+    const retry = await fetch(`https://api.telegram.org/bot${botToken}/sendPoll`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+    try { data = await retry.json(); } catch (_) {}
+  }
+  return data || { ok: false, description: "Telegram sendPoll error" };
+}
+
+async function buildPollsFromPrompt(env, userInstruction, sourceText = "", history = [], kb = null) {
+  const courseCtx = kb ? findMatchingCourseContext(kb, `${userInstruction} ${sourceText.slice(0, 400)}`) : null;
+  const sysPrompt =
+    "تو طراح حرفه‌ای نظرسنجی (Poll) و کوییز تلگرامی هستی.\n" +
+    "کاربر به تو یک دستور، موضوع، گزینه یا متن طولانی می‌دهد تا دقیقاً مطابق خواسته‌اش یک یا چند نظرسنجی/کوییز استاندارد تلگرام بسازی.\n\n" +
+    "قوانین قطعی:\n" +
+    "1. محدودیت‌های رسمی تلگرام را دقیق رعایت کن:\n" +
+    "   - question: حداکثر ۲۸۰ کاراکتر (شفاف، روان و جذاب، بدون تگ HTML).\n" +
+    "   - options: آرایه بین ۲ تا ۱۰ گزینه (هر گزینه کوتاه و واضح، حداکثر ۹۰ کاراکتر؛ بدون تکرار).\n" +
+    "   - اگر کاربر خودِ سؤال یا گزینه‌ها را دقیق مشخص کرده، عین همان‌ها را حفظ کن و فقط مرتبشان کن.\n" +
+    "   - type: اگر کاربر آزمون/کوییز/سؤال تستی با جواب درست خواست (یا متن ورودی سؤال علمی و پاسخ دارد)، بگذار \"quiz\" و شماره اندیس گزینه صحیح (0-based) را در correct_option_id + یک explanation علمی کوتاه (حداکثر ۱۸۰ کاراکتر) بنویس. در غیر این صورت \"regular\" بگذار.\n" +
+    "   - allows_multiple_answers: فقط برای type=\"regular\" وقتی کاربر چندگزینه‌ای/انتخاب چندموردی خواسته true بگذار؛ وگرنه false.\n" +
+    "   - is_anonymous: پیش‌فرض true؛ فقط اگر کاربر گفت غیرناشناس / با اسم / رأی مشخص باشد، false بگذار.\n" +
+    "   - اگر کاربر چند سؤال داده یا خواسته چند نظرسنجی/کوییز بسازی، تا سقف ۵ مورد در آرایه polls برگردان.\n" +
+    'فقط JSON معتبر برگردان: {"polls": [{"question": str, "options": [str], "type": "regular"|"quiz", "is_anonymous": bool, "allows_multiple_answers": bool, "correct_option_id": int, "explanation": str}]}';
+
+  let promptText = `دستور کاربر:\n${userInstruction || "یک نظرسنجی جذاب بساز"}`;
+  if (sourceText) {
+    promptText += `\n\nمتن مرجع که کاربر برای ساخت نظرسنجی/کوییز داده:\n"""\n${sourceText}\n"""`;
+  }
+  if (courseCtx) {
+    promptText += `\n\n[در صورت مرتبط بودن با دوره‌های آکادمی:\n${courseCtx.slice(0, 2200)}\n]`;
+  }
+
+  const contents = [
+    ...(history || []).slice(-4).map((t) => ({
+      role: t.role === "model" ? "model" : "user",
+      parts: [{ text: t.text }],
+    })),
+    { role: "user", parts: [{ text: promptText }] },
+  ];
+
+  const gemRes = await callGeminiMultiKey(
+    env,
+    ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite"],
+    contents,
+    sysPrompt,
+    {
+      temperature: 0.3,
+      maxOutputTokens: 2048,
+      responseMimeType: "application/json",
+      responseSchema: {
+        type: "OBJECT",
+        properties: {
+          polls: {
+            type: "ARRAY",
+            items: {
+              type: "OBJECT",
+              properties: {
+                question: { type: "STRING" },
+                options: { type: "ARRAY", items: { type: "STRING" } },
+                type: { type: "STRING", enum: ["regular", "quiz"] },
+                is_anonymous: { type: "BOOLEAN" },
+                allows_multiple_answers: { type: "BOOLEAN" },
+                correct_option_id: { type: "INTEGER" },
+                explanation: { type: "STRING" },
+              },
+              required: ["question", "options", "type", "is_anonymous", "allows_multiple_answers"],
+            },
+          },
+        },
+        required: ["polls"],
+      },
+    },
+    14000,
+    5
+  );
+  if (gemRes?.text) {
+    const parsed = extractJsonSafely(gemRes.text);
+    if (Array.isArray(parsed?.polls) && parsed.polls.length) return parsed.polls;
+  }
+
+  const oaiMsgs = [
+    { role: "system", content: sysPrompt },
+    { role: "user", content: promptText },
+  ];
+
+  if (getApinexKeys(env).length) {
+    const apx = await callApinexChain(
+      env,
+      ["free/gpt-6-luna", "free/gemini-4-hydrogen", "free/deepseek-v4.1-flash", "free/claude-sonnet-4.6"],
+      oaiMsgs,
+      { temperature: 0.3, max_tokens: 2048, timeoutMs: 14000, jsonMode: true }
+    );
+    if (apx?.ok && apx.text) {
+      const parsed = extractJsonSafely(apx.text);
+      if (Array.isArray(parsed?.polls) && parsed.polls.length) return parsed.polls;
+    }
+  }
+
+  if (env.GROQ_API_KEY) {
+    try {
+      const r = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+        method: "POST",
+        headers: { Authorization: `Bearer ${env.GROQ_API_KEY}`, "Content-Type": "application/json" },
+        signal: AbortSignal.timeout(12000),
+        body: JSON.stringify({ model: "llama-3.3-70b-versatile", temperature: 0.3, max_tokens: 2048, response_format: { type: "json_object" }, messages: oaiMsgs }),
+      });
+      if (r.ok) {
+        const d = await r.json();
+        const parsed = extractJsonSafely(d?.choices?.[0]?.message?.content);
+        if (Array.isArray(parsed?.polls) && parsed.polls.length) return parsed.polls;
+      }
+    } catch (_) {}
+  }
+
+  if (env.AI) {
+    try {
+      const aiRes = await env.AI.run("@cf/meta/llama-3.3-70b-instruct-fp8-fast", {
+        messages: oaiMsgs,
+        max_tokens: 2048,
+        temperature: 0.3,
+      });
+      const parsed = extractJsonSafely(aiRes?.response || aiRes?.choices?.[0]?.message?.content);
+      if (Array.isArray(parsed?.polls) && parsed.polls.length) return parsed.polls;
+    } catch (_) {}
+  }
+
+  return null;
+}
+
+async function handlePollCreation({ env, chatId, isGroup, replyToMsgId, userInstruction, sourceText = "", history = [], kb = null, mem = null }) {
+  await sendTyping(env.TELEGRAM_BOT_TOKEN, chatId);
+  const polls = await buildPollsFromPrompt(env, userInstruction, sourceText, history, kb);
+  if (!polls || !polls.length) {
+    await sendTelegram(
+      env.TELEGRAM_BOT_TOKEN,
+      chatId,
+      "⚠️ نتوانستم نظرسنجی معتبری بسازم؛ لطفاً موضوع یا گزینه‌ها را کمی واضح‌تر بفرست.",
+      null,
+      replyToMsgId
+    );
+    return;
+  }
+
+  let sentCount = 0;
+  let lastErr = "";
+  const sentSummary = [];
+  for (const p of polls.slice(0, 5)) {
+    const res = await sendTelegramPoll(env.TELEGRAM_BOT_TOKEN, chatId, p, sentCount === 0 ? replyToMsgId : null);
+    if (res?.ok) {
+      sentCount++;
+      sentSummary.push(`• ${p.question} (${(p.options || []).join(" / ")})`);
+    } else {
+      lastErr = res?.description || "sendPoll error";
+    }
+  }
+
+  if (sentCount === 0) {
+    await sendTelegram(
+      env.TELEGRAM_BOT_TOKEN,
+      chatId,
+      `⚠️ ارسال نظرسنجی به تلگرام ناموفق بود:\n<code>${escapeHtml(lastErr)}</code>`,
+      null,
+      replyToMsgId
+    );
+    return;
+  }
+
+  if (!isGroup) {
+    await sendTelegram(
+      env.TELEGRAM_BOT_TOKEN,
+      chatId,
+      `✅ <b>${toPersianDigits(sentCount)} نظرسنجی آماده شد!</b>\n💡 می‌تونی همین نظرسنجی را مستقیم به کانال یا گروه فوروارد کنی، یا اگر تغییری می‌خواهی بگو تا اصلاحش کنم.`
+    );
+  }
+
+  const nextHist = [
+    ...(history || []),
+    { role: "user", text: `[درخواست ساخت Poll]: ${userInstruction}${sourceText ? `\n[متن منبع]: ${sourceText.slice(0, 800)}` : ""}` },
+    { role: "model", text: `[نظرسنجی ساخته‌شده]:\n${sentSummary.join("\n")}` },
+  ].slice(-14);
+  await saveChatMemory(env, chatId, nextHist, sentSummary.join("\n"), mem?.hamfekr_mode);
 }
 
 function getBrainGameHtml() {
@@ -3771,3 +4255,123 @@ function getBrainGameHtml() {
 </body>
 </html>`;
 }
+
+async function sha256Hex(input) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(String(input || "")));
+  return Array.from(new Uint8Array(buf))
+    .map((b) => b.toString(16).padStart(2, "0"))
+    .join("");
+}
+
+function timingSafeEqualStr(a, b) {
+  const sa = String(a || "");
+  const sb = String(b || "");
+  if (!sa || sa.length !== sb.length) return false;
+  let diff = 0;
+  for (let i = 0; i < sa.length; i++) {
+    diff |= sa.charCodeAt(i) ^ sb.charCodeAt(i);
+  }
+  return diff === 0;
+}
+
+async function isValidNewsPublishRequest(request, env) {
+  const supplied = String(request.headers.get("X-Publish-Token") || "").trim();
+  if (!supplied) return false;
+  const explicitSecret = String(env.NEWS_PUBLISH_SECRET || "").trim();
+  if (explicitSecret && timingSafeEqualStr(supplied, explicitSecret)) return true;
+  const botToken = String(env.TELEGRAM_BOT_TOKEN || "").trim();
+  if (!botToken) return false;
+  const derived = await sha256Hex(`iran-bioinfo-news-publish:${botToken}`);
+  return timingSafeEqualStr(supplied, derived);
+}
+
+function renderNewsNotFoundHtml(origin) {
+  return `<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>گزارش پیدا نشد | آکادمی بیوانفورماتیک ایران</title>
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" />
+  <style>
+    body { margin: 0; font-family: Vazirmatn, Tahoma, sans-serif; background: #f6f7f9; color: #111827; display: grid; place-items: center; min-height: 100vh; padding: 24px; }
+    .card { max-width: 520px; background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; padding: 32px; text-align: center; box-shadow: 0 8px 30px rgba(0,0,0,0.06); }
+    h1 { font-size: 20px; margin: 0 0 10px; }
+    p { font-size: 14px; color: #4b5563; line-height: 1.8; margin: 0 0 20px; }
+    a { display: inline-block; background: #0f172a; color: #fff; text-decoration: none; padding: 10px 20px; border-radius: 10px; font-size: 14px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>این گزارش خبری در دسترس نیست یا منقضی شده است</h1>
+    <p>می‌توانید فهرست تازه‌ترین گزارش‌های کامل علمی آکادمی بیوانفورماتیک ایران را در آرشیو اخبار مشاهده کنید.</p>
+    <a href="${escapeHtml(origin)}/news">مشاهده آرشیو گزارش‌های علمی</a>
+  </div>
+</body>
+</html>`;
+}
+
+function renderNewsArchiveHtml(items, origin) {
+  const cards = items.length
+    ? items
+        .map(
+          (it) => `<article class="card">
+            <div class="meta"><span class="badge">${escapeHtml(it.category || "خبر علمی")}</span><span>${escapeHtml(it.published_at || "")}</span></div>
+            <h2><a href="${escapeHtml(origin)}/n/${escapeHtml(it.slug)}">${escapeHtml(it.title || "گزارش علمی")}</a></h2>
+            ${it.summary ? `<p>${escapeHtml(it.summary)}</p>` : ""}
+            <div class="actions">
+              <a class="read-btn" href="${escapeHtml(origin)}/n/${escapeHtml(it.slug)}">مطالعه نسخه کامل فارسی ←</a>
+              ${it.source_url ? `<a class="src-link" href="${escapeHtml(it.source_url)}" target="_blank" rel="noopener">منبع اصلی</a>` : ""}
+            </div>
+          </article>`
+        )
+        .join("\n")
+    : `<div class="empty">هنوز گزارش کامل جدیدی در این آرشیو ثبت نشده است. با انتشار اولین خبر بعدی، گزارش‌های کامل به‌صورت خودکار اینجا قرار می‌گیرند.</div>`;
+
+  return `<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آرشیو گزارش‌های کامل علمی | آکادمی بیوانفورماتیک ایران</title>
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" />
+  <style>
+    :root { --bg: #f6f7f9; --surface: #ffffff; --ink: #0f172a; --muted: #475569; --accent: #0f766e; --border: #e2e8f0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Vazirmatn, Tahoma, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.8; }
+    header { background: #0f172a; color: #fff; padding: 28px 20px; border-bottom: 4px solid #0d9488; }
+    .wrap { max-width: 920px; margin: 0 auto; }
+    header h1 { margin: 0; font-size: 22px; }
+    header p { margin: 6px 0 0; color: #cbd5e1; font-size: 14px; }
+    main { padding: 26px 20px 60px; }
+    .grid { display: grid; gap: 16px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; transition: box-shadow 0.2s; }
+    .card:hover { box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06); }
+    .meta { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+    .badge { background: #ccfbf1; color: #115e59; padding: 3px 10px; border-radius: 999px; font-weight: 700; }
+    .card h2 { margin: 0 0 8px; font-size: 18px; line-height: 1.5; }
+    .card h2 a { color: inherit; text-decoration: none; }
+    .card h2 a:hover { color: var(--accent); }
+    .card p { margin: 0 0 14px; color: #334155; font-size: 14px; }
+    .actions { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+    .read-btn { background: #0f172a; color: #fff; text-decoration: none; padding: 7px 14px; border-radius: 8px; font-size: 13px; font-weight: 600; }
+    .src-link { color: var(--accent); font-size: 13px; text-decoration: none; font-weight: 600; }
+    .empty { background: #fff; border: 1px dashed #cbd5e1; border-radius: 14px; padding: 36px; text-align: center; color: var(--muted); }
+    footer { text-align: center; padding: 24px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--border); background: #fff; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>🧬 آرشیو نسخه کامل گزارش‌های علمی</h1>
+      <p>آکادمی بیوانفورماتیک ایران | @ir_bioinformtic_academy</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="grid">${cards}</div>
+  </main>
+  <footer>آکادمی بیوانفورماتیک ایران — گزارش‌های تخصصی ترجمه و تحلیل‌شده بر پایه منابع معتبر علمی</footer>
+</body>
+</html>`;
+}
+

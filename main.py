@@ -1,5 +1,6 @@
 import base64
 import csv
+import hashlib
 import html
 import io
 import json
@@ -563,15 +564,27 @@ def enrich_article_snippet(item: dict[str, Any]) -> None:
                 meta_desc = tag["content"].strip()
                 break
 
+        if not item.get("authors"):
+            auth_tags = soup.find_all("meta", {"name": "citation_author"})
+            if auth_tags:
+                item["authors"] = ", ".join(t.get("content", "").strip() for t in auth_tags[:5] if t.get("content"))
+        if not item.get("doi"):
+            doi_tag = soup.find("meta", {"name": "citation_doi"}) or soup.find("meta", {"name": "dc.identifier"})
+            if doi_tag and doi_tag.get("content"):
+                item["doi"] = doi_tag["content"].strip()[:120]
+
         paragraphs = [
             re.sub(r"\s+", " ", p.get_text(" ", strip=True))
             for p in soup.find_all("p")
             if len(p.get_text(strip=True)) > 70
         ]
         body_excerpt = " ".join(paragraphs[:5])[:1200]
+        body_full = "\n\n".join(paragraphs[:20])[:5500]
         combined = f"{meta_desc} {body_excerpt}".strip()
         if len(combined) > len(item.get("summary", "")):
             item["summary"] = combined[:1500]
+        if body_full:
+            item["body_full"] = body_full
     except Exception:
         pass
 
@@ -1047,6 +1060,17 @@ closing_question: ""
                         p["url"] = art["url"]
                         p["raw_title"] = art["title"]
                         p["og_image"] = art.get("og_image", "")
+                        p["source"] = art.get("source", "")
+                        p["authors"] = art.get("authors", "")
+                        p["doi"] = art.get("doi", "")
+                        p["category"] = art.get("category", "")
+                        p["published_str"] = (
+                            art["published_dt"].astimezone(IRST).strftime("%Y-%m-%d")
+                            if art.get("published_dt")
+                            else (art.get("published_utc") or "")[:10]
+                        )
+                        p["body_full"] = art.get("body_full") or art.get("summary") or ""
+                        p["summary"] = art.get("summary", "")
                         enriched_posts.append(p)
                     return enriched_posts[:max_posts]
                 except Exception as exc:
@@ -1087,6 +1111,17 @@ closing_question: ""
                 p["url"] = art["url"]
                 p["raw_title"] = art["title"]
                 p["og_image"] = art.get("og_image", "")
+                p["source"] = art.get("source", "")
+                p["authors"] = art.get("authors", "")
+                p["doi"] = art.get("doi", "")
+                p["category"] = art.get("category", "")
+                p["published_str"] = (
+                    art["published_dt"].astimezone(IRST).strftime("%Y-%m-%d")
+                    if art.get("published_dt")
+                    else (art.get("published_utc") or "")[:10]
+                )
+                p["body_full"] = art.get("body_full") or art.get("summary") or ""
+                p["summary"] = art.get("summary", "")
                 enriched_posts.append(p)
             if enriched_posts:
                 return enriched_posts[:max_posts]
@@ -1129,6 +1164,412 @@ def sanitize_tg_inline_html(text: str) -> str:
     return "".join(tokens).strip()
 
 
+def get_worker_base_url() -> str:
+    game_url = os.getenv("GAME_URL", "").strip()
+    if game_url.startswith("http"):
+        p = urlparse(game_url)
+        if p.scheme and p.netloc:
+            return f"{p.scheme}://{p.netloc}".rstrip("/")
+    worker_url = os.getenv("WORKER_PUBLIC_URL", "").strip()
+    if worker_url.startswith("http"):
+        return worker_url.rstrip("/")
+    return "https://bioinfo-news-agent.feri63616.workers.dev"
+
+
+def build_publish_token(bot_token: str) -> str:
+    explicit = os.getenv("NEWS_PUBLISH_SECRET", "").strip()
+    if explicit:
+        return explicit
+    if not bot_token:
+        return ""
+    return hashlib.sha256(f"iran-bioinfo-news-publish:{bot_token}".encode("utf-8")).hexdigest()
+
+
+def _strip_inline_tags(text: str) -> str:
+    return re.sub(r"</?(?:b|u|i|strong|em|code)>", "", str(text or ""), flags=re.I).strip()
+
+
+def generate_full_news_report_data(post: dict[str, Any]) -> dict[str, Any]:
+    """Generates structured, rigorously grounded Persian full-report JSON from the real article text."""
+    plain_paras = [_strip_inline_tags(p) for p in (post.get("paragraphs") or []) if p and p.strip()]
+    fallback = {
+        "category_badge": "گزارش تخصصی زیست‌فناوری و هوش مصنوعی",
+        "reading_time_min": "۳ دقیقه مطالعه",
+        "persian_title": _strip_inline_tags(post.get("hook_title") or "گزارش کامل خبر علمی"),
+        "english_subtitle": post.get("raw_title") or "",
+        "lead_summary": " ".join(plain_paras[:2]) or _strip_inline_tags(post.get("quote_box") or ""),
+        "study_type": "گزارش پژوهشی / علمی",
+        "key_metrics": [],
+        "sections": [
+            {
+                "num": "۰۱",
+                "title": "خلاصه و هسته اصلی پژوهش",
+                "paragraphs": plain_paras or ["خلاصه این خبر بر اساس منبع اصلی تنظیم شده است."],
+                "bullets": [],
+                "callout": _strip_inline_tags(post.get("quote_box") or ""),
+            }
+        ],
+        "glossary": [],
+        "critical_takeaway": _strip_inline_tags(post.get("quote_box") or post.get("closing_question") or "برای بررسی جزئیات دقیق‌تر به متن اصلی در منبع مراجعه کنید."),
+    }
+
+    source_body = (post.get("body_full") or post.get("summary") or "").strip()
+    if len(source_body) < 180 and not plain_paras:
+        return fallback
+
+    sys_p = (
+        "تو سردبیر ارشد علمی رسانه «آکادمی بیوانفورماتیک ایران» هستی و یک گزارش کامل و ساختاریافته فارسی در سطح نشریات معتبر (الهام‌گرفته از ساختار گزارش‌های تحلیلی Nature) تولید می‌کنی.\n"
+        "قوانین حیاتی:\n"
+        "1. **صحت علمی مطلق:** فقط و فقط اطلاعات، اعداد، درصدها، نام ابزارها، مدل‌ها و یافته‌هایی را بنویس که در متن منبع (Source Text) و خلاصه ورودی وجود دارند. **هرگز** عدد، p-value، حجم نمونه یا ادعای درمانی از خودت نساز!\n"
+        "2. مرز بین مدل محاسباتی (in silico)، کشت سلولی (in vitro)، مدل حیوانی (in vivo)، کارآزمایی بالینی (Clinical Trial) و پیش‌چاپ (Preprint) را شفاف مشخص کن.\n"
+        "3. گزارش باید کاملاً دسته‌بندی‌شده، عمیق و با ویراست و نگارش حرفه‌ایِ فارسی نوشته شود: جمله‌های کوتاه (۱۰ تا ۱۸ کلمه)، افعال معلوم و زنده، پرهیز از نثر ترجمه‌زده یا کتابیِ خشک، نیم‌فاصله دقیق، و آوردن اصطلاحات کلیدی انگلیسی به‌صورت تمیز در پرانتز یا بخش واژه‌نامه.\n"
+        "4. اگر اعداد یا آمار واقعی در منبع هست، در `key_metrics` بیاور (حداکثر ۴ مورد)؛ اگر عدد خاصی نبود، `key_metrics` را خالی بگذار یا فقط نقاط عطف کیفی واقعی را بنویس.\n"
+        "5. `sections`: دقیقاً ۴ بخش شماره‌گذاری‌شده (`۰۱` تا `۰۴`) بساز: ۰۱ مسئله و اهمیت پژوهش، ۰۲ روش‌شناسی و ابزارها/پایپلاین علمی، ۰۳ یافته‌های کلیدی و تحلیل داده‌ها، ۰۴ محدودیت‌ها و چشم‌انداز آینده.\n"
+        'فقط JSON معتبر برگردان مطابق اسکیما:\n'
+        '{"category_badge": str, "reading_time_min": str, "persian_title": str, "english_subtitle": str, '
+        '"lead_summary": str, "study_type": str, '
+        '"key_metrics": [{"label": str, "value": str, "note": str}], '
+        '"sections": [{"num": str, "title": str, "paragraphs": [str], "bullets": [str], "callout": str}], '
+        '"glossary": [{"term": str, "definition_fa": str}], '
+        '"critical_takeaway": str}'
+    )
+    usr_p = json.dumps(
+        {
+            "raw_title": post.get("raw_title", ""),
+            "hook_title_fa": _strip_inline_tags(post.get("hook_title", "")),
+            "source": post.get("source", ""),
+            "authors": post.get("authors", ""),
+            "published": post.get("published_str", ""),
+            "doi": post.get("doi", ""),
+            "url": post.get("url", ""),
+            "telegram_draft_paragraphs": plain_paras,
+            "source_text": source_body[:5200],
+        },
+        ensure_ascii=False,
+    )
+
+    for api_key in get_gemini_keys()[:3]:
+        for model in ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]:
+            try:
+                r = requests.post(
+                    f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                    params={"key": api_key},
+                    json={
+                        "system_instruction": {"parts": [{"text": sys_p}]},
+                        "contents": [{"role": "user", "parts": [{"text": usr_p}]}],
+                        "generationConfig": {
+                            "temperature": 0.25,
+                            "maxOutputTokens": 4096,
+                            "responseMimeType": "application/json",
+                        },
+                    },
+                    timeout=32,
+                )
+                if r.status_code == 200:
+                    txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+                    parsed = json.loads(txt)
+                    if isinstance(parsed, dict) and parsed.get("sections"):
+                        return parsed
+                elif r.status_code == 404:
+                    break
+            except Exception:
+                continue
+
+    for apx_key in get_apinex_keys()[:2]:
+        for model in ["free/gemini-4-hydrogen", "free/claude-sonnet-4.6", "free/deepseek-v4.1-flash", "free/gpt-6-luna"]:
+            parsed = call_openai_compat_json(APINEX_ENDPOINT, apx_key, model, sys_p, usr_p, timeout=35, use_json_mode=True)
+            if isinstance(parsed, dict) and parsed.get("sections"):
+                return parsed
+
+    groq_key = os.getenv("GROQ_API_KEY", "").strip()
+    if groq_key:
+        parsed = call_openai_compat_json(
+            "https://api.groq.com/openai/v1/chat/completions",
+            groq_key,
+            "llama-3.3-70b-versatile",
+            sys_p,
+            usr_p,
+            timeout=25,
+            use_json_mode=True,
+        )
+        if isinstance(parsed, dict) and parsed.get("sections"):
+            return parsed
+
+    return fallback
+
+
+def render_full_news_html(report: dict[str, Any], post: dict[str, Any]) -> str:
+    title = html.escape(str(report.get("persian_title") or _strip_inline_tags(post.get("hook_title") or "گزارش کامل خبر علمی")))
+    eng_sub = html.escape(str(report.get("english_subtitle") or post.get("raw_title") or ""))
+    cat = html.escape(str(report.get("category_badge") or "زیست‌فناوری و بیوانفورماتیک"))
+    read_t = html.escape(str(report.get("reading_time_min") or "۴ دقیقه مطالعه"))
+    lead = html.escape(str(report.get("lead_summary") or ""))
+    study_type = html.escape(str(report.get("study_type") or "گزارش علمی"))
+    src_name = html.escape(str(post.get("source") or "منبع اصلی"))
+    authors = html.escape(str(post.get("authors") or "تیم پژوهشی منبع"))
+    pub_date = html.escape(str(post.get("published_str") or datetime.now(IRST).strftime("%Y-%m-%d")))
+    doi = html.escape(str(post.get("doi") or ""))
+    src_url = html.escape(str(post.get("url") or "#"), quote=True)
+    critical = html.escape(str(report.get("critical_takeaway") or ""))
+    closing_q = html.escape(_strip_inline_tags(post.get("closing_question") or ""))
+
+    metrics_html = ""
+    metrics = [m for m in (report.get("key_metrics") or []) if isinstance(m, dict) and (m.get("value") or m.get("label"))][:4]
+    if metrics:
+        cards_list = []
+        for m in metrics:
+            m_val = html.escape(str(m.get("value", "")))
+            m_lbl = html.escape(str(m.get("label", "")))
+            m_note_raw = str(m.get("note", "")).strip()
+            m_note_html = f'<div class="metric-note">{html.escape(m_note_raw)}</div>' if m_note_raw else ""
+            cards_list.append(
+                f'<div class="metric-card"><div class="metric-val">{m_val}</div><div class="metric-lbl">{m_lbl}</div>{m_note_html}</div>'
+            )
+        metrics_html = f'<section class="metrics-grid">{"".join(cards_list)}</section>'
+
+    sections = [s for s in (report.get("sections") or []) if isinstance(s, dict) and s.get("title")]
+    toc_html = ""
+    if sections:
+        pills = "".join(
+            f'<a class="toc-pill" href="#sec-{idx}"><span>{html.escape(str(s.get("num") or to_persian_digits(idx)))}</span> {html.escape(str(s.get("title")))}</a>'
+            for idx, s in enumerate(sections, 1)
+        )
+        toc_html = f'<nav class="toc-bar" aria-label="فهرست بخش‌ها">{pills}</nav>'
+
+    sections_html = ""
+    for idx, s in enumerate(sections, 1):
+        sec_num = html.escape(str(s.get("num") or f"۰{to_persian_digits(idx)}"))
+        sec_title = html.escape(str(s.get("title") or ""))
+        paras = "".join(f"<p>{html.escape(str(p))}</p>" for p in (s.get("paragraphs") or []) if str(p).strip())
+        bullets = [str(b).strip() for b in (s.get("bullets") or []) if str(b).strip()]
+        bullets_html = (
+            "<ul>" + "".join(f"<li>{html.escape(b)}</li>" for b in bullets) + "</ul>"
+            if bullets
+            else ""
+        )
+        callout_txt = str(s.get("callout") or "").strip()
+        callout_html = f'<div class="sec-callout">{html.escape(callout_txt)}</div>' if callout_txt else ""
+        sections_html += (
+            f'<section class="report-sec" id="sec-{idx}">'
+            f'<div class="sec-head"><span class="sec-num">{sec_num}</span><h2>{sec_title}</h2></div>'
+            f'{paras}{bullets_html}{callout_html}'
+            f"</section>"
+        )
+
+    glossary_items = [g for g in (report.get("glossary") or []) if isinstance(g, dict) and g.get("term")][:6]
+    glossary_html = ""
+    if glossary_items:
+        g_cards = "".join(
+            f'<div class="gloss-item"><div class="gloss-term">{html.escape(str(g.get("term", "")))}</div>'
+            f'<div class="gloss-def">{html.escape(str(g.get("definition_fa", "")))}</div></div>'
+            for g in glossary_items
+        )
+        glossary_html = (
+            '<section class="report-sec">'
+            '<div class="sec-head"><span class="sec-num">📖</span><h2>واژه‌نامه تخصصی سریع</h2></div>'
+            f'<div class="gloss-grid">{g_cards}</div>'
+            "</section>"
+        )
+
+    return f"""<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title} | آکادمی بیوانفورماتیک ایران</title>
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" />
+  <style>
+    :root {{
+      --bg: #f6f7f5;
+      --paper: #ffffff;
+      --ink: #0f172a;
+      --ink-soft: #334155;
+      --muted: #64748b;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --navy: #0b1324;
+      --border: #e2e8f0;
+      --amber-bg: #fffbeb;
+      --amber-border: #f59e0b;
+    }}
+    * {{ box-sizing: border-box; }}
+    html {{ scroll-behavior: smooth; }}
+    body {{
+      margin: 0; font-family: Vazirmatn, Tahoma, Arial, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.95;
+    }}
+    #prog {{ position: fixed; top: 0; right: 0; height: 3.5px; width: 0%; background: linear-gradient(90deg, #14b8a6, #0ea5e9); z-index: 99; transition: width 0.1s; }}
+    .hero {{
+      background: linear-gradient(135deg, #0b1324 0%, #13223e 60%, #0f3b3e 100%);
+      color: #f8fafc; padding: 36px 20px 32px; border-bottom: 4px solid #14b8a6;
+    }}
+    .wrap {{ max-width: 860px; margin: 0 auto; }}
+    .topbar {{ display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; font-size: 13px; }}
+    .brand-tag {{ background: rgba(20, 184, 166, 0.18); border: 1px solid rgba(94, 234, 212, 0.35); color: #99f6e4; padding: 4px 12px; border-radius: 999px; font-weight: 700; }}
+    .read-meta {{ color: #cbd5e1; display: flex; gap: 12px; align-items: center; }}
+    .hero h1 {{ margin: 0 0 10px; font-size: clamp(22px, 3.6vw, 31px); line-height: 1.45; font-weight: 800; color: #fff; }}
+    .eng-sub {{ margin: 0 0 16px; direction: ltr; text-align: left; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 14px; color: #94a3b8; border-left: 3px solid #14b8a6; padding-left: 12px; }}
+    .lead {{ margin: 0; font-size: 16px; color: #e2e8f0; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 14px; padding: 16px 18px; }}
+    main {{ padding: 24px 18px 60px; }}
+    .meta-table {{
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px;
+      background: var(--paper); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; margin-bottom: 18px;
+    }}
+    .meta-cell small {{ display: block; font-size: 11.5px; color: var(--muted); }}
+    .meta-cell strong {{ font-size: 13.5px; color: var(--ink); word-break: break-word; }}
+    .toc-bar {{ display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }}
+    .toc-pill {{
+      background: var(--paper); border: 1px solid var(--border); color: var(--ink-soft); text-decoration: none;
+      padding: 6px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 600; transition: all 0.15s;
+    }}
+    .toc-pill span {{ color: var(--accent); font-weight: 800; margin-left: 4px; }}
+    .toc-pill:hover {{ border-color: var(--accent); color: var(--accent); }}
+    .metrics-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 22px; }}
+    .metric-card {{ background: var(--paper); border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: 12px; padding: 14px 16px; }}
+    .metric-val {{ font-size: 20px; font-weight: 800; color: var(--accent); line-height: 1.3; }}
+    .metric-lbl {{ font-size: 13px; font-weight: 700; color: var(--ink); margin-top: 4px; }}
+    .metric-note {{ font-size: 12px; color: var(--muted); margin-top: 4px; line-height: 1.6; }}
+    .report-sec {{
+      background: var(--paper); border: 1px solid var(--border); border-radius: 16px;
+      padding: 22px 24px; margin-bottom: 18px; box-shadow: 0 4px 18px rgba(15, 23, 42, 0.03);
+    }}
+    .sec-head {{ display: flex; align-items: center; gap: 12px; margin-bottom: 12px; border-bottom: 1px solid #f1f5f9; padding-bottom: 10px; }}
+    .sec-num {{
+      background: var(--accent-soft); color: #115e59; font-weight: 800; font-size: 14px;
+      padding: 4px 11px; border-radius: 10px; flex-shrink: 0;
+    }}
+    .sec-head h2 {{ margin: 0; font-size: 18.5px; font-weight: 800; color: var(--navy); }}
+    .report-sec p {{ margin: 0 0 12px; color: var(--ink-soft); font-size: 15.2px; text-align: justify; }}
+    .report-sec ul {{ margin: 10px 0 12px; padding-right: 20px; color: var(--ink-soft); font-size: 14.8px; }}
+    .report-sec li {{ margin-bottom: 7px; }}
+    .sec-callout {{
+      background: #f0fdfa; border-right: 4px solid var(--accent); border-radius: 8px;
+      padding: 12px 15px; font-size: 14px; color: #134e4a; margin-top: 12px; font-weight: 500;
+    }}
+    .gloss-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }}
+    .gloss-item {{ background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }}
+    .gloss-term {{ font-weight: 800; font-size: 13.5px; color: var(--navy); direction: ltr; text-align: left; margin-bottom: 4px; }}
+    .gloss-def {{ font-size: 13px; color: var(--ink-soft); line-height: 1.7; }}
+    .caveat-box {{
+      background: var(--amber-bg); border: 1px solid #fde68a; border-right: 5px solid var(--amber-border);
+      border-radius: 14px; padding: 18px 20px; margin-bottom: 20px;
+    }}
+    .caveat-box strong {{ display: block; color: #92400e; margin-bottom: 6px; font-size: 15px; }}
+    .caveat-box p {{ margin: 0; color: #78350f; font-size: 14.2px; }}
+    .actions-bar {{
+      display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+      background: var(--paper); border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px;
+    }}
+    .btn-primary {{
+      background: var(--navy); color: #fff; text-decoration: none; padding: 10px 18px;
+      border-radius: 10px; font-size: 14px; font-weight: 700; display: inline-block;
+    }}
+    .btn-outline {{
+      background: #fff; color: var(--ink); border: 1px solid var(--border); text-decoration: none;
+      padding: 9px 16px; border-radius: 10px; font-size: 13.5px; font-weight: 600; cursor: pointer; font-family: inherit;
+    }}
+    footer {{ text-align: center; color: var(--muted); font-size: 13px; padding: 26px 16px; border-top: 1px solid var(--border); background: #fff; }}
+    @media print {{ .toc-bar, .actions-bar, #prog {{ display: none; }} .hero {{ background: #fff; color: #000; border-bottom: 2px solid #000; }} .hero h1, .lead {{ color: #000; }} }}
+  </style>
+</head>
+<body>
+  <div id="prog"></div>
+  <header class="hero">
+    <div class="wrap">
+      <div class="topbar">
+        <span class="brand-tag">🧬 {cat}</span>
+        <div class="read-meta">
+          <span>⏱ {read_t}</span>
+          <span>📅 {pub_date}</span>
+        </div>
+      </div>
+      <h1>{title}</h1>
+      {f'<p class="eng-sub">{eng_sub}</p>' if eng_sub else ''}
+      {f'<div class="lead">{lead}</div>' if lead else ''}
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="meta-table">
+      <div class="meta-cell"><small>منبع / ژورنال</small><strong>{src_name}</strong></div>
+      <div class="meta-cell"><small>نوع مطالعه</small><strong>{study_type}</strong></div>
+      <div class="meta-cell"><small>نویسندگان / تیم پژوهش</small><strong>{authors}</strong></div>
+      <div class="meta-cell"><small>شناسه / تاریخ</small><strong>{doi or pub_date}</strong></div>
+    </section>
+
+    {toc_html}
+    {metrics_html}
+    {sections_html}
+    {glossary_html}
+
+    {f'<div class="caveat-box"><strong>⚠️ نکته احتیاطی و محدودیت علمی</strong><p>{critical}</p></div>' if critical else ''}
+    {f'<div class="report-sec"><strong>❓ پرسش برای تأمل:</strong> {closing_q}</div>' if closing_q else ''}
+
+    <div class="actions-bar">
+      <div>
+        <a class="btn-primary" href="{src_url}" target="_blank" rel="noopener">مطالعه متن اصلی در منبع (Source) ↗</a>
+        <a class="btn-outline" href="/news" style="margin-right:8px;">آرشیو گزارش‌ها</a>
+      </div>
+      <button class="btn-outline" onclick="window.print()">🖨 چاپ / ذخیره PDF</button>
+    </div>
+  </main>
+
+  <footer>
+    تهیه‌شده توسط تحریریه علمی <strong>آکادمی بیوانفورماتیک ایران</strong> — معین شیرین‌کام | <code>@ir_bioinformtic_academy</code>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {{
+      const h = document.documentElement;
+      const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+      document.getElementById('prog').style.width = Math.min(100, Math.max(0, pct)) + '%';
+    }});
+  </script>
+</body>
+</html>"""
+
+
+def publish_full_news_page(post: dict[str, Any], bot_token: str, seq_num: int) -> str:
+    worker_base = get_worker_base_url()
+    pub_token = build_publish_token(bot_token)
+    if not worker_base or not pub_token:
+        return ""
+    try:
+        report = generate_full_news_report_data(post)
+        html_doc = render_full_news_html(report, post)
+        date_tag = datetime.now(IRST).strftime("%Y%m%d-%H%M")
+        url_hash = hashlib.sha1(str(post.get("url") or time.time()).encode("utf-8")).hexdigest()[:6]
+        slug = f"n-{date_tag}-{seq_num}-{url_hash}"
+        payload_body = {
+            "slug": slug,
+            "title": report.get("persian_title") or _strip_inline_tags(post.get("hook_title") or ""),
+            "category": report.get("category_badge") or "گزارش علمی",
+            "summary": report.get("lead_summary") or "",
+            "source_url": post.get("url") or "",
+            "published_at": post.get("published_str") or datetime.now(IRST).strftime("%Y-%m-%d"),
+            "html": html_doc,
+        }
+        for attempt in range(2):
+            resp = requests.post(
+                f"{worker_base}/api/news-page",
+                headers={"X-Publish-Token": pub_token, "Content-Type": "application/json"},
+                json=payload_body,
+                timeout=15,
+            )
+            if resp.status_code == 200:
+                data = resp.json()
+                if data.get("ok") and data.get("url"):
+                    print(f"[INFO] Published full Persian HTML: {data['url']}")
+                    return str(data["url"])
+            print(f"[WARN] Full HTML publish attempt {attempt + 1} returned {resp.status_code}: {resp.text[:180]}")
+            if resp.status_code == 401:
+                break
+            time.sleep(0.8)
+    except Exception as exc:
+        print(f"[WARN] publish_full_news_page failed: {exc}")
+    return ""
+
+
 def format_telegram_html(post: dict[str, Any], post_number: int) -> str:
     title_emoji = html.escape((post.get("title_emoji") or "🧬").strip())
     hook_title = sanitize_tg_inline_html(post.get("hook_title") or "")
@@ -1140,6 +1581,8 @@ def format_telegram_html(post: dict[str, Any], post_number: int) -> str:
     quote_box = sanitize_tg_inline_html(post.get("quote_box") or "")
     closing_q = sanitize_tg_inline_html(post.get("closing_question") or "")
     url = html.escape((post.get("url") or "").strip(), quote=True)
+    full_html_url = html.escape((post.get("full_html_url") or "").strip(), quote=True)
+    full_link_line = f'✅ <a href="{full_html_url}">نسخه کامل خبر (فارسی)</a>\n' if full_html_url else ""
 
     parts = [f"{title_emoji} <b>{hook_title}</b>"]
     parts.extend(paragraphs[:3])
@@ -1150,6 +1593,7 @@ def format_telegram_html(post: dict[str, Any], post_number: int) -> str:
 
     footer = (
         "⭕️ معین شیرین کام\n"
+        f"{full_link_line}"
         f'🧷 <a href="{url}">Source</a>\n'
         '<a href="https://www.instagram.com/ir_bioinf_academy?igsh=MTl0ZGgyYzl4OW1uaQ==">Instagram</a> | '
         '<a href="https://www.linkedin.com/in/ir-bioinformatics-academy-888b02377?utm_source=share&amp;utm_campaign=share_via&amp;utm_content=profile&amp;utm_medium=android_app">LinkedIn</a> | '
@@ -1656,13 +2100,23 @@ def _run_news_pipeline(
             target_chat_ids,
             status_msg_id,
             75,
-            f"متن {to_persian_digits(len(selected_posts))} خبر آماده شد؛ در حال ساخت هم‌زمان عکس‌های اختصاصی...",
+            f"متن {to_persian_digits(len(selected_posts))} خبر آماده شد؛ در حال ساخت عکس اختصاصی و صفحه نسخه کامل خبر...",
         )
 
     images_list: list[bytes | None] = [None] * len(selected_posts)
+    full_urls_list: list[str] = [""] * len(selected_posts)
     if not dry_run:
-        with ThreadPoolExecutor(max_workers=min(5, len(selected_posts))) as executor:
-            images_list = list(executor.map(generate_branded_image, selected_posts))
+        with ThreadPoolExecutor(max_workers=min(8, len(selected_posts) * 2)) as executor:
+            img_futures = [executor.submit(generate_branded_image, p) for p in selected_posts]
+            html_futures = [
+                executor.submit(publish_full_news_page, p, bot_token, state["daily_post_count"] + i + 1)
+                for i, p in enumerate(selected_posts)
+            ]
+            images_list = [f.result() for f in img_futures]
+            full_urls_list = [f.result() for f in html_futures]
+        for idx, f_url in enumerate(full_urls_list):
+            if f_url:
+                selected_posts[idx]["full_html_url"] = f_url
 
     if on_demand and not dry_run:
         update_progress(
@@ -1670,7 +2124,7 @@ def _run_news_pipeline(
             target_chat_ids,
             status_msg_id,
             92,
-            "عکس‌ها و لوگو آماده شدند؛ در حال ارسال به تلگرام...",
+            "عکس‌ها و صفحات کامل خبری آماده شدند؛ در حال ارسال به تلگرام...",
         )
 
     now_iso = datetime.now(timezone.utc).isoformat()

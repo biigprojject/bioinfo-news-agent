@@ -91,11 +91,12 @@ def match_academy_course_context(query_text: str) -> dict[str, Any] | None:
     if not kb:
         return None
     stop_words = {
-        "دکتر", "مهندس", "استاد", "اساتید", "مدرس", "دوره", "بخش", "جلسه", "ساعت", "سرفصل", "سرفصلها",
+        "دکتر", "مهندس", "استاد", "اساتید", "مدرس", "مدرسین", "دوره", "دوره‌ها", "بخش", "جلسه", "ساعت", "سرفصل", "سرفصلها",
         "درس", "کدوم", "کدام", "میده", "میدهد", "چیا", "چیست", "هست", "داره", "داری", "کن", "بساز",
         "بنویس", "معرفی", "پست", "استوری", "اسلاید", "کارگاه", "طرح", "ملی", "برای", "درباره", "روی",
         "این", "های", "ها", "که", "با", "از", "به", "را", "رو", "در", "تا", "بر", "یا", "یک", "یه", "ما", "خودمون", "هم",
         "دانشگاه", "تهران", "ایران", "بیوانفورماتیک", "دکتری", "دانشیار", "استادیار", "علوم", "پزشکی",
+        "محمد", "علی", "حسین", "رضا", "امیر", "مهدی", "سارا", "زهرا", "مریم", "احمد", "حسن", "خانم", "آقای",
     }
     q = re.sub(r"[ي]", "ی", re.sub(r"[ك]", "ک", str(query_text or "").lower()))
     tokens = [w for w in re.split(r"[\s,،.؛؟!:/()«»‌]+", q) if (len(w) >= 3 or re.match(r"^[a-z0-9]{1,2}$", w)) and w not in stop_words]
@@ -110,8 +111,10 @@ def match_academy_course_context(query_text: str) -> dict[str, Any] | None:
     scored = []
     instructor_matched = False
     for m in all_mods:
+        inst_names = " ".join(i.get("name", "") for i in m.get("instructors", []))
         inst_text = " ".join(f"{i.get('name','')} {i.get('bio','')}" for i in m.get("instructors", []))
-        norm_inst = re.sub(r"[ي]", "ی", re.sub(r"[ك]", "ک", inst_text.lower()))
+        norm_inst_names = re.sub(r"[ي]", "ی", re.sub(r"[ك]", "ک", inst_names.lower()))
+        inst_name_parts = {p for p in re.split(r"[\s‌-]+", norm_inst_names) if len(p) >= 4 and p not in stop_words}
         norm_title = re.sub(r"[ي]", "ی", re.sub(r"[ك]", "ک", m.get("title", "").lower()))
         blob = re.sub(
             r"[ي]",
@@ -120,10 +123,10 @@ def match_academy_course_context(query_text: str) -> dict[str, Any] | None:
         )
         sc = 0
         for t in tokens:
-            if len(t) >= 3 and t in norm_inst:
+            if len(t) >= 4 and t in inst_name_parts:
                 instructor_matched = True
             if t in blob:
-                if t in norm_inst:
+                if t in norm_inst_names:
                     sc += 8
                 elif t in norm_title:
                     sc += 6
@@ -136,7 +139,7 @@ def match_academy_course_context(query_text: str) -> dict[str, Any] | None:
     scored.sort(key=lambda x: x[0], reverse=True)
 
     general_course_intent = bool(
-        re.search(r"(دوره|طرح\s*ملی|سرفصل|اساتید|استاد|مدرس|کارگاه|گام\s*اول|گام\s*دوم|گام\s*سوم|فوق\s*جامع|ثبت[‌ ]?نام|اقساط|تخفیف|گواهی|مدرک|کارآموزی|بورسیه|پروژه|پیش[‌ ]?نیاز|تقویم|تاریخ|شروع|پایان|پشتیبانی|طراحی\s*دارو|کولورکتال|آکادمی|خودمون|کتابچه)", q)
+        re.search(r"(طرح\s*ملی|آکادمی\s*بیوانفورماتیک|کتابچه\s*(?:دوره|طرح)|گام\s*(?:اول|دوم|سوم|۱|۲|۳)|فوق\s*جامع|بیوکان|دوره[‌ ]?(?:های|ی)?\s*(?:آکادمی|خودمون|ما|طرح|بیوانفورماتیک)|سرفصل[‌ ]?(?:های)?\s*(?:دوره|آکادمی|خودمون|ما|طرح)|اساتید\s*(?:دوره|آکادمی|خودمون|ما|طرح)|مدرس(?:ین|های)?\s*(?:دوره|آکادمی|خودمون|طرح)|کارآموزی\s*(?:دوره|آکادمی|طرح)|ثبت[‌ ]?نام\s*(?:دوره|آکادمی|طرح)|شهریه\s*(?:دوره|طرح)|اقساط\s*(?:دوره|طرح)|بورسیه\s*(?:دوره|آکادمی|طرح)|تخفیف\s*(?:دوره|طرح)|پشتیبانی\s*(?:دوره|آکادمی|مادام)|(?:ربط|متصل|ارجاع|دعوت|تبلیغ)\s*(?:بده|کن)?\s*(?:به\s*)?(?:دوره|طرح)|با\s*دعوت\s*(?:به\s*)?دوره|کلمه\s*طرح\s*ملی)", q)
     )
     if not general_course_intent and not instructor_matched:
         return None
