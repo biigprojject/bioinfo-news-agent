@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-11",
-  "daily_post_count": 5,
+  "daily_post_count": 10,
   "seen": {
     "https://www.nature.com/articles/s41592-026-03332-2": {
       "title": "Tissue reconstruction with generative AI",
@@ -2810,6 +2810,81 @@
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11VjBmcm1iR09Dci02dHhNVzFwZzZ3Ny13dXR4dlNKRG1TbUtETGFUTVNmU2RrVEFreTliakUwN3ZvNUkxZFpXUUhlbnpxZUNuYlpEN09KSGl1Umpz?oc=5": {
       "title": "What Is Bioinformatics? Funding & Careers",
       "ts": "2026-12-10T23:47:34.602264+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-alphafold-database-kinase.html": {
+      "title": "AlphaFold Database to integrate kinase data",
+      "ts": "2026-12-11T04:39:31.498961+00:00",
+      "status": "sent"
+    },
+    "https://www.genengnews.com/topics/artificial-intelligence/ai-drug-discovery-faces-its-reality-check": {
+      "title": "AI Drug Discovery Faces Its Reality Check",
+      "ts": "2026-12-11T04:39:31.498961+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41588-026-02845-y": {
+      "title": "Genetic loss of plasma cell identity correlates with myeloma resistance to anti-BCMA immunotherapy",
+      "ts": "2026-12-11T04:39:31.498961+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03347-9": {
+      "title": "Linking macroscale neuroimaging to microscale cellular atlases",
+      "ts": "2026-12-11T04:39:31.498961+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772267v1": {
+      "title": "Introducing Multi-Task Adaptations for Tabular Foundation Models to Predict HIV Resistance to Broadly Neutralizing Antibodies",
+      "ts": "2026-12-11T04:39:31.498961+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVmkzX0Zjek1yWGg0cTFKVkEwZ19iQ29MbTQ5ckEzS3JRNUFsaGNtd053cVlCUGRMNkdLem9RdkdtcEZfSWNSQVZILWZ4emNGbGVmLUhtSExEeU9URmRJRHpLSGpkNzZaTVZuRWFvMlBhMVdZM2l0V19QUnRuQmpZbGFUMTZldlVldE52OGFkR0lzdDVj?oc=5": {
+      "title": "DeepMind Releases AlphaFold Kinome Signaling Predictions",
+      "ts": "2026-12-11T04:39:31.498961+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGdUVHdoRDJVVG83Yk1tc3VBMHh0OTF0TW9nVFdIVk0zLTMtUFI2VjQyTzhxdW9xUngzbXFDRkRPSk5QbWFKck1KQlpHV01VZlBIaktUY1FkU2xUclZtVEMtN3psdzRqQnZCVGFMOUNKMTdFank3NXlPQnBYUmdLcDJkTFJrTnJab25WT0tZSFVxcTVxV1hBVFlaTFlKbndEM0ZlTmtnY1hLdw?oc=5": {
+      "title": "DeepMind's AlphaFold Kinome maps cellular kinase signaling networks",
+      "ts": "2026-12-11T04:39:31.498961+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRENfSW9iejQ1NC1WRlJMUzFVVi02SkZoWnpNQUJhZHp0bU9XR3NUaWwxUUtIQ1h2Rll3aC14d3ROYkl5WTV0aWpoelQ5T2h0c1BtZE9Uc1hwOXFfSlFQVkluMW9lTTdlSndQT3BGSXpJeGpMbEhyb0dVWUhKb3hFQ2xn?oc=5": {
+      "title": "Google DeepMind unveils AlphaFold Kinome to map cell signaling across six species",
+      "ts": "2026-12-11T04:39:31.498961+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYVlKYklHVU9HX1Jkb1dKRFFLMjJrNlZtcjI5X01HYWFjOW5UMTFDQjdwMDRBNWhTaEJjOXVNbG1jaUZ2bUhzX0kxeWNzOTJidktTVWIyMFMxZU9tSEtQUnhxOEhibmZNLUVYUy1md2l3Z2JzZE1wTnVZVG0tOTQxVjdVaUNWamZxZzZORTdGRQ?oc=5": {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "ts": "2026-12-11T04:39:31.498961+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.08.772438v1": {
+      "title": "Mapping Extracellular Vesicle Communication Across Human Single-Cell Atlases with EVChat",
+      "ts": "2026-12-11T04:39:31.498961+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.08.772224v1": {
+      "title": "HERO-ST: structure-conditioned spatial propagation for histology-based prediction of spatial gene expression",
+      "ts": "2026-12-11T04:39:31.498961+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.08.772165v1": {
+      "title": "Learnings from Knowledge-Driven Gene Selection with Large Language Models for Cancer Research",
+      "ts": "2026-12-11T04:39:31.498961+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XSkE3dHJEcWNUbE9IdTJBaW5tb1Rud0dEbWFPak5BeURQelNuam9qRGZEU2hxWkhaRFEzZWxUeEpJODhCY1dDNk9CTjl6TTJCVXhKeEczbXh6S25peTlKM0Y0TzFGNUJRazg2Y3JJcVk2MElIZXc?oc=5": {
+      "title": "AI Drug Discovery Startup Tacit Labs Raises $48 Million Series A Co-Led by a16z and Sequoia",
+      "ts": "2026-12-11T04:39:31.498961+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMnQxb3RIdmNoTlRXb2FLN3l4LTJmVWotaWVoazlQWXdEYlVZMWhDdVZRTDFfMmNJeWlfLVVKWDF5cTZvMU1tZUVqNEFpY1djOGZWUFZqSVA5TWE1Y1ozZC05R1k1Z01TNkpXdVJnT1NRZUlzb0dqZ09lanNWTF8xZ0tFaWdLUVk1Z1E?oc=5": {
+      "title": "AlphaFold Kinome Cuts a Kinase Shortlist From 33 to 12",
+      "ts": "2026-12-11T04:39:31.498961+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWlFTbDdlMkFKTGI3ekR2dzlIU0hNRlM1aEp3TURKUjNRU1NPYnBNLWFzY0kyU0p2MkhsSXg2VXBrMWpTelBZVzRBVF9vd3hhQVExX0tGbGFiOVNsaVFqYUVqX2NfSnJfSy0yTTBMR1FTNF80cVkxVnFWY0xlTEFsUVRTa3d2NlRSVWQ4d0VR?oc=5": {
+      "title": "AlphaFold Kinome Predicts Kinase–Substrate Links in Six Species",
+      "ts": "2026-12-11T04:39:31.498961+00:00",
       "status": "skipped"
     }
   }
