@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-12",
-  "daily_post_count": 15,
+  "daily_post_count": 20,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -225,6 +225,81 @@
     "https://endpoints.news/fda-tech-chief-eyes-more-postmarket-oversight-for-gen-ai-powered-medical-devices": {
       "title": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices",
       "ts": "2026-12-11T22:19:27.223001+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772501v1": {
+      "title": "Single-cell perturbation and outcome prediction in CAR-T therapy with CAR-CellGemma",
+      "ts": "2026-12-12T17:22:57.455212+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1": {
+      "title": "Steering protein language models at single-residue resolution accelerates low-N protein engineering",
+      "ts": "2026-12-12T17:22:57.455212+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41588-026-02845-y": {
+      "title": "Genetic loss of plasma cell identity correlates with myeloma resistance to anti-BCMA immunotherapy",
+      "ts": "2026-12-12T17:22:57.455212+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772780v1": {
+      "title": "Perturbation-specific gene prioritization improves effect detection and representation learning for heterogeneous CRISPR screens",
+      "ts": "2026-12-12T17:22:57.455212+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772736v1": {
+      "title": "RNAProfile-Q: an RNA foundation model for post-transcriptional regulation",
+      "ts": "2026-12-12T17:22:57.455212+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43177858/": {
+      "title": "MIBiG 5.0: advancing biosynthetic gene cluster curation through global collaboration.",
+      "ts": "2026-12-12T17:22:57.455212+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03347-9": {
+      "title": "Linking macroscale neuroimaging to microscale cellular atlases",
+      "ts": "2026-12-12T17:22:57.455212+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772842v1": {
+      "title": "Ballistic : Recovering spatial domain trajectories with Optimal Transport",
+      "ts": "2026-12-12T17:22:57.455212+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.1993045": {
+      "title": "Theoretical investigation of Carya illinoinensis phytoconstituents targeting RpsL in Klebsiella pneumoniae",
+      "ts": "2026-12-12T17:22:57.455212+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772854v1": {
+      "title": "Benchmarking computational methods for spatial multi-omics integration",
+      "ts": "2026-12-12T17:22:57.455212+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772496v1": {
+      "title": "Long-read sequencing reveals recurrent and tissue-specific somatic variants in adult mouse tissues",
+      "ts": "2026-12-12T17:22:57.455212+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772896v1": {
+      "title": "Systematic enhancer relocation reveals the impact of genomic context on regulatory activity",
+      "ts": "2026-12-12T17:22:57.455212+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772716v1": {
+      "title": "DNA damage induces transient chromatin remodeling at primate endogenous retroviral elements in human cardiomyocytes",
+      "ts": "2026-12-12T17:22:57.455212+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772639v1": {
+      "title": "Genomics of heifer pregnancy, days to conception, and days open in Red Angus heifers",
+      "ts": "2026-12-12T17:22:57.455212+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43170664/": {
+      "title": "Mechanistic Interpretability of Antibody Language Models Using SAEs.",
+      "ts": "2026-12-12T17:22:57.455212+00:00",
       "status": "skipped"
     }
   }
