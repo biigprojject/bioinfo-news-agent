@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-12",
-  "daily_post_count": 20,
+  "daily_date": "2026-12-13",
+  "daily_post_count": 5,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -300,6 +300,81 @@
     "https://pubmed.ncbi.nlm.nih.gov/43170664/": {
       "title": "Mechanistic Interpretability of Antibody Language Models Using SAEs.",
       "ts": "2026-12-12T17:22:57.455212+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease": {
+      "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+      "ts": "2026-12-12T21:00:45.357471+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-79583-6": {
+      "title": "GigaHeart: a cardiac-specific CT foundation model for heart sizing",
+      "ts": "2026-12-12T21:00:45.357471+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-80319-9": {
+      "title": "Akkermansia muciniphila extracellular vesicles protect mice with depleted microbiota from Salmonella Enteritidis via RARα activation",
+      "ts": "2026-12-12T21:00:45.357471+00:00",
+      "status": "sent"
+    },
+    "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx": {
+      "title": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
+      "ts": "2026-12-12T21:00:45.357471+00:00",
+      "status": "sent"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "ts": "2026-12-12T21:00:45.357471+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95OEQtaXZITVRuc0tjeWktN2dQTmhFMUxic1N3cE1lN2lQT2dnU3VMSlp0eE1TM0MyMl9ER2N3RGpsMjZTQ1VPTGQtVlZpRWZCaGx3?oc=5": {
+      "title": "Google Unveils Groundbreaking New AlphaFold Model: 50-Year Nobel Laureate Yeast Research Breakthrough Transforms AI Protein Structure Prediction Testbed",
+      "ts": "2026-12-12T21:00:45.357471+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa1YyakVrTF9uN2U0bnZuWW1XWU9mbXU4WHZXR08yeGRPRDF5VHA4aEUwWGFEZlRLSmpMUElBbE9xX3F0TXZYSThxcXU4T3AyeXo2bWlteDBVT1ZjRVBHWXBZYlMwaFlMaTFVLU5jZlNzS3VDa3JRVDFhWnlQeHhwTXl5VGRnU0l5ZHUyZFRsVkRaN2hOVF9mZDJ3OU9MMVB4MWc?oc=5": {
+      "title": "Bioinformatics Study Links Huajiao to Shared Alzheimer’s and Depression Gene",
+      "ts": "2026-12-12T21:00:45.357471+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment": {
+      "title": "STAT+: NIH to study Ozempic as long Covid treatment",
+      "ts": "2026-12-12T21:00:45.357471+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ05qZHNGZVM3VkhUanEtMlE3bUIwNkMxMDRxZTV6aUprTUR1b3Q5b09oNHgzTjR2NEJTb1RHXzRQZEVDWUtEZGlvMkNWYkJtS3BvWkpNa203UTQyQXBJdGIwdEV1bm52emZvSkdheGQxZ013Y0hMeW5pX2ZDUU5hRy1Ba3NFOFhoa2d1SkRUS2QzYi03a1IybGYtWDNEWUJrN0dhV3BNN3BNVUtwY0E?oc=5": {
+      "title": "How Flagship-backed Alltrna is leveraging tRNAs for treatment of genetic disease",
+      "ts": "2026-12-12T21:00:45.357471+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGRJamJuOEFpUFVRQ1otVkdlU1A0UzZpc3Z5QTVhZzU0YzJHZXJfLXNNUGV6N2s2YlR3VWdocFVJQnloUWlWbGVIWEtOVGxpSDNSeldOY2ZXRldwN1JZbDFnWDZyblgyZDE4dUo3RVpLeWtwLWUyNVM3WG5OR3Y0U043b3pqV3gtamVwTXg0c2hWd0x1WVNIM1hoS3BoUXFfdl8w?oc=5": {
+      "title": "Niroda debuts with $195M to rival Vertex and Lilly in non-opioid pain space",
+      "ts": "2026-12-12T21:00:45.357471+00:00",
+      "status": "skipped"
+    },
+    "https://openai.com/index/introducing-gpt-6-3-astra": {
+      "title": "Introducing GPT‑6.3 Astra",
+      "ts": "2026-12-12T21:00:45.357471+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base": {
+      "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+      "ts": "2026-12-12T21:00:45.357471+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-79755-4": {
+      "title": "Seeing through randomness with topological light",
+      "ts": "2026-12-12T21:00:45.357471+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra": {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "ts": "2026-12-12T21:00:45.357471+00:00",
+      "status": "skipped"
+    },
+    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": {
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "ts": "2026-12-12T21:00:45.357471+00:00",
       "status": "skipped"
     }
   }
