@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-13",
-  "daily_post_count": 10,
+  "daily_post_count": 15,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -450,6 +450,81 @@
     "https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease": {
       "title": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease",
       "ts": "2026-12-12T23:48:53.538152+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0d6bUtuMkpjcldHMV9OdFhXdGFXMmNrOG1wSXZnTWo1Rm5zR2xmOHh5U3gwYjEtc2tIWHR6UlVCVUhyay00Y1JuYy1aRlk4dmhNVGhPeFhCMFhyaG00WHVkSFR2TXFtQVN4Mll2dTYzWFdHUFI4UWJLUlYwWG9ycGdfd3BYMFVpR1FnenhEN1RWa3lOQ05BVA?oc=5": {
+      "title": "Bioinformatics Market to Reach $43.5 Billion by 2030, Driven by AI Integration and Expanding Genomics Applications",
+      "ts": "2026-12-12T23:54:23.769539+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQW9oUWR0WkxGTDZxbFhtREZibENWSzlrSGZvRkdIRXN3S3hITDBEMmROcGlXTWd5Q2hycWMybGF3ZlhTbmhpa1NPOGhheEQwMlB2WFRxOGRnMmFwUm56Z2pyMDVpZEhIZTNhRTBvT0RuWEI0NVNkcGppOVJGc3NEQWdHcWp2eVVRa0JmMzZOYkJBVjBhRDBrZGliQnp3MUtKLVpncUxDYXpOanozeUJINkpnNkFOX0FDV0E?oc=5": {
+      "title": "Discovering 6 applications of bioinformatics in drug repurposing",
+      "ts": "2026-12-12T23:54:23.769539+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zQjJqSUJDa19yNkN5T1RXTWp6eGFacU41T01aX09GeUlfQkt0QXJlVUNfMmhZQU5nYm54eDg2VmVQWXI1UHpVbnVIZnNRZkprSjVWeFdTOWxJVnZaRnEw?oc=5": {
+      "title": "Bioinformatics analysis of innovative multi-epitope vaccine utilizing MAGE-A, MAM-A, and Gal-3 for breast cancer management",
+      "ts": "2026-12-12T23:54:23.769539+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOekhzYkxmR2JIenRGTWt6R1B6YzhxdHhvTWhrcGh3UzdoZ0dyN19USzlWVVY3WlZ0Yzc4T3JTT1VEa095SFk1ZzlxYlhHQW5MQ1h2UERJM3duQ2tjbEtnb2RHaVoteERfd0k4YkVIX0Y4Ql9hWUR2RmpNNm9SMkUxM2cwNFdyd1F2YWR0RGpJZmxmalps?oc=5": {
+      "title": "The role and application of bioinformatics techniques and tools in drug discovery",
+      "ts": "2026-12-12T23:54:23.769539+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SYS01Wm5oOEEySThXMWFDdzlPb05kcEFGV0FfN0wzTEpyc3RDQ1BwSkxrblg4WklDVzBmeUllOUxucWl2R0VpVURDU2FXdEpzbVowdUZIWXpydS1EdXFr?oc=5": {
+      "title": "Exploring the health benefits of gut microbiota metabolites on combating ulcerative colitis via network pharmacology, bioinformatics and molecular docking",
+      "ts": "2026-12-12T23:54:23.769539+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYVJyYzhsNXVmVlVxTDFpWHR2cGFTOTltcnFoajNuUjBaMHpBUXFaMDczcFpvMnVtalBKMGFrWnAtRmd3SmZlTmQ2UEpUSFlxdVVzeTNqZ0lhN3YwV0ZjdFgtaWFuRXc5OU5DcHZXWFpqYUlSMTR0TUZvYlhnVjV0S3ZGV0lTRy1vQ1piQnlsa3E4UEt4bXp2X1RzNTd6UWlVcFBfNW5NWmRCTnhSbU5LTGlNVjU?oc=5": {
+      "title": "The Benefits of Interdisciplinary Research: Our Experience With Pathogen Bioinformatics",
+      "ts": "2026-12-12T23:54:23.769539+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUm01N1hMaE4xNi1IajJpUktGYnB4dE9ZZHZwWHRtcU5zT3hDUW5OUkFxcXF5OWxnSVQzcktRTWNKUzFNLVpRNExqank2ajY5b0lBblBId1NFWXFKcWltcC03SXJDM3BrNDc2RE95NHRuNHJnMVpPTFRhWVNWRDZqNG9NMjRDRHc4R2VPS2JRVExLMmtTTDZxdE9B?oc=5": {
+      "title": "Quantum natural language processing and its applications in bioinformatics: a comprehensive review of methodologies, concepts, and future directions",
+      "ts": "2026-12-12T23:54:23.769539+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMirgJBVV95cUxOTms1czJZQjg5VmE0UE9jRWVjdnZpU3N0RDhBNFcwSVk0a1BEWGtreUxrUjlaWkZSZlBUemRhVGtueGF3MEhHVzRpVjdQR1RLWGcwX1YxN2NpTjJ1TF92RjNNaFktVUFXdGpMOXFJQ0JUZWxpT29Yd192WEE3X0FQSEJTY1pMTFBCLUtjTV96dEdVVmU2X3h4UmdESmFhRVIwV2pLbmNMR3NkaktzNWhGWm5hdXdtdl9vSENmZjlzYU9nbWZGM2ZNMnU1ZENHTlNpMnptYjdLZ2c5NFJUNXRJTk1Yd3NYa2F0QW5nRkFlZHdINHBJR1A3UUlJNGxISEJjekNYbmdaejFJR05HVEZKU2pQaUhIZGR6QldrMHE3d194VlROeTFJZEJ2a0szUQ?oc=5": {
+      "title": "Responsible Use of Large Language Models in Microbial Genomics and Bioinformatics: A Life-Science Framework for Reliability, Reproducibility, and Risk-Aware Interpretation",
+      "ts": "2026-12-12T23:54:23.769539+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFSGhwcmstUVZJZWdPY2J2SVgwaE91ZW5sZnFWcVdLU2k3ZWZGNlRPdnAteEdMQ0lPTTVHZk5kNkhtblNVUjh2WFJ2akEwYXRXOFZBOGhaSzhqT0IxcUxN?oc=5": {
+      "title": "Bioinformatics-aided identification, characterization and applications of mushroom linalool synthases",
+      "ts": "2026-12-12T23:54:23.769539+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYWVJQmJsV2tJQnZUZ2w3ZGlYZjVnZG8xZnRrV1lEUjBZS2FGYXNETzRtN2NWVkx3WnA3XzE0cWVDaktfeDM3cGJwTEZ5ZExybmFrc2Y1WXNlYk8xX2R1TFg5STJraDVOZ3lxUmZiN21VZC0xWWhDQlhkNlFRejlQcWN4SjVadUtWbkh0VXlXNkpTMWlKbS03MHZHX3N6RWF4UHQyU2VVZw?oc=5": {
+      "title": "Beyond the hype: an empirical assessment of quantum computing in bioinformatics",
+      "ts": "2026-12-12T23:54:23.769539+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UQUpGOG1KX2dxenNkS005Q3FyVGU5MUZyZXVTV0RaTURDNF9GcVRkRmhHUkhRTnFHZm5IY3RFbDdxRy1VX3dObWFSUEc4bGdzMFYtVXY1aGtCNW52UnBadlJYb3E?oc=5": {
+      "title": "Large language models and their applications in bioinformatics | Computational and Structural Biotechnology Journal",
+      "ts": "2026-12-12T23:54:23.769539+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02MmI0RE1FNjdCRmJtZDdzeFVkWUlNSEtrMDlxaG1kOFJxdFNXeXpQQ0M2TUpub0JRU05iNk9ZRHRZNmhQN21tLTNkbGFQNWpRdlNuZG9Ma3d4Wmg5?oc=5": {
+      "title": "Review: Foundation models in bioinformatics",
+      "ts": "2026-12-12T23:54:23.769539+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa0FMLUhTRTJseVJSREpHNFkwLTBvNEkzOXVJanVNaXgzT0R6b1UyU19UcEM2Q3JhN1NxUlNXVlpiYlBFaWU5bFVkUkpqeDJwRDhWVFpZZ3AwMlAtZmNMdUxITFBEd21KQnhXcng3UG5BZjhfbUJDdlhvZ3NNWTI1N1dQb3NNQV8zcjRaVGxQMi14SnN1QXAyaTFNNG9RQ3VFdTdndnpQQklzYndudlJ5MThRc3RUNWRmMHM4?oc=5": {
+      "title": "Future Cancer Care: Anticipating “Panomics” with Bioinformatics",
+      "ts": "2026-12-12T23:54:23.769539+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sME81alZkNTY0VmxDMzN2dVNrZU1KY01HVnp3RGpkUTAxQ09Qa3Y1ZElsR3huU2xKTUh4YXVQNkhqcHMtNkhRYmo1c2FVVzFOUnZjQnNOQmJoOFQ4eThfUmpoektqZXRf?oc=5": {
+      "title": "Team proposes plan to use bioinformatics, open data to boost science in developing countries",
+      "ts": "2026-12-12T23:54:23.769539+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iRjlsb25RTlgwblFIVjg1X3I5dFA5dUhPaW04S0x2ZzhZSmRiMXB3RTcwX0xhendRYU5qZXgwQjA3cTRPc2dKaHVvTXFmZkZvSHJ4dV9mTzZ3dGVKTkFJN29TR0hBRXM?oc=5": {
+      "title": "Bioinformatics and biomedical informatics with ChatGPT: Year one review - Wang - 2024 - Quantitative Biology",
+      "ts": "2026-12-12T23:54:23.769539+00:00",
       "status": "skipped"
     }
   }
