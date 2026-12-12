@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-13",
-  "daily_post_count": 5,
+  "daily_post_count": 10,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -375,6 +375,81 @@
     "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": {
       "title": "How US and Chinese LLMs Build on Each Other",
       "ts": "2026-12-12T21:00:45.357471+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02873-8": {
+      "title": "Ancestry bias in variant effect predictors",
+      "ts": "2026-12-12T23:48:53.538152+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeWNSZ3dqWXVZWmtjMzRqYTBlOWNEcXpWV0tGaklVVXZOLTctR01lekVUNkluNEpEMFcwLWlybVZDbktEOTBoNm9oMU9oWm5IdEVuS3gyM3hIUUNZVERuRkRpX0Fsc1JaNHJyYjVmdXYzek51aVp5YzB2SHVpZUFIblg5eXlmZ3YyZkpNR3dGYjN0V0k4WXVyMzN5LS1wejAwcmc?oc=5": {
+      "title": "AI Drug Discovery Faces Its Reality Check",
+      "ts": "2026-12-12T23:48:53.538152+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41588-026-02879-2": {
+      "title": "Dynamic optimization of extrachromosomal DNA copy number promotes tumor growth",
+      "ts": "2026-12-12T23:48:53.538152+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/biontech-says-it-wont-partner-with-founders-new-company": {
+      "title": "BioNTech says it won't partner with founders' new company",
+      "ts": "2026-12-12T23:48:53.538152+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/d41586-026-04068-x": {
+      "title": "US lawmakers block controversial White House science overhaul",
+      "ts": "2026-12-12T23:48:53.538152+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/novo-nordisk-foundation-names-new-ceo-as-krogsgaard-thomsen-moves-to-chair": {
+      "title": "Novo Nordisk Foundation names new CEO as Krogsgaard Thomsen moves to chair",
+      "ts": "2026-12-12T23:48:53.538152+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/vanda-says-no-to-bausch-healths-ma-offer": {
+      "title": "Vanda says no to Bausch Health’s M&A offer",
+      "ts": "2026-12-12T23:48:53.538152+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/ai-scribes-lost-their-edge-now-theyre-trying-on-new-identities": {
+      "title": "AI scribes lost their edge. Now they’re trying on new identities",
+      "ts": "2026-12-12T23:48:53.538152+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/endpoints-100-survey-biotech-execs-arent-partying-about-their-prospects-for-2027-but-theyll-do": {
+      "title": "Endpoints 100 survey: Biotech execs aren’t partying about their prospects for 2027, but they’ll do",
+      "ts": "2026-12-12T23:48:53.538152+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/bristol-myers-to-buy-blood-disorder-biotech-halia-for-1-8b": {
+      "title": "Bristol Myers to buy blood disorder biotech Halia for $1.8B",
+      "ts": "2026-12-12T23:48:53.538152+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients": {
+      "title": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
+      "ts": "2026-12-12T23:48:53.538152+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2hlTGt6djFhRHR2SGlPUVVvNURKWHhnekE4b1VuM2VmTURBMnJMdkNmeTB3N3ZoWm91R0g2SlNWM2NxM3Y1NXR5VG0tNldjSlhZZ2NYV1hvdjJFVzBaSmhmZGxhVHluSjc3Q1hiRGpZX2ZLbm5Vb1RiQjl1ZGRWUHBuTU5CVHNCd3dsR3RxRFdDOFJ2dEpXZXZnc3NEaFFVV0hBQ2VralFJLXNmd1N0YXQ3Ny12aW1wOG9kQUstT1RJQ2M?oc=5": {
+      "title": "ASH: J&J’s trispecific combo notches 100% response rate in multiple myeloma phase 2",
+      "ts": "2026-12-12T23:48:53.538152+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjFWdnJhUDlFM2lqU1RvMkRUNzhaNVFKeUkyeGF6bk1IN01zaWNWZmhNc3BFV0tfeDNaNV9PV0NoR1lnazEyZmpRdE9jSGFxNXIxMDk5aXpwa3pBX09WemhuY29XLXRjUm5KZDI2RWtHUTBFNVdhS25UamVxd1ZnRnJVeTdBOXJodmp5UmNjdWxaQQ?oc=5": {
+      "title": "What Is AbbVie (ABBV) Getting From Its New AI Drug Discovery Partnership?",
+      "ts": "2026-12-12T23:48:53.538152+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02881-8": {
+      "title": "Genome-wide analyses identify 147 loci associated with obstructive sleep apnea",
+      "ts": "2026-12-12T23:48:53.538152+00:00",
+      "status": "skipped"
+    },
+    "https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease": {
+      "title": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease",
+      "ts": "2026-12-12T23:48:53.538152+00:00",
       "status": "skipped"
     }
   }
