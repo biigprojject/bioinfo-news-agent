@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-13",
-  "daily_post_count": 18,
+  "daily_post_count": 21,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -600,6 +600,81 @@
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVnNpaXkyOV8zNXhkR3RST0l1WFpHdkZXUmRVcFJGMTdHT1B2UThXYXZiTWVlYW5yVUQzMkdiakFjV1ZqTElwLXBQYm42ek5aRFo0V21QTWlWalFES213NHhOUmVKdWZZNWlGVUZZLWJ5aXpERy1PYk1zdFNpblNFblVRLTZrU0twaHRHYzZlU29UX0hyV0pMTGRQNU5YLVBGLTRzX1BR?oc=5": {
       "title": "Computational Biology Careers in India: Jobs, Salary and Future Scope",
       "ts": "2026-12-13T00:08:15.954872+00:00",
+      "status": "skipped"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261212075349.htm": {
+      "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+      "ts": "2026-12-13T20:14:04.937677+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUzl0NFBnZHZCdUtDT2ZrVG1wZXJCOUdKdFBueVpoelc0RUhfQTQyb19QZEFISTgzMEc5M2x6aE9VLWx4NVNvcDBaREtpYmZYODdFWFpSX3BoT3I5ZUNUd1FqTnc2aUFKMVpnYl9VTjlBamo2T1h0TGpZd195X1E4a0tUOEEwRjVnaU15ajN4SDdoTlRDb3c0a0lZLVU5RWVFWXpRNdIBpAFBVV95cUxNUzl0NFBnZHZCdUtDT2ZrVG1wZXJCOUdKdFBueVpoelc0RUhfQTQyb19QZEFISTgzMEc5M2x6aE9VLWx4NVNvcDBaREtpYmZYODdFWFpSX3BoT3I5ZUNUd1FqTnc2aUFKMVpnYl9VTjlBamo2T1h0TGpZd195X1E4a0tUOEEwRjVnaU15ajN4SDdoTlRDb3c0a0lZLVU5RWVFWXpRNQ?oc=5": {
+      "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+      "ts": "2026-12-13T20:14:04.937677+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-80130-6": {
+      "title": "Stereoselective methyl-swapping demonstrates target specificity of the cognitive enhancer ISRIB",
+      "ts": "2026-12-13T20:14:04.937677+00:00",
+      "status": "sent"
+    },
+    "https://www.marktechpost.com/2026/12/13/how-llms-are-trained": {
+      "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+      "ts": "2026-12-13T20:14:04.937677+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release": {
+      "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+      "ts": "2026-12-13T20:14:04.937677+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model": {
+      "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+      "ts": "2026-12-13T20:14:04.937677+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-79931-6": {
+      "title": "Scalable quantum sensing with robust multiparticle plasmonic systems",
+      "ts": "2026-12-13T20:14:04.937677+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80187-3": {
+      "title": "Identification of the upper hair follicle as the EGFR-dependent antimicrobial gatekeeper of the skin",
+      "ts": "2026-12-13T20:14:04.937677+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html": {
+      "title": "Doppelgänger frogs reveal separate evolutionary origins",
+      "ts": "2026-12-13T20:14:04.937677+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai": {
+      "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+      "ts": "2026-12-13T20:14:04.937677+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html": {
+      "title": "New biosensor could save millions of birds and halt the animal-to-human spread of avian influenza",
+      "ts": "2026-12-13T20:14:04.937677+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-cells-protein-genes.html": {
+      "title": "How cells use protein levels to control genes",
+      "ts": "2026-12-13T20:14:04.937677+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-major-freshwater-fish-lineages-emerged.html": {
+      "title": "Major freshwater fish lineages emerged near the extinction of nonavian dinosaurs, study suggests",
+      "ts": "2026-12-13T20:14:04.937677+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-remarkable-comeback-michigan-ancient-lake.html": {
+      "title": "A remarkable comeback for Michigan's ancient lake sturgeon",
+      "ts": "2026-12-13T20:14:04.937677+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-wisdom-believed-world-oldest-wild.html": {
+      "title": "Wisdom, believed to be the world's oldest wild bird, spotted by biologist on Hawaiian island",
+      "ts": "2026-12-13T20:14:04.937677+00:00",
       "status": "skipped"
     }
   }
