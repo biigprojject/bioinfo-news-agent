@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-13",
-  "daily_post_count": 15,
+  "daily_post_count": 18,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -525,6 +525,81 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iRjlsb25RTlgwblFIVjg1X3I5dFA5dUhPaW04S0x2ZzhZSmRiMXB3RTcwX0xhendRYU5qZXgwQjA3cTRPc2dKaHVvTXFmZkZvSHJ4dV9mTzZ3dGVKTkFJN29TR0hBRXM?oc=5": {
       "title": "Bioinformatics and biomedical informatics with ChatGPT: Year one review - Wang - 2024 - Quantitative Biology",
       "ts": "2026-12-12T23:54:23.769539+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYXM0LWp0MUtQcWlmVFM3SzBzSkFSWnZnRXFnQ3o3U0JqZ2x1SmhZcGxDaHB1YkdSMjRWRFQ5RnVWbXlMV04zdkhFNkNWbWNGNF9URFIzQWZXakpPZWpPZmhLVURxcHk0V3RiZzUtNVZaMHk5X09iSW5zNXp5YUZIRXR5Q1ZBQ1BzYkl1d0J3dWZsQnYzaGNMd1RxdW1PeU5YbVlSWkVFNGhRRWZka01ZTDBOR1A5c0tLX0UyRC1IcE9iQklCZ0tkYmlTNU41OHE1MExZaTctOA?oc=5": {
+      "title": "Changing shape of healthcare careers: Medical AI, Bioinformatics and Health Data Science",
+      "ts": "2026-12-13T00:08:15.954872+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/42904650/": {
+      "title": "Exploring antimicrobial resistance in wild and domestic animal populations: combining publicly available data with BV-BRC resources to introduce bioinformatics in an undergraduate classroom.",
+      "ts": "2026-12-13T00:08:15.954872+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR1lYTmhqWmFSel9mTXZ4TzJfRjA0Yk9COWNKRE5FcUtzclZwc3FBcDVYOXpaWTlCaXIxay1KT0hqNXZ1LVFVdk5YejMtSmxRQmhsR092T0VrbTBlaDFfZ1h0bjZCYmxYbEtUazdvUW9ibGh3aFJiZG14bzM2Wk9ueGdGeEdUN3Qy?oc=5": {
+      "title": "Why Bioinformatics Is Becoming a Must-Have Skill for Biologists",
+      "ts": "2026-12-13T00:08:15.954872+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RUnZOdVQ1alBRdGtJclFNYzM2WDlXV0JQb240ZzV6ZWQtMjgwQWdnOFNLVzhVNHN5X0phTVJ6cGJjS1kxSDlqYTdOVXRJd044LWFSS08xSFg1MlRPWW5Vem8yNXB4bldqb0FTVGJNOEJqNEF0X2gwYkp3cw?oc=5": {
+      "title": "Bioinformatics Market Size, Share & Trends Report 2035",
+      "ts": "2026-12-13T00:08:15.954872+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOTV4bzNhSUZDUFBGVDVlU2RxZTlSZUFxRE1oMG9oMFJXVGVyNnV3SXk4QjNlSEdSR1QyOGNUdUI4Q3BHM0VNZVZlWC1HVGFQTV9JN2FlY0tBUldoWERRTXYxcmVBcU12b0IxY09XQ0xXeHRjWkRtR3JfdExVSzdhNGRBVzg3U2FmNkJVUm5Ga1JZbHlOUEZRYTUwTFU5dkh4WVlHTTJfSHkyS0VOTVI0aGRCTjBLWjdw?oc=5": {
+      "title": "Biotechnology vs Bioinformatics: Eligibility, Salary, Jobs and Future Scope in India",
+      "ts": "2026-12-13T00:08:15.954872+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNk1KQWRXc1Bzd0N6STE0SnM2R0xwQmxsakR0QWFEUVlRTGJseDFHOW56Um5KVXowYWV0VWVzaWtuMkFsT3RnOXk1ZmFaeWNMRk85cllzVW9PTHh4S0tKeGNnaV9mZE9hNE1yckYxd2haSnZ0ZUhEWTdIYWRMTDEwY2xjSTY4UFE3RnhNQWZZclpRbFc1LVdQbkdTeFJYdEdnVGFrOFRlLU9LTkhVaERuaWd3?oc=5": {
+      "title": "Complete Guide to Bioinformatics & Computational Biology Careers (India Edition)",
+      "ts": "2026-12-13T00:08:15.954872+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5WUlTZnBCaWZ6cDg1aW43akJVN0gyd1hvaEVCWFJWbUgyN285VEMtMDE3NnZHNk5vVzl0aXgtVF8xWDhzNnRPS0I5LVFySm9fQ2pfNUhNd25DZ2h1QTZHVG5BRVl6TTZBT29n?oc=5": {
+      "title": "What jobs can you get with a bioinformatics degree?",
+      "ts": "2026-12-13T00:08:15.954872+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZGViWDFhSFFiZmdXa2owRlF0SHB2WDRwT3ZtTThBSnZYUVRObGNka3RyOTBxaUVweTBNTFlLNkxfbjE5TE1CVnZiNkNUQU9BaFFkWVpzTU0xUjlMQlVvSkZnSTNoTlZIWlNqV3dTbUhiX0FGQ1dXb2g3ZDN1T2RCUmtnb1AwTnBYcnNjMUZpY180Yk5teFBBNE4wdWN4QWx3Q0NpcjZuX0dKMzBlUkdUYnhheTRtdm04cEdfeTNHcmhlbWp6LTA0SGRJcw?oc=5": {
+      "title": "B.Tech CSE vs Bioinformatics at Amity University: Course Scope, Jobs, and Career Paths 2026",
+      "ts": "2026-12-13T00:08:15.954872+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZGpnX2xOdnVSVWoxckJwUHM0ampRcUtRWnpKTllXVXBpOUNiTWtvb3hWQnB5UHo5R1dqNmc3YlgxeVFfZUFzcVhTaFlSMmVQaGM5N25PSEhhTnpTMVFnZ0lmQ2V5bHZ3SmExVzA1cGs2Tnh1QVNhYWVIa3NWcGRPcm41NHJRX3NvVEY2NmhGZ1ZBY3NMaTBMQTRENWJrUEJWQ0owSjdpVdIBrwFBVV95cUxPNnYwNHhZM053YVM3a0J4RVZjcWRZNGlSUmJVOHU5YUR2S0t6WlFkUVg5LVFvVmkzcjRNTndQOTJOOWoyWGRNdlhtSTVmdTZLd3hVT09EVHpzYllkWnZRNnNZYlhzaWgzZ0llQ3dhY2ZhU2RtSXZpWlY4OGNUNkJSOURhT1l4VVBfY19RR0JucjRGeW1RY1BBZ1RFTktwNWFIRjhPMEdCdU5BbUNVYVQw?oc=5": {
+      "title": "M Tech Bioinformatics: Career Scope in Genomics, Pharma & AI Healthcare",
+      "ts": "2026-12-13T00:08:15.954872+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XdzhzSmRBNnplbzdTTXo4Z3pkTzFma0h6LU9oRDk1bElreU5XTlhqbGh0SWx2UmpzeHAtSmRmRWNueElGY3NwUmFvdkJDRi1JR3RUclZnVmxrVjhfb3R3ZFVvaHdsWVdVbk1XYjlwOTE1YzFVSFJOdUhXaw?oc=5": {
+      "title": "European Bioinformatics Number of Employees 2026 | Employee Count & Headcount Data",
+      "ts": "2026-12-13T00:08:15.954872+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZZzdkLWhHYS1iQzVNR2RXbWYxQ1I4UlUzLUpfQ2dnMVdyVm1JRkg4ZWl1OEtaQ0FKQWFnQTBINHBnRDNFR0RvS1lfV1N0YzVfSmNvbFkyaURXR3F1RGh1VS1YVXNsakFPeWEzZ3BXTm9yTXFvWUJ3NHR0WHRoNDQ?oc=5": {
+      "title": "How to Become a Bioinformatics Scientist: Key Steps!",
+      "ts": "2026-12-13T00:08:15.954872+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOEJoM1dQVElMQUpkNWdCSEFOZXotTURReXNUUXRtcUg1VFd1amItVXB5UUhMcm1ncXJfYy1pcUdVX0pGcHluOWxaRlh4ek1mbHV5MHNJSWlUVFZ2V0ZkM3dadFVkckZvMzNpYXVBUGxEVWsydUtKRWtqdUtBb3d2Q0g2QXladlNJMVlnVDYzZnp5bXpBeU5V?oc=5": {
+      "title": "How Curiosity Ignited a Career Pivot into Bioinformatics",
+      "ts": "2026-12-13T00:08:15.954872+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11VjBmcm1iR09Dci02dHhNVzFwZzZ3Ny13dXR4dlNKRG1TbUtETGFUTVNmU2RrVEFreTliakUwN3ZvNUkxZFpXUUhlbnpxZUNuYlpEN09KSGl1Umpz?oc=5": {
+      "title": "What Is Bioinformatics? Funding & Careers",
+      "ts": "2026-12-13T00:08:15.954872+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTm80WEdabVJwYno0VG96SERENlJ4dXNxS1NERFFjaG5hUjQzZWVwT1VNbTl2Z1JKQV9RMW9XWkdtM2xKYTZJVWt0SzZNa1MtM3hod1hPS2pfTFFNSi00OENTSFk3cHlPLXVNRFNUQk50c1dfSVllVXZDNkZzWTJMZEdiTTlsVnl6?oc=5": {
+      "title": "Bioinformatics + AI/ML Career: A Beginner’s Guide",
+      "ts": "2026-12-13T00:08:15.954872+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVnNpaXkyOV8zNXhkR3RST0l1WFpHdkZXUmRVcFJGMTdHT1B2UThXYXZiTWVlYW5yVUQzMkdiakFjV1ZqTElwLXBQYm42ek5aRFo0V21QTWlWalFES213NHhOUmVKdWZZNWlGVUZZLWJ5aXpERy1PYk1zdFNpblNFblVRLTZrU0twaHRHYzZlU29UX0hyV0pMTGRQNU5YLVBGLTRzX1BR?oc=5": {
+      "title": "Computational Biology Careers in India: Jobs, Salary and Future Scope",
+      "ts": "2026-12-13T00:08:15.954872+00:00",
       "status": "skipped"
     }
   }
