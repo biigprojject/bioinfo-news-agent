@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-14",
-  "daily_post_count": 8,
+  "daily_post_count": 11,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -825,6 +825,81 @@
     "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html": {
       "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
       "ts": "2026-12-14T02:01:51.432538+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80909-7": {
+      "title": "Bio-inspired compound eyes for autonomous multimodal endoscopic palpation",
+      "ts": "2026-12-14T09:06:49.282955+00:00",
+      "status": "sent"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261212075347.htm": {
+      "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+      "ts": "2026-12-14T09:06:49.282955+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-80139-x": {
+      "title": "SMAD7 contributes to T cell resistance to TGF-β and development of type 1 diabetes",
+      "ts": "2026-12-14T09:06:49.282955+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.08.772424v1": {
+      "title": "Orthogonal Memory Routing Preserves Long-range Regulatory Signals in DNA Sequence Models",
+      "ts": "2026-12-14T09:06:49.282955+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.1969805": {
+      "title": "Machine learning-based modeling and molecular dynamics simulations reveal a potential post-transcriptional mechanism of SOX2 autoregulation and suggest competition with HuR",
+      "ts": "2026-12-14T09:06:49.282955+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.13.773672v1": {
+      "title": "Devo: A spatiotemporal world model of cell state across development and disease",
+      "ts": "2026-12-14T09:06:49.282955+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.12.773528v1": {
+      "title": "Single-specimen long-read genomics uncovers diverse patterns of genome evolution across tardigrades",
+      "ts": "2026-12-14T09:06:49.282955+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.08.772399v1": {
+      "title": "Protease Cleavage-Site Prediction: A Comparative Evaluation of Substrate-Level and Protease-Level Holdout",
+      "ts": "2026-12-14T09:06:49.282955+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.08.772434v1": {
+      "title": "Inter-individual variation in gut microbiome obscures tumor-associated signal in colorectal cancer",
+      "ts": "2026-12-14T09:06:49.282955+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.2037114": {
+      "title": "Annotation of candidate virulence-associated proteins and predicted virulence mechanisms in Plasmodiophora brassicae",
+      "ts": "2026-12-14T09:06:49.282955+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-79875-x": {
+      "title": "Adaptive and regenerative myelination engage distinct clonal oligodendrocyte generation routes in the developing zebrafish central nervous system",
+      "ts": "2026-12-14T09:06:49.282955+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80363-5": {
+      "title": "Conserved candidate extracellular electron transfer machinery is widespread and transcriptionally active across deep peat profiles",
+      "ts": "2026-12-14T09:06:49.282955+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.08.772017v1": {
+      "title": "PyGAGE: A python package for generally applicable gene set enrichment",
+      "ts": "2026-12-14T09:06:49.282955+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.12.773555v1": {
+      "title": "ROI Protein Browser: from tissue regions of interest to publication-ready spatial omics figures",
+      "ts": "2026-12-14T09:06:49.282955+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.771662v1": {
+      "title": "MetaboDynamics: A Bayesian Approach to Quantifying the Plasticity of Longitudinal Metabolite Abundances",
+      "ts": "2026-12-14T09:06:49.282955+00:00",
       "status": "skipped"
     }
   }
