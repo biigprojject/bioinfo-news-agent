@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-14",
-  "daily_post_count": 5,
+  "daily_post_count": 8,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -750,6 +750,81 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.10.772844v1": {
       "title": "Towards routine telomere-to-telomere plant genomes from Oxford Nanopore Q20+ reads",
       "ts": "2026-12-14T01:40:08.764757+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting": {
+      "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+      "ts": "2026-12-14T02:01:51.432538+00:00",
+      "status": "sent"
+    },
+    "https://doi.org/10.1039/d6lc00632a": {
+      "title": "Rapid multiplex detection of tropical viral pathogens from whole blood using a portable, smartphone-assisted handheld instrument",
+      "ts": "2026-12-14T02:01:51.432538+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/ash26-jj-touts-talvey-tecvayli-combination-data-in-earlier-line-multiple-myeloma": {
+      "title": "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma",
+      "ts": "2026-12-14T02:01:51.432538+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeEo4TUJnR01WdGtvNTdNeUJRYm16VjlUYVk1clZGVVVneHhvTzcxSm5CQUpJV2dOTVZFQUFaNE1IX1ZfaktCd2dBUjNMbHFpUExtUWxLYUpzVHM3Z2gtX2txMjZoQ1hEbl9fTFpOS3hIZmU1ZGNHSkdzNUtXNVpzQ0VzTDctSTNLVFdfRGpxOUhkeXJlZ1VrSmJ0RTVVNnRsZTFGMnlzdG1RM0NSd3FLZUdWLWQ4WUs2UmwyM0Vub1I5cnZiN0U0UdIBzgFBVV95cUxPZ2liQzBST1Vxc1ZEczkzaEIzdFAtc29nY3l3czNCbzN3S05sQ1VOYWdpN0FGVHdBenhUWWdKUkwtWlA2aGJOV1ZZT2g3b1VQdi1FTWZvUGozSVlIbFU3QkhnbUNOZ084akEyOHpISlF0OVo5dHZURUFpYXZJMmdXMGdINmR0RlJ2a0JnQkNUdXBTbTlyMmhaZHJPRVJDVXVzODNEdTA3VjR2SGdrZlp5V1hoQkFTbmV2cVd1ZGNuQVlKWkdNN2N6QkRtUndFQQ?oc=5": {
+      "title": "Vandalur tiger sparks viral AI memes, jokes as tense search continues | Trending",
+      "ts": "2026-12-14T02:01:51.432538+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.3748/wjg.121052": {
+      "title": "Testing for hepatitis C virus and hepatitis B virus/hepatitis D virus: Current scenarios and perspectives in Italy",
+      "ts": "2026-12-14T02:01:51.432538+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/ash26-pfizer-chases-jj-with-phase-3-elrexfio-wins-in-earlier-line-multiple-myeloma": {
+      "title": "#ASH26: Pfizer chases J&J with Phase 3 Elrexfio wins in earlier-line multiple myeloma",
+      "ts": "2026-12-14T02:01:51.432538+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma": {
+      "title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
+      "ts": "2026-12-14T02:01:51.432538+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/fda-delays-corcepts-review-astrazeneca-details-phase-3-miss-in-breast-cancer": {
+      "title": "FDA delays Corcept's review; AstraZeneca details Phase 3 miss in breast cancer",
+      "ts": "2026-12-14T02:01:51.432538+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/pain-biotech-with-assets-from-korea-china-aims-to-outdo-vertexs-journavx-with-195m": {
+      "title": "Pain biotech with assets from Korea, China aims to outdo Vertex's Journavx with $195M",
+      "ts": "2026-12-14T02:01:51.432538+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2l3c0o1RnlYOC1VUHlOOENfamprVE9pM1hWRE9ZRm53dFlIbGlLMXZKNmd0SXhzT0NpSi04U2d2VXZPeEtrMFJaWnNPdU0zaUVPX3BGZS05VnNaT1BaNzRaSC1CaUhpWk5SUjNOalVCVU1vMG1kODAxMmJsUWN4WGdUTlBScEdKUUV2WjRTSWRIRUlBU2hGRWxZbjZzLVB2VkMxUXBSNHpWd3JtTFV1VWlHdUJKeTA?oc=5": {
+      "title": "Epicrispr chooses SPAC route to public markets to fund rare muscle disease treatment",
+      "ts": "2026-12-14T02:01:51.432538+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RQ19XQ29vcmZPWk9UZW1ZZlBXOEt5Q3JfTUxHdlV6b2pkUk95NVNXZHFrX3Q1b3hUTkY0cUlwa2tSRm5UaEJ1MkMzTkRmTWxaR0J2aGFsSm9pUk0?oc=5": {
+      "title": "Curia's Douglas Kitchen Says AI Drug Discovery Is Mostly Old Wine in New Bottles",
+      "ts": "2026-12-14T02:01:51.432538+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure": {
+      "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+      "ts": "2026-12-14T02:01:51.432538+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart": {
+      "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
+      "ts": "2026-12-14T02:01:51.432538+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-dog-human-longevity-patterns.html": {
+      "title": "Study connects dog and human longevity patterns",
+      "ts": "2026-12-14T02:01:51.432538+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html": {
+      "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
+      "ts": "2026-12-14T02:01:51.432538+00:00",
       "status": "skipped"
     }
   }
