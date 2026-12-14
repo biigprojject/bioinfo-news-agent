@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-13",
-  "daily_post_count": 21,
+  "daily_date": "2026-12-14",
+  "daily_post_count": 5,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -675,6 +675,81 @@
     "https://phys.org/news/2026-12-wisdom-believed-world-oldest-wild.html": {
       "title": "Wisdom, believed to be the world's oldest wild bird, spotted by biologist on Hawaiian island",
       "ts": "2026-12-13T20:14:04.937677+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772751v1": {
+      "title": "Herbal medicine knowledge-guided representation learning identifies botanical modulators of PD-L1 blockade",
+      "ts": "2026-12-14T01:40:08.764757+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772541v1": {
+      "title": "ViroCatch: sensitive enrichment of divergent human-infecting viruses via nanopore adaptive sampling",
+      "ts": "2026-12-14T01:40:08.764757+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772077v1": {
+      "title": "Genotype-resolved single-cell transcriptomics reveals context-dependent effects of genetic variants",
+      "ts": "2026-12-14T01:40:08.764757+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772618v1": {
+      "title": "Alignment-aware spatial inference of differential expression across tissue sections with MAISE",
+      "ts": "2026-12-14T01:40:08.764757+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.07.771294v1": {
+      "title": "Evaluating the pre-clinical utility of zebrafish scales for modelling cellular and genetic determinants of human skeletal health.",
+      "ts": "2026-12-14T01:40:08.764757+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.11.773206v1": {
+      "title": "Comprehensive Performance Evaluation of Emerging Long-Read Sequencing Technologies",
+      "ts": "2026-12-14T01:40:08.764757+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.771494v1": {
+      "title": "Evidence-weighted taxonomic classification of ancient metagenomes with TackleBox: Fillet",
+      "ts": "2026-12-14T01:40:08.764757+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.08.772407v1": {
+      "title": "eGPS 2.0: A VOICE-powered platform for evolutionary and multi-omics analysis",
+      "ts": "2026-12-14T01:40:08.764757+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772603v1": {
+      "title": "ont-region-report: an auditable gene centered regional evidence report for Oxford Nanopore sequencing",
+      "ts": "2026-12-14T01:40:08.764757+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.11.773359v1": {
+      "title": "Transposable elements alter the variability rather than the mean of adjacent gene expression in Drosophila",
+      "ts": "2026-12-14T01:40:08.764757+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772959v1": {
+      "title": "Environment associations and genetic diversity reveal vulnerability to global change for a widespread tree species at risk",
+      "ts": "2026-12-14T01:40:08.764757+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772900v1": {
+      "title": "STAG2-cohesin maintains enhancer coherence",
+      "ts": "2026-12-14T01:40:08.764757+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.773148v1": {
+      "title": "Data-driven guidelines for high-quality CUT&Tag experiments",
+      "ts": "2026-12-14T01:40:08.764757+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772932v1": {
+      "title": "The genome of the reef-building coral Pocillopora tuahiniensis from Mo'orea, French Polynesia",
+      "ts": "2026-12-14T01:40:08.764757+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772844v1": {
+      "title": "Towards routine telomere-to-telomere plant genomes from Oxford Nanopore Q20+ reads",
+      "ts": "2026-12-14T01:40:08.764757+00:00",
       "status": "skipped"
     }
   }
