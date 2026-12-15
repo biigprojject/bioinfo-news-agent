@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-15",
-  "daily_post_count": 10,
+  "daily_post_count": 15,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -1050,6 +1050,81 @@
     "https://pubmed.ncbi.nlm.nih.gov/43158421/": {
       "title": "Fanpy 2.0: Wavefunctions implementation and analysis tools for flexible Ansatz design.",
       "ts": "2026-12-15T00:52:39.090592+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.21782v1": {
+      "title": "Routine colonoscopy images reveal a mucosal ageing phenotype associated with subsequent colorectal risk",
+      "ts": "2026-12-15T08:52:37.093846+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41588-026-02834-1": {
+      "title": "A multi-regional single-cell transcriptomic atlas of Parkinson’s disease",
+      "ts": "2026-12-15T08:52:37.093846+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43187047/": {
+      "title": "ToxKAN: A Knowledge-Guided Kolmogorov-Arnold Framework for Mechanistic Drug Toxicity Prediction.",
+      "ts": "2026-12-15T08:52:37.093846+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.21346v1": {
+      "title": "Benchmarking large language models for antibody binding prediction with BaGround",
+      "ts": "2026-12-15T08:52:37.093846+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.771872v1": {
+      "title": "Reconciling AI and X-ray with FoldXPro, repair it first",
+      "ts": "2026-12-15T08:52:37.093846+00:00",
+      "status": "sent"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.1942433": {
+      "title": "MLPsemble: a lightweight ensemble framework for retinal ganglion cell subtype classification using single-cell RNA sequencing data",
+      "ts": "2026-12-15T08:52:37.093846+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.773108v1": {
+      "title": "CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics",
+      "ts": "2026-12-15T08:52:37.093846+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.22072v1": {
+      "title": "Boltzmann Is All You Need",
+      "ts": "2026-12-15T08:52:37.093846+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.22237v1": {
+      "title": "VitaKernels: Unlocking Hidden Speedups in Scientific AI via Agentic GPU Kernel Optimization",
+      "ts": "2026-12-15T08:52:37.093846+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014966": {
+      "title": "Improved inference of multiscale sequence statistics in generative protein models",
+      "ts": "2026-12-15T08:52:37.093846+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.11.773236v1": {
+      "title": "Do Natural PETases Exist: A Spatial Investigation of Amino Acids in Natural PET-Hydrolyzing Enzymes",
+      "ts": "2026-12-15T08:52:37.093846+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.01.770511v1": {
+      "title": "A systematic meta-analysis of transposable element transcriptional signatures predicts aging in Caenorhabditis elegans",
+      "ts": "2026-12-15T08:52:37.093846+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.22135v1": {
+      "title": "Shared specification makes biological interactions traceable across scales in AI-generated crop models",
+      "ts": "2026-12-15T08:52:37.093846+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.773029v1": {
+      "title": "Sexual orientation identity differences in DNA methylation-based measures of biological aging: a longitudinal cohort investigation from birth to young adulthood",
+      "ts": "2026-12-15T08:52:37.093846+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.11.773354v1": {
+      "title": "Scalable genotype-phenotype mapping of somatic clones in hundreds of thousands of single cells",
+      "ts": "2026-12-15T08:52:37.093846+00:00",
       "status": "skipped"
     }
   }
