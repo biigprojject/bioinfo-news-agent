@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-15",
-  "daily_post_count": 5,
+  "daily_post_count": 10,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -975,6 +975,81 @@
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ORmUtYUtvRWN0bzU3WXltYkdqYzd2OGZpaW5HTF92b2xGd1JRTllxOG9yT3owV0VvVFVSU2JnOVNNWFk2OGFnUkhqbUIxQVdkdjRjSVRpLUdrOHZmckc0?oc=5": {
       "title": "Immunogenic cell death biomarkers for sepsis diagnosis and mechanism via integrated bioinformatics",
       "ts": "2026-12-15T00:49:09.345995+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43183203/": {
+      "title": "MIL2Het: learning patient phenotypes from single-cell heterogeneity with multi-view prior-knowledge-informed graph learning.",
+      "ts": "2026-12-15T00:52:39.090592+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43133536/": {
+      "title": "The NERDD microservices platform for deploying machine learning models in drug discovery.",
+      "ts": "2026-12-15T00:52:39.090592+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43150555/": {
+      "title": "GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models.",
+      "ts": "2026-12-15T00:52:39.090592+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43134458/": {
+      "title": "Automated Transcription Factor Cluster Analysis Toolkit (ATAT).",
+      "ts": "2026-12-15T00:52:39.090592+00:00",
+      "status": "sent"
+    },
+    "https://doi.org/10.66224/hjcmed.1.1.4": {
+      "title": "Engineering a Multi-Epitope Vaccine for Leishmania infantum: A combination of traditional immuno-informatic tools and python programming Approaches",
+      "ts": "2026-12-15T00:52:39.090592+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hUVA0SGNDS2RmbkdkWExueVp1V2FiSzF6T0k0eHVZOGhWZGktRGxlZkhraGdZVUp4TG5zR242LXdQSXVkOHQ2M1RoNXlBV25XWEpkZG1KcElJWkk4MDhabzNDSUNqU3ZhNktr?oc=5": {
+      "title": "CGAS (Chloroplast Genome Analysis Suite): An automated python pipeline for comprehensive comparative chloroplast genomics",
+      "ts": "2026-12-15T00:52:39.090592+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZEFzMk9LR0VpYkZWVHM4RUdMTDRuNkxpbWRxRXZYTUtyV19ueF9fSzc1SHlvWDZScjVrdVBPbjIzampYc1FJU25GeTVWTS1LWlA1S3hVdEN3TmdKZTdVMHpOV0FSTWYzN3hfU3lpTFBYaEtyQXVyRDBCMVZhUDhKVmlZNnpuQ29Dc2N2eHZlU29fSTBYTGc?oc=5": {
+      "title": "Shai-Hulud \"Hades\" Wave Hits Six PyPI Bioinformatics Packages via Stolen Tokens",
+      "ts": "2026-12-15T00:52:39.090592+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.1039/d6an01023g": {
+      "title": "mioXpektron: a modular Python toolkit for ToF-SIMS spectral recalibration, preprocessing and analysis",
+      "ts": "2026-12-15T00:52:39.090592+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSVpjSERsNzIyazZVeEdmU0xZeEVJRkFERnNIU3hObW8xUXRLOWY2UlZHaUE4TkZ4S0xqQVU0eFBqVXk2Zk1hUjZtUFFac25CWV91cFBjWlpKamg1eko2RDI1cUpIZl9IWm5jLXJ6MG5YcktqMUlLaTRuRmdJSF9NaE9sUjM5U0t2dWo1dHRjelZaRE3SAZsBQVVfeXFMTl9qSnZVUE1qaEVxc1dVeU9WaE9jM19UeXVrZVNIX2hlUDZiSVNkNmZzY015R0pnSmNnZnJya1pkb1Q1N0FjcEIyay1TZG9XeHVxQ3hPbTNJT21xa1FNUGV3Z0tGRGFGV2xwLXkzVlF6ZHJMLVRIblFmU2VZaDA5b2JUSU1STkdfOUFZUF9BSDBScm44cjVQZF9ubU0?oc=5": {
+      "title": "What Makes Shoolini’s B Tech Bioinformatics Stand Out?",
+      "ts": "2026-12-15T00:52:39.090592+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43170639/": {
+      "title": "Predicting tsRNA-Disease Associations via RNA-FM Embeddings and Hard Negative Sampling.",
+      "ts": "2026-12-15T00:52:39.090592+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.1107/s2053230x26012203": {
+      "title": "X-Pro: a web-based tool for structural analysis of point mutations in protein structures",
+      "ts": "2026-12-15T00:52:39.090592+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2psRjVnZFI4OW8yQzVJRVctOU5fRnpkY3pPR2dDRWx4cFZvc1dUeUtpeTlyOHA3bHpBZkZxR2VRMXIzb1RGcUxJaUxlMC1LMXREdkQycE5yeEhkVkx6a2t0ekpUeE9rbXo1LXl2OFhJV3JFMWlGWjZTNE41X2NqYlF4ODNwZ2F4Mm9jb0tIOXY1Mzh1TjVRcExhcHl2c01PMFkyMmV0VVhNTnc?oc=5": {
+      "title": "Postdoctoral Fellow or Bioinformatics Scientist, Nomburg Lab (all genders)",
+      "ts": "2026-12-15T00:52:39.090592+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43159121/": {
+      "title": "NEXCISION: exact, validated, and scalable excision of genomic regions from phylogenomic NEXUS matrices.",
+      "ts": "2026-12-15T00:52:39.090592+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43160886/": {
+      "title": "A computational workflow for proteome-wide analysis of sulfur-containing amino acid distribution in crop proteomes.",
+      "ts": "2026-12-15T00:52:39.090592+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43158421/": {
+      "title": "Fanpy 2.0: Wavefunctions implementation and analysis tools for flexible Ansatz design.",
+      "ts": "2026-12-15T00:52:39.090592+00:00",
       "status": "skipped"
     }
   }
