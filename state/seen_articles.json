@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-14",
-  "daily_post_count": 11,
+  "daily_date": "2026-12-15",
+  "daily_post_count": 5,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -900,6 +900,81 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.10.771662v1": {
       "title": "MetaboDynamics: A Bayesian Approach to Quantifying the Plasticity of Longitudinal Metabolite Abundances",
       "ts": "2026-12-14T09:06:49.282955+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.5281/zenodo.18482595": {
+      "title": "Bioinformatics pipeline for: \"Effects of resource patch quality and connectivity on fungal colonization and metacommunity dynamics\"",
+      "ts": "2026-12-15T00:49:09.345995+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yMGdaYmZjZVQ4UWk4UEhsWVVxVVNBWGN4X3R6cEJlNHJxclIyYTZMR3I3WHp3X0gxeDF6UmQ3TlVfWHE1TjBfSm1kRXRJTVZtTm9GanZhbVNLMzU2eXJ3?oc=5": {
+      "title": "A bioinformatics analysis and experimental validation of PDGFD as a promising diagnostic biomarker for acute myeloid leukemia",
+      "ts": "2026-12-15T00:49:09.345995+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ERkhrekRtZmE2NnpLN05TSEY5dVVtV0ZEVkcyLWcwOHZDdXBSY3Q2RTNHM3lPZEZZdFQwTy1oOV81b3o5RlVxcUh4ZFNJYWhfaWtjSWJfVlNuT3VsSGNr?oc=5": {
+      "title": "Integrated bioinformatics, machine learning, and molecular docking reveal crosstalk genes and potential drugs between periodontitis and systemic lupus erythematosus",
+      "ts": "2026-12-15T00:49:09.345995+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ybWJ4RDJuTktISUEzR2FIU3BZQW1Fd0ttamV5YnZ0THBUMUpSdUJMUGtwQmxQV1VWOEd1dmNQZ0U2RlhGLVEtZGxKYXpfUWl0V3lLakpkZVVKbHBFZUxz?oc=5": {
+      "title": "Integrating machine learning and bioinformatics approaches for identifying novel diagnostic gene biomarkers in colorectal cancer",
+      "ts": "2026-12-15T00:49:09.345995+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NdENqYVU4TUlZcURUSEJvN3V6Q1YwakprQ3FvaGl4d1RBSkFtLTZiVzYwTnlQejRxSkEzcy12b2VFa01MNjluX1pUZVh0cmxreXhDYUNGRU9SU29XUHdr?oc=5": {
+      "title": "Integrating bioinformatics and machine learning for comprehensive analysis and validation of diagnostic biomarkers and immune cell infiltration characteristics in pediatric septic shock | Scientific Reports",
+      "ts": "2026-12-15T00:49:09.345995+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLUtib1Z2ME5nZUtfWnhLTHl2RmFfYmItMEk5VlFfNkI2bXpzT1ZRaHRsbkpndzFvdjRVM2hvTXlYNDc4ZmRBSThsRVNlZ2Q0RzBDOHZEM0lfbWpvRE0xdHV0MzRXQjNRNEtaM2NFSjVtZkpjQTBGVkdjeHUzWEoxNE42ZllkeEpaY3NldThxemRJZ1VMXzNEVUNrS1dNU1BzTUliamtRR2nSAbABQVVfeXFMUGR6d3U0VE40S3otS3JEZTRnR2l0UlB2SlMtZmVZdkowbG53Ulg1emZpSWhnVXFaR1otTFRVRFBSZ0hjc3pwWnlzOE1fQlV1NlIzZXlsa2JoS1BfdDZNVFRCVXpmR1pTcWNNTERXWUZfNXR1dVNCNFVqb25NemdUN2xwYTFWLUgyZV9aSXBCMlQ1dU5ScmtDQjJBZ2pfYm9LTEQ2RlM5NzI4U29nVzVXQlM?oc=5": {
+      "title": "The Rise of Bioinformatics: Students Learning Coding and Data Science",
+      "ts": "2026-12-15T00:49:09.345995+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QMElWcVlmYlQxLXBjWTJxUGROMm1KSUQtSlpGOWdDY3JwV2ZCOTNyXzN6RWF1UXJTY1dDUVF6QW1SWWNlVnRnMUEyWmVib0FBS3dPYjFuNzhOUVRkMUlr?oc=5": {
+      "title": "Identification of exosome-related genes in NSCLC via integrated bioinformatics and machine learning analysis",
+      "ts": "2026-12-15T00:49:09.345995+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeEszUTM0aHRSdWFBdDk0S2FaS0cwWFlwYTJnVEZxLW0tY1hsd3cyeGZWUlI4RndjbW9fZXlFTGFxZjJ6ek1fdktHU0VubGZDeW5iRHJJQ0JDZjhJaXA2bE9DaTd0UEZDMWVMLTFMWW90cURBcVl6SlVjbXMxN2ZTOW9DY0hLR3gwTXBxcVVYNzZtaFRNOXVoTVlHOFdDZG9D?oc=5": {
+      "title": "Free bioinformatics resources for students and researchers",
+      "ts": "2026-12-15T00:49:09.345995+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV2Fsazd4R0dZRFlBMW41VWVSZDNjdnNDak5hS3Mzc3J3cVBZSXp6QmFnS29CRTZXYVVkR1l5dlpROU42dzA1akpBczBQZHgwN0xFVUV2LUtCSTFLcWh0OWw1eDJ0WE9USW5XSzB1SW42QjViaURQQWZ2LWwxRi0wRGJHSERLSXNaNTRkanlnM25IT0lYSDBMUG8xWEV2OE0yb1dqcWx0ZmdnOEM0eG5QRmlQYUE0bmhvdlI4REU1Sm9wdksxXzRqbFZoTXJoMWcwZ3c?oc=5": {
+      "title": "Unlocking Scientific Potential: Year-Round Bioinformatics Training at Rockefeller University",
+      "ts": "2026-12-15T00:49:09.345995+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lNFR1YzZGZHlBT1hYZFVnM0k3a1NSS3FfUUcyRTByUVBVekhWY2lub1RvWGFncmhmRzlFeGRNaExqTGdfZ2lma0d2SkRvTnRWcUNvY1NwNWowYjFZVWpB?oc=5": {
+      "title": "Comprehensive bioinformatics analysis reveals prognostic significance and immunological roles of WNT gene family in breast cancer",
+      "ts": "2026-12-15T00:49:09.345995+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WWGJUM1MtY0dWMnY2aGZlOEdwaXUtcFZxWnhGZWJYMElFWHZ6TVlRSmJGMmdUTklwdDBGUXFIVEN2T2NOenU1NHhRUlJ3WTJvY1E0ei1yX2ZnMkdJU3d3?oc=5": {
+      "title": "Bioinformatics analysis of immune-related differentially expressed genes in Kawasaki disease",
+      "ts": "2026-12-15T00:49:09.345995+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OMlVGa1Vma3lCZ0h2MVpFcXpCMWJjSjZ5YnZfem1sbFhfdTZyNWV5aFR0UXRKdEU1Z1JjSHlNNGlreEt5Q0txR2NQbnRwRnhHa2U1M3h6NGNscDJOdTFv?oc=5": {
+      "title": "Bioinformatics analysis and preliminary validation of autophagy-related genes in asthma disease",
+      "ts": "2026-12-15T00:49:09.345995+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wblpobFl3TnlCZ0RNLXVDTzNhblQyMzNkSU5pYjVfbm1TRUk3dmVrclMxREI5QjV5MGl0RDdaQWU5UTJQU1RHVi1ZXzVuZEhJenlKOExYWUZiNkp2MV9F?oc=5": {
+      "title": "Identification of bacterial key genes and therapeutic targets in hypertensive patients with type 2 diabetes through bioinformatics analysis",
+      "ts": "2026-12-15T00:49:09.345995+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yaXZvRUR1VThWVkozTE95eExiMXVtUHVMNTNTX0tZcTNzTExNN0pVQ2NjalctNmEya0hGQ0h2VkY5SDdNYmIwdk5FMVVtbTRMclhBUS00RktlRllYekZJ?oc=5": {
+      "title": "Bioinformatics analysis of effective biomarkers and immune infiltration in type 2 diabetes with cognitive impairment and aging",
+      "ts": "2026-12-15T00:49:09.345995+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ORmUtYUtvRWN0bzU3WXltYkdqYzd2OGZpaW5HTF92b2xGd1JRTllxOG9yT3owV0VvVFVSU2JnOVNNWFk2OGFnUkhqbUIxQVdkdjRjSVRpLUdrOHZmckc0?oc=5": {
+      "title": "Immunogenic cell death biomarkers for sepsis diagnosis and mechanism via integrated bioinformatics",
+      "ts": "2026-12-15T00:49:09.345995+00:00",
       "status": "skipped"
     }
   }
