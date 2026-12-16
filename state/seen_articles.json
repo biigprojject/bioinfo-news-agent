@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-16",
-  "daily_post_count": 5,
+  "daily_post_count": 8,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -1200,6 +1200,81 @@
     "https://www.nature.com/articles/s41588-026-02837-y": {
       "title": "Comparing tangible retinal image characteristics with deep learning features reveals their complementarity for gene association and disease prediction",
       "ts": "2026-12-16T05:12:13.511570+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s43588-026-01100-y": {
+      "title": "Scalable phylogeny-guided alignment, genotyping and placement on pangenomes with Panmap",
+      "ts": "2026-12-16T09:38:57.523458+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03364-8": {
+      "title": "Massively parallel analysis of coding mutations with CodonPrime",
+      "ts": "2026-12-16T09:38:57.523458+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03410-5": {
+      "title": "Mixture of experts enables efficient, effective and interpretable protein representation",
+      "ts": "2026-12-16T09:38:57.523458+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773995v1": {
+      "title": "Multi-parametric MRI encodes signals that predict spatial gene expression in the mouse brain",
+      "ts": "2026-12-16T09:38:57.523458+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s43588-026-01086-7": {
+      "title": "Platform-specific count-matrix preprocessing workflows for spatial transcriptomics data analysis",
+      "ts": "2026-12-16T09:38:57.523458+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.24693v1": {
+      "title": "Local path spectral learning for protein-ligand binding affinity prediction",
+      "ts": "2026-12-16T09:38:57.523458+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773968v1": {
+      "title": "LORIS: learning from non-coding RNA reduces reading frame bias and improves splice-variant prediction",
+      "ts": "2026-12-16T09:38:57.523458+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773857v1": {
+      "title": "Protein language models do not share a universal latent space geometry",
+      "ts": "2026-12-16T09:38:57.523458+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.774021v1": {
+      "title": "Comparative genomics of extreme chromosomal rearrangements in Microtus voles",
+      "ts": "2026-12-16T09:38:57.523458+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.13.773759v1": {
+      "title": "PertRake: Calibrated Poisson raking enables efficient single-cell perturbation prediction",
+      "ts": "2026-12-16T09:38:57.523458+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.13.773765v1": {
+      "title": "Polynomial-time enumeration of Louvain clusterings across all resolution values in single-cell RNA sequencing",
+      "ts": "2026-12-16T09:38:57.523458+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.2007893": {
+      "title": "AI-guided structural modelling and dual docking: identifying potential TYLCV Rep inhibitors",
+      "ts": "2026-12-16T09:38:57.523458+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s43588-026-01072-z": {
+      "title": "Scalable low-energy molecular conformer generation with quantum mechanical accuracy",
+      "ts": "2026-12-16T09:38:57.523458+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.2031203": {
+      "title": "PATH-SYN: pathway-guided multi-omics transformer for drug combination synergy prediction",
+      "ts": "2026-12-16T09:38:57.523458+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772578v1": {
+      "title": "Atom-level attribution of protein mutation scores for folding and binding",
+      "ts": "2026-12-16T09:38:57.523458+00:00",
       "status": "skipped"
     }
   }
