@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-17",
-  "daily_post_count": 10,
+  "daily_post_count": 20,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -1500,6 +1500,101 @@
     "https://www.nature.com/articles/s42256-026-01350-5": {
       "title": "Cumulative agentic skill creation through autonomous development and evolution",
       "ts": "2026-12-16T21:54:37.926134+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/41052279/": {
+      "title": "Computational toxicology in drug discovery: applications of artificial intelligence in ADMET and toxicity prediction.",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/40336283/": {
+      "title": "Computational modelling of biological systems now and then: revisiting tools and visions from the beginning of the century.",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43018845/": {
+      "title": "Precision Neurology in Alzheimer's Disease: Genomics to Drug Optimization for Effective Therapeutic Intervention.",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/41929611/": {
+      "title": "Shaping the future of multiple myeloma with artificial intelligence and digital twins: from concept to clinic.",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "sent"
+    },
+    "https://doi.org/10.32942/x22t41": {
+      "title": "Bayes-First Approach to Statistics Training for Biologists",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/36426919/": {
+      "title": "An Assessment of the Predictive Performance of Current Machine Learning-Based Breast Cancer Risk Prediction Models: Systematic Review.",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/42443744/": {
+      "title": "Impact of QTL number, heritability and reference population size on the benefit of machine learning models over GBLUP in genomic prediction.",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43114463/": {
+      "title": "Nonlinear associations between animal- and plant-derived fats and dementia: integrating genetic risk and metabolomic profiling.",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "sent"
+    },
+    "https://doi.org/10.3389/fimmu.2026.2038273": {
+      "title": "Artificial intelligence for engineering the redox-immune microenvironment: from single-endpoint prediction to multidimensional, temporal, and verifiable design",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xYS1oazBibC1wUURYcHBGT0Jia01NNWlPR2VVaEIxWm5hekFBUVJOUHluLU9VdmdMVGtrR2ctTTROY0UzeHdrUm5YMFhKRHB3bHBQblI0ZVZ1dkxFS3lV?oc=5": {
+      "title": "Subjective data models in bioinformatics and how wet lab and computational biologists conceptualise data",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNzl5RThvRGJ4dmc1YVBjbzFBcjA2YVVzdjZSY3pGZlZTVVJUQVRzWEVLeUllTTlyZUpDSG84NEsyd1UtcWRYUU8zaTJaajlKTVlvZ1N6Q2p4ZnhwSGVSTE80ZngxcldTV0k3WFhUX0pRak8xNGZta25uWFpYbE5BdXRxWkNBWmVWN1diaDIyRmJVdlZhVlVB?oc=5": {
+      "title": "Perspective on the challenges and opportunities of accelerating drug discovery with artificial intelligence",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZTNha3N0ZkV4NW0zcXJPNmplWUh4cHNTZkZTeHF6VGhkbklrVVpwX2l5dC1WNVBJS2RWaW8waEJianYzZllaVnlhZ19SXzFBLTBMWmFVZGlpeFlDMWN2Nkc5QXUzMjFtZGJxZVVCTWp5RlZiQlg5WDgwQTdwUGFUMlpnVkFKd0YzT3FXbmh3?oc=5": {
+      "title": "Artificial intelligence in non-invasive colorectal cancer screening: current status, controversies, and future directions",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMThCdDE3NE1jbXRvM1IzME82Z2UwWndMRndhX1hzNG9XZURqOVRQLTlRcXFyelJnNUp6Y29YMzdneWRYdTRiLUoyN2R3d2dKU0lMWTQwNXIzUWxUMXlWYldJV2xFNmZ0RVlHd2ZzOGpQZjYyNHpxQmZMcmdEQ0pCVmMwRkIxNHowSWRYUThiZUdyTWpuUHl5WjhuVTM2NDZkdTg2dGl3bFNqbVRqaDRpajdnZw?oc=5": {
+      "title": "Diagnostic value and research progress of metagenomic sequencing combined with artificial intelligence in fever of unknown origin",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzZUR2RSQnA0RDhGaW50d1pGeVBfVzdxVUJuNkpsWlBDZXZ6UXA3c2YzdUdXU2ZrcTdUNGpxV0NkeW4zRUtDTmNlTll2QUtWVzNhZEVoX2lodE1yb3doMU5OTXNicDBuMEhSSFhtU2dHdVVrNi10ZFg0RkNzUjJaNHpUWWFyS3ZLVVk2RHZn?oc=5": {
+      "title": "Artificial intelligence applied in neoantigen identification facilitates personalized cancer immunotherapy",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRFRhMHJka3dDTGRHQmo2akh5bmpYdjd3RzBOSkZpckI2SmtHLWhUdHliRjd6Sm1ibVNIVGFpS1Q4amkyYkdDN3VPZThUWDlPbVRnLTBTYnJhVUNTZ1lKbHhTeHIzUm9wbUdPcTQ5M2VSUWd5bXF1VEpWY05SMDJUSzVCMTR0QTI3M2lMZkdTX1BsdGRw?oc=5": {
+      "title": "Operationalizing “One Health” as “One Digital Health” Through a Global Framework That Emphasizes Fair and Equitable Sharing of Benefits From the Use of Artificial Intelligence and Related Digital Technologies",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfWXdvRXlSSDhpQU1oMDBlTklKQi1tUE9nYkgwdW9tR29OWGxRMkU4YlVoN1hxSnJjaFd1MHBzMzA1N3UydXF6Q2l1TklyR1hiWEx2R2tJcktQdUtZUTRB?oc=5": {
+      "title": "Integrative machine learning models predict prostate cancer diagnosis and biochemical recurrence risk: Advancing precision oncology",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/42071137/": {
+      "title": "The Era of Large-Scale Data in Biological Sciences.",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHp5c21heGtPak9meTZ3UGVsaEw0WDhqOV9IcEVfY1N2U2lCTVRZUVFuZ2RiaFo1QzByTU5lT2VBZjMzYi1JX3c1ZjRaN2lKZkg5ZG9LUkFzMEFiaVRrQnBCTG1aaF9BcHk3TVRtclgxdTNmOFJfc1JKWHVvSy05X1dPX0dWemF6RFA5SzNYUVFOaVFTNEE?oc=5": {
+      "title": "ChatGPT and the rise of large language models: the new AI-driven infodemic threat in public health",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.3389/fphar.2026.2000369": {
+      "title": "Plant-derived exosome-like nanovesicles in acute kidney injury: gut–kidney axis, evidence, and translational challenges",
+      "ts": "2026-12-16T22:21:05.545591+00:00",
       "status": "skipped"
     }
   }
