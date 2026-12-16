@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-15",
-  "daily_post_count": 15,
+  "daily_date": "2026-12-16",
+  "daily_post_count": 5,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -1125,6 +1125,81 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.11.773354v1": {
       "title": "Scalable genotype-phenotype mapping of somatic clones in hundreds of thousands of single cells",
       "ts": "2026-12-15T08:52:37.093846+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/fda-approves-grails-multi-cancer-test": {
+      "title": "FDA approves Grail's multi-cancer test",
+      "ts": "2026-12-16T05:12:13.511570+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlZYY0lwaWxxRUcycDdSYnpoNmNZLUFoQjNnUFRjWEw3eXRDX1BVbF9VZjBSS3dkQ1AxZUNHZmdHTjY1QkcxcmpoYXR2VXhkcERjQ3o0S2xnd0NrMXoxZWxXbG9yeHRIWEJ5UkNEbHNvUWhqNDNXcGtReG5hRy1JR2I1aG14X3p3VTlDdlBVTQ?oc=5": {
+      "title": "Gemini Agents Lift AlphaFold Accuracy 27% on CASP17 Targets",
+      "ts": "2026-12-16T05:12:13.511570+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.24909v1": {
+      "title": "A foundation model of visual brain activity across modalities and species",
+      "ts": "2026-12-16T05:12:13.511570+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03326-0": {
+      "title": "REFLEX: massively scalable single-cell immune repertoire and multiomic profiling",
+      "ts": "2026-12-16T05:12:13.511570+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.13.773593v1": {
+      "title": "Complete single-cell multiomics spanning the microbial tree of life",
+      "ts": "2026-12-16T05:12:13.511570+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNendUcC00MVpRcUE4MjdSTnpNUGY1NHBKZkVvMTZZNU5lVHpjT19Tc0NubkphTENPWndkWVVqY0Q2NHNETkNzQnVqMG1VdFREUko1a1phUVJUVzNWdHNfNk9jVEtKR09XUTRUYkY3UXRMN1RaYUg5NnBOSzI0TGc1RW1XRWtON1JTbmF1VjM2YzZoeTFxcmpISg?oc=5": {
+      "title": "Google's Gemini agents lift AlphaFold 3 scores and speed science software",
+      "ts": "2026-12-16T05:12:13.511570+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.13.773717v1": {
+      "title": "RNA Zoo: a collection of AI models for RNA function prediction",
+      "ts": "2026-12-16T05:12:13.511570+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772128v1": {
+      "title": "SCALER: A Unified Generative Framework for Virtual Embryo Modeling from Cell States to Tissue Organization",
+      "ts": "2026-12-16T05:12:13.511570+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.12.773568v1": {
+      "title": "Sub-Angstrom Global and Partial Cryo-EM Fitting and Proteome-Scale Search via FlashVESPER",
+      "ts": "2026-12-16T05:12:13.511570+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773747v1": {
+      "title": "Calibrated Drug - Target Interaction Prediction via Frozen Chemical and Protein Foundation Models",
+      "ts": "2026-12-16T05:12:13.511570+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.12.773531v1": {
+      "title": "π-UltraProt: a multimodal foundation model with run-adaptive rescoring for proteomics mass spectrometry",
+      "ts": "2026-12-16T05:12:13.511570+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNDdhcFRsaW9aUUVsSmlHb0pPZFM5OV9LRHBIS1Y2NDduMGI4aDQwb1J0LUppc2F4NURyZmFLRzdTWFhScjZxTTExT3pCRGZQU0otOUFQU3pMN08wS0U0eUtrMTctSS1seEdkQVJzSE9CWWlWbFhVb19UNi1CV0VGVThyeHZ5Z1V3TGRYQ1ktV2E5U0kyaFZtVUI1LWFJSlVxdVhsaHFkMzI3UEJoSjlTNzRkaVVjcDE4aURmWHo0Y2txdlVvWEdHYnhYeXZ5UQ?oc=5": {
+      "title": "BAAI Open-Sources OCDDE v0.1, Bridging Generative AI and Real-World Drug Discovery",
+      "ts": "2026-12-16T05:12:13.511570+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772832v1": {
+      "title": "Deep Learning-Driven Multi-Omics Integration for Survival and Drug Response Prediction in Ovarian Cancer",
+      "ts": "2026-12-16T05:12:13.511570+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41587-026-03380-1": {
+      "title": "Volumetric imaging",
+      "ts": "2026-12-16T05:12:13.511570+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02837-y": {
+      "title": "Comparing tangible retinal image characteristics with deep learning features reveals their complementarity for gene association and disease prediction",
+      "ts": "2026-12-16T05:12:13.511570+00:00",
       "status": "skipped"
     }
   }
