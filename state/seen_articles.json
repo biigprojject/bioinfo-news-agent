@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-17",
-  "daily_post_count": 5,
+  "daily_post_count": 10,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -1425,6 +1425,81 @@
     "https://www.frontiersin.org/articles/10.3389/fbinf.2026.2016179": {
       "title": "TIGAR is associated with an immunosuppressive microenvironment and predicts prognosis in LUAD",
       "ts": "2026-12-16T21:49:57.078596+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/ai-audit-raises-concerns-over-research-from-nobel-laureate-david-bakers-lab": {
+      "title": "AI audit raises concerns over research from Nobel laureate David Baker's lab",
+      "ts": "2026-12-16T21:54:37.926134+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773932v1": {
+      "title": "Fast and Accurate Peptidome-Wide Prediction of TCR Cross-Reactive HLA-Presented Peptides with SCoPETCR",
+      "ts": "2026-12-16T21:54:37.926134+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774177v1": {
+      "title": "GeneFacet: Contextual gene representations in heterogeneous biological graphs",
+      "ts": "2026-12-16T21:54:37.926134+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.774042v1": {
+      "title": "Large language model agents with adaptive expert context for extracting cyclic peptide structures and properties",
+      "ts": "2026-12-16T21:54:37.926134+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774151v1": {
+      "title": "Pooling and layer choice in protein language models: a case study on homology",
+      "ts": "2026-12-16T21:54:37.926134+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVozUmM2eTJpVUozS252Xy03ejBlTTJMQ2puM3ZxbjExakFpOE9tOF9HeXBPSTR3MzlPbzdSS2FzelF3TWRCMTRmZGxVYWdXQjgxdklxVDc5QU5EbXgzdEFESXBPLVNtWVpRVzV2TXBodzZURWUya1V2YlIwSXZkdG1MclVWc0t2R3kw?oc=5": {
+      "title": "Alphafold is a great technology but it has its limits - Walter Bradley Center for Natural and Artificial Intelligence",
+      "ts": "2026-12-16T21:54:37.926134+00:00",
+      "status": "skipped"
+    },
+    "https://www.genengnews.com/topics/translational-medicine/landmark-study-reveals-most-detailed-whole-brain-blueprint-of-neuronal-connectivity": {
+      "title": "Landmark Study Reveals Most Detailed Whole-Brain Blueprint of Neuronal Connectivity",
+      "ts": "2026-12-16T21:54:37.926134+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.3004163": {
+      "title": "The life sciences in 2026: From AI to Zygnematophyceae",
+      "ts": "2026-12-16T21:54:37.926134+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.24080v1": {
+      "title": "Stimulus-Evoked Network Dynamics in Human Cortical Organoids: An Invariant Synchronous Response, Frequency-Dependent Bidirectional Plasticity, and the Reproducibility of Organoid Intelligence",
+      "ts": "2026-12-16T21:54:37.926134+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s43588-026-01089-4": {
+      "title": "Scalable MatMul-free language modeling on neuromorphic hardware",
+      "ts": "2026-12-16T21:54:37.926134+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03300-w": {
+      "title": "EVOKE: a guiding tool for the selection of methods to prepare extracellular vesicles from human biofluids",
+      "ts": "2026-12-16T21:54:37.926134+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43194629/": {
+      "title": "Grappling With the Ethics of Organoid Intelligence and Biocomputing.",
+      "ts": "2026-12-16T21:54:37.926134+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772935v1": {
+      "title": "Same name, different entity: disambiguating genes and proteins with pretrained language models: a CoDiet study",
+      "ts": "2026-12-16T21:54:37.926134+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772940v1": {
+      "title": "Haldane Lifeforms 2.0: An Integrated Offline Desktop Workstation for Reproducible Codon-Aware Phylogenetics, Molecular Construct Design, and Capillary Trace Verification",
+      "ts": "2026-12-16T21:54:37.926134+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s42256-026-01350-5": {
+      "title": "Cumulative agentic skill creation through autonomous development and evolution",
+      "ts": "2026-12-16T21:54:37.926134+00:00",
       "status": "skipped"
     }
   }
