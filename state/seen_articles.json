@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-16",
-  "daily_post_count": 8,
+  "daily_post_count": 11,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -1275,6 +1275,81 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.09.772578v1": {
       "title": "Atom-level attribution of protein mutation scores for folding and binding",
       "ts": "2026-12-16T09:38:57.523458+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/ai-bio-terray-raises-157m-series-c-from-nvidia-jane-street": {
+      "title": "AI bio Terray raises $157M Series C from Nvidia, Jane Street",
+      "ts": "2026-12-16T16:17:37.610828+00:00",
+      "status": "sent"
+    },
+    "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research": {
+      "title": "STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference",
+      "ts": "2026-12-16T16:17:37.610828+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41588-026-02880-9": {
+      "title": "Large-scale genetics integrated with fine-mapping and single-cell analyses prioritizes effector genes and cellular contexts underlying glaucoma risk",
+      "ts": "2026-12-16T16:17:37.610828+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03360-y": {
+      "title": "Large-scale single-cell long-read genomics enables high-resolution microbiome profiling",
+      "ts": "2026-12-16T16:17:37.610828+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015003": {
+      "title": "Mutation-informed sequence learning reveals a proteome-scale grammar of molecular interactions",
+      "ts": "2026-12-16T16:17:37.610828+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03375-5": {
+      "title": "Codon degeneracy expands the design space for prime editing",
+      "ts": "2026-12-16T16:17:37.610828+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03361-x": {
+      "title": "Long-read sequencing resolves thousands of microbial genomes in parallel",
+      "ts": "2026-12-16T16:17:37.610828+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03355-9": {
+      "title": "Uncovering diversity in brain wiring from noisy sequencing data",
+      "ts": "2026-12-16T16:17:37.610828+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03394-2": {
+      "title": "Optopharmacological tools for spatiotemporal control of oxytocin signaling in the central nervous system and periphery",
+      "ts": "2026-12-16T16:17:37.610828+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/fda-approves-novartis-targeted-sjogrens-disease-treatment": {
+      "title": "FDA approves Novartis' targeted Sjögren’s disease treatment",
+      "ts": "2026-12-16T16:17:37.610828+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWtvSWpzSl9XUEZTU0xKSHptWEJOaUxWcU9ORFo0RE1NWndMVG9BekEwc21HN2k2bGpLWllJQmZvSHZ1enF6REhBMXRJNjZjQmlvdGN0VlNqYWJJOU1JRFpQUDFCMUhtdHQ4NFVwUjZneWM3QUZNeXh4bnVra0phSzdKVGpjZTduWHRpOEVuSEJEMW9BZ3NWOE51YmVrYldlZHc?oc=5": {
+      "title": "Nvidia-backed Terray pulls in $157M series C to fuel AI drug discovery efforts",
+      "ts": "2026-12-16T16:17:37.610828+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQWwyNmw3ek0xcXFVSFhtLUR1andpUW9ELUk2QlVEVzdkckM2ekZBWFUwMHNzQkcxTkpteVJNOHVBQTdWeDRqckNoaEItZF9WVGQ0RlVuSjRTaEdJWFVUOWszUi14TW80Ymhad090ZzAyMl95QWVkeHdEY0pUbG1CY1hfakU5RFZUVFBwZnBJSVRlOE0?oc=5": {
+      "title": "Terray Therapeutics Raises $157M Series C to Scale AI Drug Discovery",
+      "ts": "2026-12-16T16:17:37.610828+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s42256-026-01355-0": {
+      "title": "Methodological guidelines for reproducible empirical research with large language models as research subjects",
+      "ts": "2026-12-16T16:17:37.610828+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773913v1": {
+      "title": "Generalized Lotka-Volterra models fit to microbial community profiles reveal context-dependent bacterial interactions",
+      "ts": "2026-12-16T16:17:37.610828+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02875-6": {
+      "title": "Natural variation in a conserved MATE26 signaling module coordinates sodium homeostasis and salt tolerance in rice",
+      "ts": "2026-12-16T16:17:37.610828+00:00",
       "status": "skipped"
     }
   }
