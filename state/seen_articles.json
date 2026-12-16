@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-17",
-  "daily_post_count": 30,
+  "daily_post_count": 35,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -1745,6 +1745,81 @@
     "https://pubmed.ncbi.nlm.nih.gov/43137452/": {
       "title": "Compressive Bayesian non-negative matrix factorization for mutational signatures analysis.",
       "ts": "2026-12-16T22:39:16.036627+00:00",
+      "status": "skipped"
+    },
+    "https://www.genengnews.com/topics/infectious-diseases/pneumococcal-gene-discoveries-reveal-new-ways-to-increase-antibiotic-sensitivity-and-effectiveness": {
+      "title": "Pneumococcal Gene Discoveries Reveal New Ways to Increase Antibiotic Sensitivity and Effectiveness",
+      "ts": "2026-12-16T23:31:17.290549+00:00",
+      "status": "sent"
+    },
+    "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal": {
+      "title": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
+      "ts": "2026-12-16T23:31:17.290549+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774033v1": {
+      "title": "BananaSeg: training-free organelle segmentation in electron microscopy with a generative image model",
+      "ts": "2026-12-16T23:31:17.290549+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41588-026-02862-x": {
+      "title": "Leveraging shared and opposing genetic mechanisms underlying dilated and hypertrophic cardiomyopathies",
+      "ts": "2026-12-16T23:31:17.290549+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/xenon-soars-on-late-stage-depression-win-despite-high-dropout-rate": {
+      "title": "Xenon soars on late-stage depression win despite high dropout rate",
+      "ts": "2026-12-16T23:31:17.290549+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026": {
+      "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
+      "ts": "2026-12-16T23:31:17.290549+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015005": {
+      "title": "Efficient coding characterises altered neural representations elicited by subtle sensory lesions",
+      "ts": "2026-12-16T23:31:17.290549+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/exclusive-ai-bio-polyphron-raises-82m-series-a-for-human-tissue-platform": {
+      "title": "AI bio Polyphron raises $82M Series A for human tissue platform",
+      "ts": "2026-12-16T23:31:17.290549+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.766376v1": {
+      "title": "Sex- and region-stratified single-nucleus transcriptomics reveals a shared inflammatory microglial program with sex differences in magnitude rather than identity in Alzheimer disease",
+      "ts": "2026-12-16T23:31:17.290549+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02897-0": {
+      "title": "Author Correction: Root microbiota enhance rice salt tolerance via a specific bacterial metabolite",
+      "ts": "2026-12-16T23:31:17.290549+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/mercks-anti-tl1a-drug-succeeds-in-phase-3-uc-study-fails-mid-stage-arthritis-trial": {
+      "title": "Merck's anti-TL1A drug succeeds in Phase 3 UC study, fails mid-stage arthritis trial",
+      "ts": "2026-12-16T23:31:17.290549+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.25075v1": {
+      "title": "Theta: A Foundation Model of Neural Networks",
+      "ts": "2026-12-16T23:31:17.290549+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": {
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "ts": "2026-12-16T23:31:17.290549+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41586-026-11430-6": {
+      "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
+      "ts": "2026-12-16T23:31:17.290549+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oeUpDWEhueXFMR0NJRTNVVFVvakRZdFhHSkZIdk12d0c1c2NaWFJvcmlXUGZGVEpNd1plNktweHV5OF9hVUJzUThnU1pWYURpNFEwU1pKWjFNRFo2UVQzQVJ5NFhZS2NsUENYa0tyYTBQSS0wTms3YQ?oc=5": {
+      "title": "In silico protein design is outpacing the wet lab. Danaher is building AI agents to close the gap.",
+      "ts": "2026-12-16T23:31:17.290549+00:00",
       "status": "skipped"
     }
   }
