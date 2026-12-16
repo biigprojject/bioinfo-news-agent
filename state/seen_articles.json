@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-16",
-  "daily_post_count": 11,
+  "daily_date": "2026-12-17",
+  "daily_post_count": 5,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -1350,6 +1350,81 @@
     "https://www.nature.com/articles/s41588-026-02875-6": {
       "title": "Natural variation in a conserved MATE26 signaling module coordinates sodium homeostasis and salt tolerance in rice",
       "ts": "2026-12-16T16:17:37.610828+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772921v1": {
+      "title": "Mechanism of amyloid-β peptide release from γ-secretase",
+      "ts": "2026-12-16T21:49:57.078596+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773835v1": {
+      "title": "AbI: an agentic framework for therapeutic antibody optimisation",
+      "ts": "2026-12-16T21:49:57.078596+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43194320/": {
+      "title": "On the Compressibility of Domain-Specific AlphaFold Models: A Case Study in MHC-Peptide Structure Prediction.",
+      "ts": "2026-12-16T21:49:57.078596+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43193634/": {
+      "title": "Generative semantic multiplexing (SemaPlex) for accessible and scalable multiplexed fluorescence imaging.",
+      "ts": "2026-12-16T21:49:57.078596+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774075v1": {
+      "title": "Morphology-enhanced whole-slide reconstruction of cell-resolved spatial transcriptomes",
+      "ts": "2026-12-16T21:49:57.078596+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773953v1": {
+      "title": "Workflow Design Limits LLM Agent Performance in Cancer Single-Cell RNA Sequencing Annotation",
+      "ts": "2026-12-16T21:49:57.078596+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015019": {
+      "title": "Interpretable geometric grammar reveals β-fold boundaries and architectural signatures",
+      "ts": "2026-12-16T21:49:57.078596+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774124v1": {
+      "title": "MetaLM: A Specialized Large Language Model and Agentic System for Generating and Executing Metagenomic Pipelines",
+      "ts": "2026-12-16T21:49:57.078596+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015014": {
+      "title": "tensorOmics: Data integration for longitudinal omics data using tensor factorisation",
+      "ts": "2026-12-16T21:49:57.078596+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774208v1": {
+      "title": "DRAM2: scalable software for annotation and interpretation of microbial metabolism across ecosystems",
+      "ts": "2026-12-16T21:49:57.078596+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015000": {
+      "title": "MORPH: Integrating multi-scale priors from driver-centric targeted regulation to pathway crosstalk for interpretable cancer prognosis",
+      "ts": "2026-12-16T21:49:57.078596+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774244v1": {
+      "title": "Interpretable Antimicrobial Peptide Activity Prediction for E. coli Using Contrastive Regression and Sparse Autoencoders",
+      "ts": "2026-12-16T21:49:57.078596+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772997v1": {
+      "title": "The Universal Gearbox: Discrete Translational Efficiency Tiers Predict Protein Expression Across All Domains of Life",
+      "ts": "2026-12-16T21:49:57.078596+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.1974351": {
+      "title": "Machine learning-guided virtual screening of the COCONUT natural product collection identifies candidate steroidal binders of the androgen receptor ligand-binding domain: a QSAR, docking, and molecular dynamics study",
+      "ts": "2026-12-16T21:49:57.078596+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.2016179": {
+      "title": "TIGAR is associated with an immunosuppressive microenvironment and predicts prognosis in LUAD",
+      "ts": "2026-12-16T21:49:57.078596+00:00",
       "status": "skipped"
     }
   }
