@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-17",
-  "daily_post_count": 20,
+  "daily_post_count": 25,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -1595,6 +1595,81 @@
     "https://doi.org/10.3389/fphar.2026.2000369": {
       "title": "Plant-derived exosome-like nanovesicles in acute kidney injury: gut–kidney axis, evidence, and translational challenges",
       "ts": "2026-12-16T22:21:05.545591+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.773794v1": {
+      "title": "NetComplex: estimating protein complex expression across transcriptomic and proteomic data",
+      "ts": "2026-12-16T22:28:01.997219+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773876v1": {
+      "title": "Trapiche: Biome classification of metagenomic datasets using text and taxonomic profiles",
+      "ts": "2026-12-16T22:28:01.997219+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774234v1": {
+      "title": "tidygensel and gensel: exact EHH-based selection scans with the positional Burrows-Wheeler transform",
+      "ts": "2026-12-16T22:28:01.997219+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773882v1": {
+      "title": "Improving Generative Molecular Design with On-the-Fly Diversity Metrics",
+      "ts": "2026-12-16T22:28:01.997219+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.23929v1": {
+      "title": "EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction",
+      "ts": "2026-12-16T22:28:01.997219+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s43588-026-01101-x": {
+      "title": "Unlocking battery futures with chemistry-aware foundation models",
+      "ts": "2026-12-16T22:28:01.997219+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s43588-026-01083-w": {
+      "title": "Learning charges without a global solver",
+      "ts": "2026-12-16T22:28:01.997219+00:00",
+      "status": "skipped"
+    },
+    "https://ncbiinsights.ncbi.nlm.nih.gov/2026/12/16/insdc-is-expanding": {
+      "title": "The International Nucleotide Sequence Database Collaboration (INSDC) is Expanding",
+      "ts": "2026-12-16T22:28:01.997219+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43196241/": {
+      "title": "Ensembl 2027.",
+      "ts": "2026-12-16T22:28:01.997219+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774264v1": {
+      "title": "PhantEM: benchmark pairs for denoising volumetric electron microscopy",
+      "ts": "2026-12-16T22:28:01.997219+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772221v1": {
+      "title": "Age-associated enhancer dynamics and their impact on cardiac gene regulation",
+      "ts": "2026-12-16T22:28:01.997219+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43191799/": {
+      "title": "PVminerLLM2: Improving Structured Extraction of Patient Voice via Preference Optimization.",
+      "ts": "2026-12-16T22:28:01.997219+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02874-7": {
+      "title": "Genetic and functional analysis of unproductive splicing using LeafCutter2",
+      "ts": "2026-12-16T22:28:01.997219+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.1960213": {
+      "title": "PlasTree: a tree-based pipeline for clustering complete plasmids from long-read assemblies",
+      "ts": "2026-12-16T22:28:01.997219+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43194480/": {
+      "title": "A Gibbs Sampler for Detecting Significant Chromatin Interactions from ChIA-PET data.",
+      "ts": "2026-12-16T22:28:01.997219+00:00",
       "status": "skipped"
     }
   }
