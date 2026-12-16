@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-17",
-  "daily_post_count": 25,
+  "daily_post_count": 30,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -1670,6 +1670,81 @@
     "https://pubmed.ncbi.nlm.nih.gov/43194480/": {
       "title": "A Gibbs Sampler for Detecting Significant Chromatin Interactions from ChIA-PET data.",
       "ts": "2026-12-16T22:28:01.997219+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE14aGRUTC1qZzA4Mjk3dlBUZUMzeXF4ZWdCOEZjTHpxYzk4R1RVMDJkeTItVmZUZkpVd2tPQkdkOTE5bWRueGlsS0h3anJUQV91S2tzaFRIQWpwOWhNd2VMd2pwNF9iYUowUDJmMzJuWFY?oc=5": {
+      "title": "IISc CBRAIN Internship 2026 | Earn Upto INR 25,000 per month | Bioinformatics & Related Areas Apply Now",
+      "ts": "2026-12-16T22:39:16.036627+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE85RjJiZERSTDl3cGd4RzlyXzF1cElTVGxqb1VwOHVDZVNjSFRBOHd5QkpjeC1BRmt4STNnLVdaOG5vSy1SN0VKM2hnM2p4dWM3NWpza0ZpelFyY3hCX2sya3lUVS1aQWZmaWxyeFljbUY4cGFn?oc=5": {
+      "title": "Rhodes University Opens 2027 Applications for One-Year MSc in Bioinformatics Programme",
+      "ts": "2026-12-16T22:39:16.036627+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcldYN25lX19NTUlzZ0NpLW5JaEFxUmpua21PNWM4Q0F3QWlhUExla21GNWpZaG1VZnQwLUN1bVVLSE5RT1ZpS3N1bWdUSzNCN24waFRCcm9WNU4weHhQYVpGRGNSVWpYbnBfVEdya3hLUWNFemJjd1g1aW1CMm01elFDN2JOdFA3b09TTHVGcGpUSWgtendhczJwVDlGUUEwWFg1YkVUSTNpeUJ2YjRFNTFMUXQxUGx1UjRN?oc=5": {
+      "title": "M.Sc Biotechnology & Bioinformatics Admissions Open at Chanakya School of Biosciences",
+      "ts": "2026-12-16T22:39:16.036627+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkI3TUZ5MnZXVWtVVmlLSTdyejJMMVFCcmNIbDVkYWlhZkt6S01LYTliTWN0c0ZGVFZRWnpOSW1FM24xVkJhZFI5OVZVQmFaQkdyS1lrVFZJUDhqVk1zMEUyX2QyQjZOaUNNX1hQOUNyZXNoblNzVHFLLWF0YUVTNDIyYkdSRHJwZ2xPeXRVOG84cEVlWXFaWkRMeWczMld0bEHSAaoBQVVfeXFMT29rNDZXM1JTVUFYeHE3TEcwbURyZXBDb3RyQmtzaFN5dTFfaFRNdGQxZnJkeWlNWjdVSURmSmZSMVJRWTE4NkdsaFBmdi1YWXNIcWVPREItZ08zbV9iOGhrQkNoUE14eHZwX0dHLWRsQjB0ay1wZVZld3A1alVGVG8ycnh4bnRkRENFUTE1NlEzcExqUjYwbjNaWjY5bXNoaTdaSzd4STlpcUE?oc=5": {
+      "title": "Why B Tech CSE Bioinformatics Is the Future of AI in Healthcare",
+      "ts": "2026-12-16T22:39:16.036627+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTEhDeHhxV1dwSzhYYUVLU3otdy0wdEJjMzZBTEctMDdTSDNjbjk3dFdPSmFwRTNaWlEzSjNoYTNwREc1T3pZaGZCT0g3MmRFTEh6bHlVbTFsYy1oTXhyNkN2T3lMQjY2Vk1ZeE5kWHVtQVE1aW9pQ3A3Z25FQjVJVko1VGg4MVlQT3JrQkl0NnAtYmY2ZWZZWWhwS1VoeGF2RnFwSEZfOXhISmtwcDEwci1jMVZSRU5hYWJpYnJGeFZYbXp5QTdiSE53MnNUQ0pSbUE?oc=5": {
+      "title": "Students from Dr. Wheeler's Lab present at the Great Plains Bioinformatics Conference",
+      "ts": "2026-12-16T22:39:16.036627+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOemdodGJDNERyN2Y0d0NteklJZ21Pak1Fckh0aHNZRnk5TUhRVjdqZ2lNTVZiS1FtaVhOczRERXNGb3BCU3BVQ1VQYnVhQTlta1F5cjM5X0xTWUJKdWVaTmtCSlFYODUxaGpZWTFvSVYzQ2RMT1d0ZzhORTY2UnpVa2xibE5FS3I0MXRWc19nZw?oc=5": {
+      "title": "Bioinformatics: Where Biology and Data Science Meet",
+      "ts": "2026-12-16T22:39:16.036627+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYXdVeUtDMWJCbHVoeW0tWTVVc0poWTUtRmRuNFlnNzM4VEtyYkN1RHhWSzhUNE44VXVKMTh5TEZwOE93SVpKLUNqSmhjSGZ6NWFvWlBNNGxKQ2U0Yk1PY1hzM3NDM0g5T1JuVFYzdVl1cUlZOVg1cTRqTEtZdFFoQnloU1RIeVlLZTNXZjdfc241dWhs?oc=5": {
+      "title": "Editorial: Use of bioinformatics in pharmacogenetics to optimize drug efficacy",
+      "ts": "2026-12-16T22:39:16.036627+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQUgtaVpnT1dRb3pHY29takFUQ1lZcW5QN0RwZ21LQlZseGtad3Q1dHNOMVV4aXF6alo3T05PUXVuaGFpN1hJdHc1ZzVfQWVubzhIX3VmaVk0VXhreExDVlVrZEZWMnNmRUlBY2NvNFI2a0FlYWg5ZDcxZ1JMZjR0VG1qNVpPb1dtVEpsTW5lMnVmVkJXMWllT1RmUnp1NmR4M3lHR0NQeFZ1RmF4ZF9hZGNjdjVYMS0tcDNacA?oc=5": {
+      "title": "ANRF-Sponsored Workshop on ‘Application of Bioinformatics in Accelerating Biological Research’ Organised",
+      "ts": "2026-12-16T22:39:16.036627+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43155062/": {
+      "title": "Genomic traits predict proteome allocation in natural bacterial communities.",
+      "ts": "2026-12-16T22:39:16.036627+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43171909/": {
+      "title": "Individualized prediction of breast cancer-specific survival across adjuvant chemotherapy scenarios using artificial intelligence.",
+      "ts": "2026-12-16T22:39:16.036627+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43150864/": {
+      "title": "GENCODE 2027: reference gene annotation for human and mouse.",
+      "ts": "2026-12-16T22:39:16.036627+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43171169/": {
+      "title": "From static prediction to dynamic consensus: binding pocket detection across protein molecular dynamics ensembles.",
+      "ts": "2026-12-16T22:39:16.036627+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.3748/wjg.123490": {
+      "title": "Identification of UPB1 as a tumor suppressor associated with immune infiltration in cholangiocarcinoma",
+      "ts": "2026-12-16T22:39:16.036627+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43140969/": {
+      "title": "Bacterial Growth Inhibition Screen (BGIS): an unconventional phenotype-based workflow for mapping regions in human dark proteins associated with reduced growth in E. coli.",
+      "ts": "2026-12-16T22:39:16.036627+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43137452/": {
+      "title": "Compressive Bayesian non-negative matrix factorization for mutational signatures analysis.",
+      "ts": "2026-12-16T22:39:16.036627+00:00",
       "status": "skipped"
     }
   }
