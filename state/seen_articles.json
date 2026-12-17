@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-17",
-  "daily_post_count": 42,
+  "daily_post_count": 47,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -1850,6 +1850,81 @@
     "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2Z1psamFVMFF6ODJqSzVaYW5FSW1va3A3TTBPcjQ0RndIUWk2djFjUlhSTVRLaXo5OVpEUVIyNmR4UVlRVG5MbF9Sd1ludWtuelYwVmsyVWhGOTFEbF9obTdpcERnZmZ5YV9UaUVZWU03Q1g3TUIxZ0hNbnRvZ9IBhgFBVV95cUxOSnowVkxTMS1QV1M5ZEwzUzQxWlFpUUp6ZXVOakkyejlNTFZpcW9Hc0NzMEZLaDZwNFNib2d3Y2tpRTM5NDFJMHNYVy1ZZ2JmdjdoNFpBWXowNmI2NGJ2b2pSYlBDczB0akhWazRYd2NCQzN5UTctYjcwZmw3UWU4N0dibDExUQ?oc=5": {
       "title": "What Are the Highest-Paying Jobs for PCB Students?",
       "ts": "2026-12-16T23:40:44.147606+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQjZ3QVJ3T0w1ZHc5MTgtcndhMUNkRGNVU0c0bllRWTJLaVo3OTVKXy1VV3UxbXBidHhsSEtIV1pzR0o1eGU3bkF6N3VjOEhORlhFYkRIMUlZN1FOeTQ2TEpLYXNQWDNiR3RJY3RQQW12SEhFbXNBQ3JCMmNrTHJOWXZZUGhyV3VHalhTYUNzdkV5cUdHRXB1cHV4U2k2SmZubnJvV25XQmdNUQ?oc=5": {
+      "title": "Terray Thera raises $157 million for AI drug discovery platform",
+      "ts": "2026-12-17T11:52:18.247332+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43199788/": {
+      "title": "Modelling the Brain Structural Modulation on Genetic Predisposition Enables Personalised Ischaemic Stroke Risk Prediction.",
+      "ts": "2026-12-17T11:52:18.247332+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.26929v1": {
+      "title": "Human brain maps shape psychological response profiles in LLMs",
+      "ts": "2026-12-17T11:52:18.247332+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03373-7": {
+      "title": "Diploid donor-specific assembly enhances somatic structural variant detection in cancer genomes",
+      "ts": "2026-12-17T11:52:18.247332+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.16.774678v1": {
+      "title": "Human germline mutation hotspots span multiple genomic scales and highlight a prominent role of maternal mutagenesis",
+      "ts": "2026-12-17T11:52:18.247332+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03353-x": {
+      "title": "LongBench: a bulk and single-cell reference dataset for benchmarking long-read RNA sequencing",
+      "ts": "2026-12-17T11:52:18.247332+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.773014v1": {
+      "title": "Prediction of Tendinopathy in Patients with Obesity from Electronic Health Records Using a Bi-Positional Embedding Transformer Encoder",
+      "ts": "2026-12-17T11:52:18.247332+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.16.774509v1": {
+      "title": "Probata: benchmarking protein language models for protein retrieval using experimentally supported activities",
+      "ts": "2026-12-17T11:52:18.247332+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03352-y": {
+      "title": "Long-read RNA sequencing comes of age",
+      "ts": "2026-12-17T11:52:18.247332+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03409-y": {
+      "title": "TomoSegNet: augmented membrane segmentation for cryo-electron tomography by simulating the cellular context",
+      "ts": "2026-12-17T11:52:18.247332+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03395-1": {
+      "title": "muSim: a goal-driven framework for elucidating the neural control of movement through musculoskeletal modeling",
+      "ts": "2026-12-17T11:52:18.247332+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43199797/": {
+      "title": "Identifying Treatment Related Signatures In Glioblastoma Using KaleidoCell.",
+      "ts": "2026-12-17T11:52:18.247332+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.10.772379v1": {
+      "title": "Weight-Space Programming Diagnoses Hidden Shortcuts in Biological Sequence Models but Neither Rescues Pretrained Generalization nor Compiles Complex Recognition",
+      "ts": "2026-12-17T11:52:18.247332+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02848-9": {
+      "title": "Simple models of nonrandom mating and environmental transmission bias standard human genetics statistical methods",
+      "ts": "2026-12-17T11:52:18.247332+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43199357/": {
+      "title": "OptME: a mechanism- and AI-driven web server for predicting metabolic engineering targets.",
+      "ts": "2026-12-17T11:52:18.247332+00:00",
       "status": "skipped"
     }
   }
