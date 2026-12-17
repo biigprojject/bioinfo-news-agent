@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-17",
-  "daily_post_count": 47,
+  "daily_post_count": 52,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -1925,6 +1925,81 @@
     "https://pubmed.ncbi.nlm.nih.gov/43199357/": {
       "title": "OptME: a mechanism- and AI-driven web server for predicting metabolic engineering targets.",
       "ts": "2026-12-17T11:52:18.247332+00:00",
+      "status": "skipped"
+    },
+    "https://www.genengnews.com/topics/cancer/car-dc1-therapy-triggers-broad-immune-response-against-solid-tumors-in-mice": {
+      "title": "CAR-DC1 Therapy Triggers Broad Immune Response Against Solid Tumors in Mice",
+      "ts": "2026-12-17T19:15:27.322963+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas": {
+      "title": "Anthropic launches Claude Conjectures, AI-made catalog of research ideas",
+      "ts": "2026-12-17T19:15:27.322963+00:00",
+      "status": "sent"
+    },
+    "https://www.genengnews.com/topics/translational-medicine/mice-share-some-genes-that-axolotls-use-to-regenerate-limbs": {
+      "title": "Mice Share Some Genes That Axolotls Use to Regenerate Limbs",
+      "ts": "2026-12-17T19:15:27.322963+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/merck-moderna-push-mrna-vaccine-further-into-bladder-cancer": {
+      "title": "Merck, Moderna push mRNA vaccine further into bladder cancer",
+      "ts": "2026-12-17T19:15:27.322963+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KQ1FDRVF0NlFGazduV0RjQjJEbDhzcEY1WWhNdGNWNFhJN2ppbDBSSGxvRW14cTFENjNuZjlOZDgwdXBUU01vYjJuY3AxRGhoR25CTkFoSFRjMGNjazJ6NFFoYVByZGJTLXJUOFhEWDNnMUNEQkE?oc=5": {
+      "title": "JW Pharmaceutical Taps Space Microgravity Protein Structure Data for AI Drug Discovery",
+      "ts": "2026-12-17T19:15:27.322963+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s43588-026-01093-8": {
+      "title": "Intelligent structure prediction and generative design toward the AlphaFold moment for metal–organic frameworks",
+      "ts": "2026-12-17T19:15:27.322963+00:00",
+      "status": "skipped"
+    },
+    "https://www.genengnews.com/topics/omics/immunai-crohns-colitis-foundation-partner-to-create-single-cell-ibd-map": {
+      "title": "Immunai, Crohn’s & Colitis Foundation Partner to Create Single-Cell IBD Map",
+      "ts": "2026-12-17T19:15:27.322963+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUjVCQlV3ZTlPeGVNVkVBN3dvM0RURVVtcjJsLWdxcklNTzRXdk1ubk1QdmRTNUY4Zm9GOWJ1NERiMDZWLUM1TVZXNDI2c3U1STlSWHdaaTg2bjltRnctVTQ1MDhLTHJmME02dkgteWJPU0NGdnNRcmtzVzRCMDJMOGM2LW5waEozR0NaUXpCRjUtUVE2OXUydVNMYUk5d0RvQzVtSUxZS0lXNXM?oc=5": {
+      "title": "Isomorphic Labs has $5 billion to prove AI can discover better drugs",
+      "ts": "2026-12-17T19:15:27.322963+00:00",
+      "status": "skipped"
+    },
+    "https://www.drugdiscoverytrends.com/t-cell-structural-variation-cell-therapy-baseline": {
+      "title": "Genomics in drug discovery: What happens to the rest of the genome while you engineer a cell into a medicine?",
+      "ts": "2026-12-17T19:15:27.322963+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0VnbTJPbjJaTnFjSGNWRk5yUFBBY2F6SDQ3N3J3VXdINWplYWlfMTdhT3lPY1U0LWVhQ29EUHV4d0pfamtLSDQ1ci1oLVdxc2pqVmVoc0xzRENYaTF4NDdIdHNBeTlLNlNKNDJqeXAzblVvanBNOG9SRXI4Mk90eXFrVDBaZXFlWlpQRlA0VVFIWlktbkRxOF9NenJXX19kWlIweG9jaEt6Yi1heHFpRmxUY2prcm1XLUE?oc=5": {
+      "title": "Terray takes home $157M in NVIDIA-backed series C to boost AI drug discovery platform",
+      "ts": "2026-12-17T19:15:27.322963+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa0hHcnBTcGswc1BZYWhUNjFoVkg3bGhiakgycG9neUhxZDFtRkJpVDNVQWk0TUxBS0s2cTZVZlZldUYyUmhLejE5Wjlna1M3Nlo2dVBjYlBhazQ5QXVCM0hrV1pPVVlFRHFNS0IwZ1I4MVlacm1zOTJtdEJUb0hsREJqMFNDN3FSLTFtQjVtOUlNV1dtTDJZd1RRUFlxMnh6cDhleFNpa1dFcUZnNzcyU3BzVHBUSzU3RGpFVTEzc1FpaFFFVUdQVVl0dnRxVGs?oc=5": {
+      "title": "AI Drug Discovery Startup Valkai Reaches $1.5B Valuation With Backing From Sequoia, Index and a16z",
+      "ts": "2026-12-17T19:15:27.322963+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna": {
+      "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+      "ts": "2026-12-17T19:15:27.322963+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5": {
+      "title": "Introducing Claude Conjectures",
+      "ts": "2026-12-17T19:15:27.322963+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.26736v1": {
+      "title": "Learning to forecast time series independently of the observer",
+      "ts": "2026-12-17T19:15:27.322963+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.2009150": {
+      "title": "PANDA: phased analysis of DNA amplicons for read-level methylation profiling and heterogeneity assessment",
+      "ts": "2026-12-17T19:15:27.322963+00:00",
       "status": "skipped"
     }
   }
