@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-17",
-  "daily_post_count": 52,
+  "daily_date": "2026-12-18",
+  "daily_post_count": 5,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -2000,6 +2000,71 @@
     "https://www.frontiersin.org/articles/10.3389/fbinf.2026.2009150": {
       "title": "PANDA: phased analysis of DNA amplicons for read-level methylation profiling and heterogeneity assessment",
       "ts": "2026-12-17T19:15:27.322963+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/ash26-engineered-viruses-from-umoja-and-legend-fight-cancer-from-the-inside": {
+      "title": "#ASH26: Engineered viruses from Umoja and Legend fight cancer from the inside",
+      "ts": "2026-12-17T23:47:12.702816+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs": {
+      "title": "Novo wins approval for CagriSema, first in new class of weight loss drugs",
+      "ts": "2026-12-17T23:47:12.702816+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.16.774640v1": {
+      "title": "AlphaFit: Memory-efficient AlphaFold 3 for long proteins and complexes on small GPUs",
+      "ts": "2026-12-17T23:47:12.702816+00:00",
+      "status": "sent"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015024": {
+      "title": "PETIL: Predicting Expansion of Tumor Infiltrating Lymphocytes for the adoptive cell immunotherapy in bladder cancers",
+      "ts": "2026-12-17T23:47:12.702816+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03411-4": {
+      "title": "An efficient, effective and interpretable protein language model using sparse experts",
+      "ts": "2026-12-17T23:47:12.702816+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.773713v1": {
+      "title": "Single-Cell Atlas Integration through Batch-Invariant Representation Learning",
+      "ts": "2026-12-17T23:47:12.702816+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.16.774716v1": {
+      "title": "The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.",
+      "ts": "2026-12-17T23:47:12.702816+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s43588-026-01106-6": {
+      "title": "Transferable machine learning interatomic potential for Pd-catalyzed cross-coupling reactions",
+      "ts": "2026-12-17T23:47:12.702816+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.16.774698v1": {
+      "title": "Bridging protein and nucleic-acid pockets for structure-based small-molecule design",
+      "ts": "2026-12-17T23:47:12.702816+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43204444/": {
+      "title": "TEDlm: domain-centric protein language models for homology, contact, and function prediction.",
+      "ts": "2026-12-17T23:47:12.702816+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774339v1": {
+      "title": "Genomint-GKG Fungus Edition: an integrative omics system built on a GFA Knowledge Graph to explore the diversity of whole annotated pangenomes",
+      "ts": "2026-12-17T23:47:12.702816+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03331-3": {
+      "title": "REFLEX enables targeted mRNA capture with massively scaled profiling of cell states",
+      "ts": "2026-12-17T23:47:12.702816+00:00",
+      "status": "skipped"
+    },
+    "https://huggingface.co/blog/allenai/molmo3-vllm": {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "ts": "2026-12-17T23:47:12.702816+00:00",
       "status": "skipped"
     }
   }
