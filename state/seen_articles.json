@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-18",
-  "daily_post_count": 11,
+  "daily_date": "2026-12-19",
+  "daily_post_count": 5,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -2215,6 +2215,76 @@
     "https://pubmed.ncbi.nlm.nih.gov/43208860/": {
       "title": "EnhancerAtlas 3.0: an expanded resource for enhancer annotation and target gene prediction across 1627 tissue/cell types in 26 species.",
       "ts": "2026-12-18T19:13:31.027300+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02868-5": {
+      "title": "Analysis of next-generation phenotyping performance for rare diseases across global populations in the GestaltMatcher Database",
+      "ts": "2026-12-18T23:51:49.270759+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.774732v1": {
+      "title": "A Large-Scale Experimental Benchmark of Open-Source Generative Antibody Design Methods",
+      "ts": "2026-12-18T23:51:49.270759+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.11.773291v1": {
+      "title": "Patient-specific prediction of glioblastoma recurrence networks with a variational graph autoencoder",
+      "ts": "2026-12-18T23:51:49.270759+00:00",
+      "status": "sent"
+    },
+    "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model": {
+      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+      "ts": "2026-12-18T23:51:49.270759+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.775012v1": {
+      "title": "Probabilistic inference of high-magnification single-cell images for liquid biopsy microscopy with generative conditional flow matching",
+      "ts": "2026-12-18T23:51:49.270759+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43209866/": {
+      "title": "MR-KG: A knowledge graph of Mendelian randomization evidence powered by large language models.",
+      "ts": "2026-12-18T23:51:49.270759+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s43588-026-01116-4": {
+      "title": "Towards engineering and understanding biomolecular systems",
+      "ts": "2026-12-18T23:51:49.270759+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s43588-026-01104-8": {
+      "title": "Hit or miss: open problems in generative structure-based drug design",
+      "ts": "2026-12-18T23:51:49.270759+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.773841v1": {
+      "title": "A catalog of genetic variation in the MHC region obtained by whole-genome sequencing of public datasets",
+      "ts": "2026-12-18T23:51:49.270759+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.774830v1": {
+      "title": "EAlign: Evolution-Informed Protein Structure Alignment via Local-to-Global Transformation Search",
+      "ts": "2026-12-18T23:51:49.270759+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.1961730": {
+      "title": "Network pharmacology-guided discovery of fungal autophagy modulators for tauopathies: structural and proteomic evidence",
+      "ts": "2026-12-18T23:51:49.270759+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02864-9": {
+      "title": "Powerful mapping of cis -genetic effects on gene expression across diverse populations identifies disease-critical genes",
+      "ts": "2026-12-18T23:51:49.270759+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.774829v1": {
+      "title": "From Structural Information to Conformational Ensembles: Modeling Protocols with CABS-flex",
+      "ts": "2026-12-18T23:51:49.270759+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.773724v1": {
+      "title": "ab1tools: a command-line toolkit and web app bridging sequencing data and Sanger chromatogram (AB1) files",
+      "ts": "2026-12-18T23:51:49.270759+00:00",
       "status": "skipped"
     }
   }
