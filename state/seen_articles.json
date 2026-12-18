@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-18",
-  "daily_post_count": 8,
+  "daily_post_count": 11,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -2140,6 +2140,81 @@
     "https://arxiv.org/abs/2612.28320v1": {
       "title": "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share",
       "ts": "2026-12-18T11:33:37.837603+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015017": {
+      "title": "Mechanistic modeling of cfDNA fragmentome dynamics reveals associations with progression under immunotherapy",
+      "ts": "2026-12-18T19:13:31.027300+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.18.775133v1": {
+      "title": "A virtual screening pipeline for ultra-large library ranking based on Boltz-2 scoring",
+      "ts": "2026-12-18T19:13:31.027300+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.11.772873v1": {
+      "title": "TmBench: Assessing protein language models for predicting protein thermal stability",
+      "ts": "2026-12-18T19:13:31.027300+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjVyQ0NBSEcxZ1NLRno1THRZNlNFdEFLVU1WTUNPblVVYVN0d3RzeWhlVmRYX2FSUDJ5cHNwSkZfeVJwMU1IaHI3LWNGVHJQYzVjWERHN3hYVFN3VmtuNW9kUW1MS1FYVUw4WURMYnotczFsWmx0LTJ0UXQ2bmNpUHpONGlqUzhEYnVfOTdkbV9oMGdvNUgwVndKV1Nwc2pud0E?oc=5": {
+      "title": "Agents abound: Anthropic conjectures and Lilly partners in AI drug discovery",
+      "ts": "2026-12-18T19:13:31.027300+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.18.775114v1": {
+      "title": "KmerFormer: k-mer Transformers for Short-Read Metagenomic Taxonomic Classification and Systematic Comparison with Genomic Foundation Models",
+      "ts": "2026-12-18T19:13:31.027300+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774305v1": {
+      "title": "scVarSim enables nucleotide-resolution simulation of single-cell transcriptomes",
+      "ts": "2026-12-18T19:13:31.027300+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology": {
+      "title": "STAT+: Claude ‘conjectures’ some very weird biology",
+      "ts": "2026-12-18T19:13:31.027300+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s43588-026-01098-3": {
+      "title": "Welcome to the machine, a new era in enhanced sampling of rare events",
+      "ts": "2026-12-18T19:13:31.027300+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.09.772517v1": {
+      "title": "Unifying molecular spectrum simulation and structure elucidation in a predictive latent space",
+      "ts": "2026-12-18T19:13:31.027300+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.18.775067v1": {
+      "title": "QUASAR: Uncertainty-aware deep learning for cell-type deconvolution with confidence and prediction interval estimation",
+      "ts": "2026-12-18T19:13:31.027300+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.29391v1": {
+      "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+      "ts": "2026-12-18T19:13:31.027300+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s43588-026-01111-9": {
+      "title": "Belief over reward in human and AI competition",
+      "ts": "2026-12-18T19:13:31.027300+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s43588-026-01107-5": {
+      "title": "Interference-resilient and generalizable fluorescence microscopy signal detection without interference modeling using DEPAF",
+      "ts": "2026-12-18T19:13:31.027300+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s43588-026-01077-8": {
+      "title": "Building trustworthy AI for materials discovery from autonomous laboratories to Z -scores",
+      "ts": "2026-12-18T19:13:31.027300+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43208860/": {
+      "title": "EnhancerAtlas 3.0: an expanded resource for enhancer annotation and target gene prediction across 1627 tissue/cell types in 26 species.",
+      "ts": "2026-12-18T19:13:31.027300+00:00",
       "status": "skipped"
     }
   }
