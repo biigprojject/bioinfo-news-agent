@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-18",
-  "daily_post_count": 5,
+  "daily_post_count": 8,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -2065,6 +2065,81 @@
     "https://huggingface.co/blog/allenai/molmo3-vllm": {
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "ts": "2026-12-17T23:47:12.702816+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/enveda-ceo-on-anthropic-partnership-using-ai-in-ind-filing": {
+      "title": "Enveda CEO on Anthropic partnership, using AI in IND filing",
+      "ts": "2026-12-18T11:33:37.837603+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.28900v1": {
+      "title": "Latent-X3: Antibody Design for Frontier Therapeutic Challenges",
+      "ts": "2026-12-18T11:33:37.837603+00:00",
+      "status": "sent"
+    },
+    "https://www.genengnews.com/topics/omics/long-read-rna-sequencing-platforms-compared-in-new-benchmark": {
+      "title": "Long-Read RNA Sequencing Platforms Compared in New Benchmark",
+      "ts": "2026-12-18T11:33:37.837603+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORHI5TU1GTlIxQnNOTmtMaVFzNjktU0d3SVBRWF9mNFZJVHhIRS12bzVjaWxMZGRsdTQwMXJGUVZEZl8yYWxiejE0UWFpV0JXdnNnR2MwZ3REOVF0b1h4d1NyX3RNcGhIU0xhSEp2YlRRU0dwbXU5ZEplVndURGFDZF9heEpEUGlwZjJMWGc5aUo4ZUw3WnRrUk5KT1lXMGR5VXpxMFpuZjlMODdEc2puMlhrY0piaG5nbWM0?oc=5": {
+      "title": "Can the AlphaFold AI Program Do for Chemistry What It Did for Biology?",
+      "ts": "2026-12-18T11:33:37.837603+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPODJaemljc05JRVJZSVAyTk00UDNxNTdtY1ZMc1Y2YjdPTlRTT0ZZS0g3cHBkWC1qVV8xQkM0SzFwUi1ETEFrOW9xazRLeEpHODZFWFE1SUdxa0ZrX2t0T2luemlIbUEzLW01SXo4NHdGWGtMcXFkV2liUGRDc2FqTGlPWEpVbS1LY0dDeGhLcVRmTnR6VjJlUlhSZDNPQjU5Rl9LZ1pLUVcwdXBTbEN6VUFDbXo2R0piajh1ZllUalFFcEhWYzFz?oc=5": {
+      "title": "UK Government announces £34.5m investment to accelerate AI drug discovery",
+      "ts": "2026-12-18T11:33:37.837603+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1daNTlMUnFDMXFvU1l2ellmU2hUTEt3X3Jodm9ja2RMRDNnOGotNGV2R3hDaWxCZWNjX0QwQmI5UnByc1hHLThHMjNmamVtcE45QVBpZmlFY3BrU2ZhLUFvaE85bDZoVFFhcnVNUEdUZXRKcUlyU1ZEazA2NGxCX21PVUhlUkhfOEVRNVZLdmVuRXlveHdia0JPU1lKTlNIblhmRzlnT1R2cWdndXhZVHVn?oc=5": {
+      "title": "AI drug discovery mission aims to get new medicines to patients faster",
+      "ts": "2026-12-18T11:33:37.837603+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY0VhN3BubnBRTnFZanVNSUhYRG9DOVphUGhwU0VFTnNNNFdxQmdPTXlkSXJXU3ZXcnRrU1pTajItWFQwNmJhMm5RU1NiTlViWF96Q3BpakVjUFVJRURBR0xpaGJ6V0doY0FRWlhUQ19ld1E0RlRwOFV3UkZHQy1KMHREdDZCOHNBUjlFMEpZQ1BoVXktY1VKelkwazFIN09jZnlDdWtpZVY?oc=5": {
+      "title": "UK Commits £34.5M to AI Drug Discovery as Burnham Backs 100-Day Goal",
+      "ts": "2026-12-18T11:33:37.837603+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNzJ6cDZZamV5WFZ0dmh1bzlWZC1VWTl3eDlkdGF4RHR2Q2hKcWVHTkkzNUc2bWFCbWxpODRVWVZ4eF9RQ04xbnU1blRpUmtZUTBsLS16X1A3UF84RGVJZXhJRkNrQ05SbG5aQmlkYTJRYUF4WV9SampOX2F3UURlZWk4NkdQcEhfNGlmLWhB?oc=5": {
+      "title": "What Could Eli Lilly (LLY) Gain From Its New AI Drug Discovery Deal?",
+      "ts": "2026-12-18T11:33:37.837603+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMFhEVENwNzF3TUZzUG9qX3dvT2lWczg1WHo2UmdEb05EbHRqa2d4Y2o4cVRZWG9oTE5wMERqekU3cm1mb3hRaVItaEpOV0xUZWdkVUlDaVNqTDlMdGJ6aC04UDVqNGRKTkVBT0dYa3h2NUg0amxQNUhkal9wV252MnEwamdHTkV3UTIta2ZBSmEyc1U?oc=5": {
+      "title": "Ten Recommendations Aim to Improve AI-Built Bioinformatics Tools",
+      "ts": "2026-12-18T11:33:37.837603+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2JUNjhTdFNNWDdrazBOWTlWSXpFQ1AyVlRDLVE0SXZXZVAtUDktZjVSWFVnbG5nQXFWRHl2Q1ZwZkI4R1c4aHRpMl9VUTNTbDZRaUtoVk10dWdrTjVySldZS3c0NUxKcFNIMVdoTzlrTHhHQU8xbDFBU3kwVUctcmtUVXhrSURCemFfeGY5YmFQQQ?oc=5": {
+      "title": "AI drug discovery puts premium on proprietary data (XLV)",
+      "ts": "2026-12-18T11:33:37.837603+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules": {
+      "title": "STAT+: GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules",
+      "ts": "2026-12-18T11:33:37.837603+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech": {
+      "title": "STAT+: Epic’s lobbying over AI laws in its home state",
+      "ts": "2026-12-18T11:33:37.837603+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.29393v1": {
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "ts": "2026-12-18T11:33:37.837603+00:00",
+      "status": "skipped"
+    },
+    "https://www.science.org/doi/abs/10.1126/science.aej0732?af=R": {
+      "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense",
+      "ts": "2026-12-18T11:33:37.837603+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.28320v1": {
+      "title": "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share",
+      "ts": "2026-12-18T11:33:37.837603+00:00",
       "status": "skipped"
     }
   }
