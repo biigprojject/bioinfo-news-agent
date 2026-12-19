@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-19",
-  "daily_post_count": 14,
+  "daily_date": "2026-12-20",
+  "daily_post_count": 5,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -2510,6 +2510,81 @@
     "https://phys.org/news/2026-12-mbari-technology-tracks-ocean-predators.html": {
       "title": "MBARI technology tracks how ocean predators respond to El Niño",
       "ts": "2026-12-19T20:27:29.797614+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-shrew-rockies.html": {
+      "title": "New shrew found hiding out in the Rockies",
+      "ts": "2026-12-19T23:23:16.321553+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeWFEbURTVm5EbWlmYWhzZlJ0elJQQWEtWVVJMkJEX21qUFdtNDlFRFpTNzduOF9lU0tzUHFPalhmcXFPVF9lbFhzVWh1MGIzMThpTWtIS2VZMjVaeDBTTFVCNGpTX2ZIcWNIQm56X3I1VFU3U1VxZGdVVnhBUHMwU2NodGpCQWI4SkI4M1F5R3FMQWVNTUlvOTVFOXgyMkFDa2Zj?oc=5": {
+      "title": "Claude Opus 5.5 '[bio]' Safeguard Blocks Routine Bioinformatics Code, Biomedical Researchers Say",
+      "ts": "2026-12-19T23:23:16.321553+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/praxis-stopped-a-trial-early-for-efficacy-the-fda-says-the-call-was-ripe-for-bias": {
+      "title": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias",
+      "ts": "2026-12-19T23:23:16.321553+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-birds-ants-natural-defense-parasites.html": {
+      "title": "Birds may use ants as a natural defense against parasites",
+      "ts": "2026-12-19T23:23:16.321553+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-cells-handshakes.html": {
+      "title": "Your cells coordinate using 'handshakes,' model suggests",
+      "ts": "2026-12-19T23:23:16.321553+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/fda-proposes-streamlined-clinical-trials-paperwork-new-quality-rules": {
+      "title": "FDA proposes streamlined clinical-trials paperwork, new quality rules",
+      "ts": "2026-12-19T23:23:16.321553+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/germany-takes-a-step-to-make-its-drug-market-more-appealing-to-pharma-companies": {
+      "title": "Germany takes a step to make its drug market more appealing to pharma companies",
+      "ts": "2026-12-19T23:23:16.321553+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/endpoints-at-jpm-how-were-defining-the-biopharma-agenda-for-2027": {
+      "title": "Endpoints at JPM: How we're defining the biopharma agenda for 2027",
+      "ts": "2026-12-19T23:23:16.321553+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/the-endpoints-winners-and-losers-list-best-and-worst-of-biotech-in-2026": {
+      "title": "The Endpoints winners and losers list: Best and worst of biotech in 2026",
+      "ts": "2026-12-19T23:23:16.321553+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-04164-y": {
+      "title": "100 Years of Attenborough: a festive song by Nature",
+      "ts": "2026-12-19T23:23:16.321553+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games": {
+      "title": "Of course AI can’t make GTA VI",
+      "ts": "2026-12-19T23:23:16.321553+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-climate-reshape-algal-blooms-threaten.html": {
+      "title": "Climate change may reshape where harmful algal blooms threaten coastlines",
+      "ts": "2026-12-19T23:23:16.321553+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-oil-field-microbes-methane-chemical.html": {
+      "title": "Oil field microbes make methane with a chemical fingerprint once thought to signal geological origins",
+      "ts": "2026-12-19T23:23:16.321553+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-decades-fieldwork-uncover-fly-species.html": {
+      "title": "Four decades of fieldwork uncover 79 new fly species in Costa Rica's tropical forests",
+      "ts": "2026-12-19T23:23:16.321553+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-largest-ocean-fish-british-decades.html": {
+      "title": "One of the largest ocean fish is returning to British waters after decades—an expert explains why",
+      "ts": "2026-12-19T23:23:16.321553+00:00",
       "status": "skipped"
     }
   }
