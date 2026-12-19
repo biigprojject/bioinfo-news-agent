@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-19",
-  "daily_post_count": 5,
+  "daily_post_count": 8,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -2285,6 +2285,81 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.17.773724v1": {
       "title": "ab1tools: a command-line toolkit and web app bridging sequencing data and Sanger chromatogram (AB1) files",
       "ts": "2026-12-18T23:51:49.270759+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": {
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "ts": "2026-12-19T10:59:36.666097+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-81245-6": {
+      "title": "Genome-wide dual mapping unveils novel self-cleaving ribozymes in the human genome",
+      "ts": "2026-12-19T10:59:36.666097+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-81217-w": {
+      "title": "A DNA-based autoinhibitory switch enables conditional receptor agonism",
+      "ts": "2026-12-19T10:59:36.666097+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.12.769985v1": {
+      "title": "IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling",
+      "ts": "2026-12-19T10:59:36.666097+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.774975v1": {
+      "title": "A scalable Bayesian structural equation modeling framework for joint gene regulatory network reconstruction and eQTL mapping",
+      "ts": "2026-12-19T10:59:36.666097+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.11.773425v1": {
+      "title": "Characterization of Rare Germline Variants in Brazilian Cancer Cohorts Using AI-Based Analysis Tools",
+      "ts": "2026-12-19T10:59:36.666097+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.11.772858v1": {
+      "title": "MalusSage 1.0: a large language model for apple research",
+      "ts": "2026-12-19T10:59:36.666097+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.12.773494v1": {
+      "title": "DeepGeneFinder: a fast, accurate gene caller for prokaryotes and metagenomes",
+      "ts": "2026-12-19T10:59:36.666097+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.12.773488v1": {
+      "title": "Rapid and robust pairwise genome alignment with high sensitivity",
+      "ts": "2026-12-19T10:59:36.666097+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.11.772635v1": {
+      "title": "Reference genome based benchmark of functional annotation tools for prokaryotes and eukaryotes",
+      "ts": "2026-12-19T10:59:36.666097+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-79891-x": {
+      "title": "Polarizable atomic multipoles for learning long-range electrostatics",
+      "ts": "2026-12-19T10:59:36.666097+00:00",
+      "status": "skipped"
+    },
+    "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218": {
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "ts": "2026-12-19T10:59:36.666097+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43209843/": {
+      "title": "FastCrossMap: A High-Performance Tool for Genome Coordinate Liftover.",
+      "ts": "2026-12-19T10:59:36.666097+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-81005-6": {
+      "title": "Cnidarian HOX-DNA binding preferences reveal the shared logic of eumetazoan axial patterning",
+      "ts": "2026-12-19T10:59:36.666097+00:00",
+      "status": "skipped"
+    },
+    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review": {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "ts": "2026-12-19T10:59:36.666097+00:00",
       "status": "skipped"
     }
   }
