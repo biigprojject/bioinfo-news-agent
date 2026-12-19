@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-19",
-  "daily_post_count": 8,
+  "daily_post_count": 11,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -2360,6 +2360,81 @@
     "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review": {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "ts": "2026-12-19T10:59:36.666097+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/behind-the-china-sweden-sirna-biotech-that-landed-8-7b-in-biobucks-in-six-days": {
+      "title": "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days",
+      "ts": "2026-12-19T16:01:20.673797+00:00",
+      "status": "sent"
+    },
+    "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials": {
+      "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+      "ts": "2026-12-19T16:01:20.673797+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html": {
+      "title": "Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections",
+      "ts": "2026-12-19T16:01:20.673797+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/anthropic-launches-claude-conjectures-biopharmas-winners-and-losers-and-more": {
+      "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more",
+      "ts": "2026-12-19T16:01:20.673797+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMnhwVDZRY0JjWkZhcDdJVklKQkt3c3N2VkRyYk9NeEtTYVBER0FuM2hTNEswTVpBYXhqeU1RMmJONHBURERaMjhMa2JWSklTMndUOVVJeEZqQzI0X251NmdSd0dUWEk0MU1iSTAtemZENEhaeVlIbkdoRjhIOThJZEY5VDZ6Y1hlb3pYdmFNS0R2UUdMOWNQZW9ZSlZkQWFkMy01Z1I4Z0R4M3JyWm9KQm93?oc=5": {
+      "title": "'The Top Line': How Strand Therapeutics is leveraging mRNA tech for solid tumors",
+      "ts": "2026-12-19T16:01:20.673797+00:00",
+      "status": "skipped"
+    },
+    "https://www.labiotech.eu/trends-news/esmo-io-2026-readouts-innovations": {
+      "title": "ESMO Immuno-Oncology 2026: The readouts and innovations to know about",
+      "ts": "2026-12-19T16:01:20.673797+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5": {
+      "title": "Expanding our safeguards on AI research",
+      "ts": "2026-12-19T16:01:20.673797+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "ts": "2026-12-19T16:01:20.673797+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": {
+      "title": "The year AI got better, and the backlash got worse",
+      "ts": "2026-12-19T16:01:20.673797+00:00",
+      "status": "skipped"
+    },
+    "https://openai.com/index/human-oversight-of-ai-research": {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "ts": "2026-12-19T16:01:20.673797+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training": {
+      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+      "ts": "2026-12-19T16:01:20.673797+00:00",
+      "status": "skipped"
+    },
+    "https://openai.com/index/how-we-built-intelligent-ui": {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "ts": "2026-12-19T16:01:20.673797+00:00",
+      "status": "skipped"
+    },
+    "https://openai.com/index/introducing-gpt-live-1-2": {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "ts": "2026-12-19T16:01:20.673797+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech": {
+      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+      "ts": "2026-12-19T16:01:20.673797+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "ts": "2026-12-19T16:01:20.673797+00:00",
       "status": "skipped"
     }
   }
