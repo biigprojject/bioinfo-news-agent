@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-19",
-  "daily_post_count": 11,
+  "daily_post_count": 14,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -2435,6 +2435,81 @@
     "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
       "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
       "ts": "2026-12-19T16:01:20.673797+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html": {
+      "title": "Accidental discovery leads to a flu test that uses an airborne signal",
+      "ts": "2026-12-19T20:27:29.797614+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-artificial-cells-products-droplets-rupturing.html": {
+      "title": "Artificial cells learn to release their own products as droplets without rupturing",
+      "ts": "2026-12-19T20:27:29.797614+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-79419-3": {
+      "title": "Rapid Clearance of Carbapenem-Resistant Acinetobacter baumannii Guided by Epidemiology-Based Virtual PhageBank Susceptibility Testing in a Bronchopleural Fistula Patient",
+      "ts": "2026-12-19T20:27:29.797614+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773791v1": {
+      "title": "Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways",
+      "ts": "2026-12-19T20:27:29.797614+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014453": {
+      "title": "Validation of a multiscale Hill-type actuator against comprehensive benchmarks of motor unit and muscle force measurements",
+      "ts": "2026-12-19T20:27:29.797614+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained": {
+      "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+      "ts": "2026-12-19T20:27:29.797614+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text": {
+      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+      "ts": "2026-12-19T20:27:29.797614+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html": {
+      "title": "Genomes reveal the unique history of Norway's ancient brewing yeast",
+      "ts": "2026-12-19T20:27:29.797614+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80752-w": {
+      "title": "Physiological viscosity enhances cell metabolism and migration via LAT1/mTORC1",
+      "ts": "2026-12-19T20:27:29.797614+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-prefrontal-cortex-memory.html": {
+      "title": "Beyond the prefrontal cortex: A wake-up call for working memory research",
+      "ts": "2026-12-19T20:27:29.797614+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html": {
+      "title": "How a bacterial motor captures proteins during membrane translocation",
+      "ts": "2026-12-19T20:27:29.797614+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-tree-forests-strongly.html": {
+      "title": "Tree rings suggest forests respond more strongly to rising CO₂ than models predict",
+      "ts": "2026-12-19T20:27:29.797614+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-european-siberian-roe-deer-genetically.html": {
+      "title": "European and Siberian roe deer: Genetically different despite interbreeding",
+      "ts": "2026-12-19T20:27:29.797614+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.3004156": {
+      "title": "Auditory cortex activity and connectivity are spatially and spectrally organized in selective auditory attention",
+      "ts": "2026-12-19T20:27:29.797614+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-mbari-technology-tracks-ocean-predators.html": {
+      "title": "MBARI technology tracks how ocean predators respond to El Niño",
+      "ts": "2026-12-19T20:27:29.797614+00:00",
       "status": "skipped"
     }
   }
