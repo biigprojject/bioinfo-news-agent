@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-20",
-  "daily_post_count": 5,
+  "daily_post_count": 6,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -2585,6 +2585,81 @@
     "https://phys.org/news/2026-12-largest-ocean-fish-british-decades.html": {
       "title": "One of the largest ocean fish is returning to British waters after decades—an expert explains why",
       "ts": "2026-12-19T23:23:16.321553+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80275-4": {
+      "title": "EIF4A1-dependent translation mediates APOE2-driven synaptic regulation and attenuates Alzheimer’s disease–associated pathways in human neurons",
+      "ts": "2026-12-20T11:01:45.911065+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.13.773755v1": {
+      "title": "A learnable generalization of pseudobulking for single-cell RNA-seq",
+      "ts": "2026-12-20T11:01:45.911065+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773774v1": {
+      "title": "Pangenome-guided genotyping of structural variants from long reads with SVTP",
+      "ts": "2026-12-20T11:01:45.911065+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773917v1": {
+      "title": "A high-coverage Treponema pallidum genome from 17th century Norway reveals the first case of bejel in historical Europe",
+      "ts": "2026-12-20T11:01:45.911065+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.12.773499v1": {
+      "title": "Gene Regulatory Network Simulations and Benchmarking with GeneSPIDER2",
+      "ts": "2026-12-20T11:01:45.911065+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.13.772483v1": {
+      "title": "Mechanistically distinct chromatinopathies converge on hypomethylated regulatory elements",
+      "ts": "2026-12-20T11:01:45.911065+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.18.775295v1": {
+      "title": "Allele-resolved maps of imprinted gene regulation in the hypothalamus test the kinship theory across mammals",
+      "ts": "2026-12-20T11:01:45.911065+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.18.775157v1": {
+      "title": "Deep evolutionary origins of PPAR-associated lipid metabolism and chemical-response pathways",
+      "ts": "2026-12-20T11:01:45.911065+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.18.775137v1": {
+      "title": "Widespread transversion DNA damage and its implications for ancient and historical genomics",
+      "ts": "2026-12-20T11:01:45.911065+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80874-1": {
+      "title": "Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication",
+      "ts": "2026-12-20T11:01:45.911065+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning": {
+      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "ts": "2026-12-20T11:01:45.911065+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80460-5": {
+      "title": "MACE-MDP: a general dipole and polarizability model for organic molecules and materials",
+      "ts": "2026-12-20T11:01:45.911065+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-79585-4": {
+      "title": "Cryo-EM structure of native heterotetrameric vitellogenin from Bombyx mori reveals a glycosylated, cargo-loaded nanocage",
+      "ts": "2026-12-20T11:01:45.911065+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80546-0": {
+      "title": "Human EXO1 facilitates APE2-mediated processing of single-strand breaks at genome-embedded ribonucleotides",
+      "ts": "2026-12-20T11:01:45.911065+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80808-x": {
+      "title": "Nuclear pH sensing by TFEB condensate interfaces governs autophagy-lysosome flux",
+      "ts": "2026-12-20T11:01:45.911065+00:00",
       "status": "skipped"
     }
   }
