@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-20",
-  "daily_post_count": 9,
+  "daily_date": "2026-12-21",
+  "daily_post_count": 4,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -2735,6 +2735,71 @@
     "https://www.biorxiv.org/content/10.64898/2026.12.13.773255v1": {
       "title": "Integrative small RNA and transcriptomic profiling of formalin-fixed paraffin-embedded kidney biopsies from a lupus nephritis inception cohort reveals diagnostic and prognostic microRNA signatures",
       "ts": "2026-12-20T16:18:59.379494+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-marine-invertebrates-clues-fertility-aging.html": {
+      "title": "Marine invertebrates offer clues to fertility and aging",
+      "ts": "2026-12-20T20:39:11.426875+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html": {
+      "title": "Spotted lanternfly whips its sticky waste away with a built-in catapult",
+      "ts": "2026-12-20T20:39:11.426875+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-vivo-phage-display-uncovers-distinct.html": {
+      "title": "In vivo phage display uncovers distinct peptide organization in whole organs and tissues",
+      "ts": "2026-12-20T20:39:11.426875+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774304v1": {
+      "title": "Multi-omic characterization of the glycoprotein component in hagfish defensive slime",
+      "ts": "2026-12-20T20:39:11.426875+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.12.773510v1": {
+      "title": "Fine-tuning a nanopore variant caller for the haploid rice blast fungus Pyricularia oryzae: label quality decides indel accuracy",
+      "ts": "2026-12-20T20:39:11.426875+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773836v1": {
+      "title": "A chromosome-level reference genome and annotation for sundial lupine (Lupinus perennis)",
+      "ts": "2026-12-20T20:39:11.426875+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.13.773730v1": {
+      "title": "Handling missing background CpGs in MSA-based DunedinPACE using 196 paired blood measurements",
+      "ts": "2026-12-20T20:39:11.426875+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html": {
+      "title": "New and long-lost sea slug species discovered beneath the waters of a busy Sicilian port",
+      "ts": "2026-12-20T20:39:11.426875+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80847-4": {
+      "title": "Catalytic Z -Selective Alkyne Semi-Hydrogenation Enabled by Scandium/Phosphorus Cooperation",
+      "ts": "2026-12-20T20:39:11.426875+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80604-7": {
+      "title": "Polymeric electron donor-acceptor complex-catalysis",
+      "ts": "2026-12-20T20:39:11.426875+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-wetlands-murray-darling-basin.html": {
+      "title": "Wetlands in the Murray-Darling Basin aren't getting enough water: New research",
+      "ts": "2026-12-20T20:39:11.426875+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-surviving-perspective-earth-oxygenation.html": {
+      "title": "Surviving is not thriving: A perspective on Earth's oxygenation",
+      "ts": "2026-12-20T20:39:11.426875+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/tech/1059462/best-things-installer-2026": {
+      "title": "Our favorite Installer things of 2026",
+      "ts": "2026-12-20T20:39:11.426875+00:00",
       "status": "skipped"
     }
   }
