@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-20",
-  "daily_post_count": 6,
+  "daily_post_count": 9,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -2660,6 +2660,81 @@
     "https://www.nature.com/articles/s41467-026-80808-x": {
       "title": "Nuclear pH sensing by TFEB condensate interfaces governs autophagy-lysosome flux",
       "ts": "2026-12-20T11:01:45.911065+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "ts": "2026-12-20T16:18:59.379494+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-80807-y": {
+      "title": "Caloric restriction extends reproductive lifespan through DUB-associated proteome remodeling in oocytes",
+      "ts": "2026-12-20T16:18:59.379494+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-80697-0": {
+      "title": "RBD loop 2 plasticity is a key determinant for HKU5 coronavirus emergence in mink",
+      "ts": "2026-12-20T16:18:59.379494+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.12.773172v1": {
+      "title": "Integration of thermodynamic descriptors into quantitative structure-property relationship models for aqueous solubility prediction in drug discovery",
+      "ts": "2026-12-20T16:18:59.379494+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773710v1": {
+      "title": "A network of transposable elements regulates the inflammatory response in human sepsis",
+      "ts": "2026-12-20T16:18:59.379494+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03379-1": {
+      "title": "Personalized genome references help identify hidden somatic structural variants",
+      "ts": "2026-12-20T16:18:59.379494+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.12.773540v1": {
+      "title": "MADDIE: A human-supervised language model workflow aids analysis and biological interpretation of untargeted metabolomics experiments",
+      "ts": "2026-12-20T16:18:59.379494+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.773100v1": {
+      "title": "A Scalable, Gene-Centric Framework for Tracking blaKPC Dissemination",
+      "ts": "2026-12-20T16:18:59.379494+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.14.774067v1": {
+      "title": "KSSDstrain links genome typing to lineage tracking through phylogenetic placement",
+      "ts": "2026-12-20T16:18:59.379494+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.770732v1": {
+      "title": "Long-read genome assembly and annotation of the European larch Larix decidua",
+      "ts": "2026-12-20T16:18:59.379494+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80748-6": {
+      "title": "AllerMap enables allergen-independent, epitope-resolved IgE profiling and candidate allergen nomination at population scale",
+      "ts": "2026-12-20T16:18:59.379494+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks": {
+      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+      "ts": "2026-12-20T16:18:59.379494+00:00",
+      "status": "skipped"
+    },
+    "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4": {
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "ts": "2026-12-20T16:18:59.379494+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.16.774411v1": {
+      "title": "Xinjiang desert microbiomes reveal exceptional taxonomic novelty and functional diversity",
+      "ts": "2026-12-20T16:18:59.379494+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.13.773255v1": {
+      "title": "Integrative small RNA and transcriptomic profiling of formalin-fixed paraffin-embedded kidney biopsies from a lupus nephritis inception cohort reveals diagnostic and prognostic microRNA signatures",
+      "ts": "2026-12-20T16:18:59.379494+00:00",
       "status": "skipped"
     }
   }
