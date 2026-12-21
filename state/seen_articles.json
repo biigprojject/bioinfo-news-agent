@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-21",
-  "daily_post_count": 9,
+  "daily_date": "2026-12-22",
+  "daily_post_count": 5,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -2875,6 +2875,81 @@
     "https://phys.org/news/2026-12-sugar-key-crop-yields.html": {
       "title": "Sugar transport in plants is key to crop yields and plant protection",
       "ts": "2026-12-21T13:26:48.639964+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03389-z": {
+      "title": "Boltz-1: democratizing biomolecular interaction modeling",
+      "ts": "2026-12-21T22:13:03.918804+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41588-026-02852-z": {
+      "title": "Global population diversity improves facial image analysis in rare diseases",
+      "ts": "2026-12-21T22:13:03.918804+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03390-6": {
+      "title": "Accurate and fast segmentation of filaments and membranes in micrographs and tomograms with TARDIS-EM",
+      "ts": "2026-12-21T22:13:03.918804+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s43588-026-01110-w": {
+      "title": "Setting cell snapshots in motion",
+      "ts": "2026-12-21T22:13:03.918804+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03293-6": {
+      "title": "Template-based RNA structure prediction advanced through a blind code competition",
+      "ts": "2026-12-21T22:13:03.918804+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.13.773636v1": {
+      "title": "Uncertainty-calibrated single-cell surface proteomics prevents false discoveries and uncovers post-transcriptional uncoupling",
+      "ts": "2026-12-21T22:13:03.918804+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03322-4": {
+      "title": "An agentic AI spatial molecular foundation model of the brain",
+      "ts": "2026-12-21T22:13:03.918804+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03396-0": {
+      "title": "Systematic evaluation of super-resolution methods in spatial transcriptomics",
+      "ts": "2026-12-21T22:13:03.918804+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.12.773608v1": {
+      "title": "From Sequence to Mechanism: Interpretable Machine Learning and Multiscale Molecular Analysis of Spectral Tuning in Microbial Rhodopsins",
+      "ts": "2026-12-21T22:13:03.918804+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015030": {
+      "title": "Low-dimensional prefrontal representations of objects during working memory",
+      "ts": "2026-12-21T22:13:03.918804+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014380": {
+      "title": "Data aggregation and mechanistic modeling enable dose-response analysis of SARS-CoV-1 in non-human primates",
+      "ts": "2026-12-21T22:13:03.918804+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s43588-026-01102-w": {
+      "title": "Using multi-agent reinforcement learning to infer virtual cell models representing cell dynamics and interactions with CellTRIP",
+      "ts": "2026-12-21T22:13:03.918804+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.12.773600v1": {
+      "title": "Annotating DNA variants on haplotypes",
+      "ts": "2026-12-21T22:13:03.918804+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.12.773614v1": {
+      "title": "Evidence-based reconstruction of cells and tissue domains from Visium HD resolves a tumour-specific signalling niche",
+      "ts": "2026-12-21T22:13:03.918804+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03381-7": {
+      "title": "Precise calcium-to-spike inference using biophysical generative models",
+      "ts": "2026-12-21T22:13:03.918804+00:00",
       "status": "skipped"
     }
   }
