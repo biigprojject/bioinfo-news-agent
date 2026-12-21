@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-21",
-  "daily_post_count": 4,
+  "daily_post_count": 9,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -2800,6 +2800,81 @@
     "https://www.theverge.com/tech/1059462/best-things-installer-2026": {
       "title": "Our favorite Installer things of 2026",
       "ts": "2026-12-20T20:39:11.426875+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUkJZUFBZU0tYWks3bXhHTmhtNWV2SDE2WnA3LUNyeF9xMUlZMFl0Zk9aVm85OGVDREwxY0NQanJZU01UV3lGZnZLRWZjaXJxTDAxTkJ5cEw5UGZ6ZGVoRF9DUm1ZVGNZbmdqRGhTem5aY0hPanVkNzl4RlZwNUR1R19mb21RNVhSUHZOckhsM1VWcDlva3BJYnpYc3hxaV8wd3ZwUWtzUEF3V1hYUmRwNzBaUWdvazhQajA1SWZ1ZUJ4OXJOUFlUdjEyenZNUTd2RTlqdNIB1AFBVV95cUxQOE15Wnh4T2RURGZldjU3dmtsX3MxeS0wT0h6b244RUVheDZmc0NVZERtcGFGNkxlXzRnMXlqQWFBNkdHNzFOaTZKU0hkVUhvLXFXYUZuN2Q0SXE3RmN1Z3lvaDhjbDdoN0c1Mm10bVgtcGd6amZwdjlBQ0lWN3ZWTG5IUTlnUUJ2N0NFU0lsTUc1VGFmSEVxbldULWhET1VuN0YwMDVlal9JcHM5bnphTndBZFdJN3haZjE5QWNVMFJYUzBHdmZvREdwV1E5ZzZMVlhLLQ?oc=5": {
+      "title": "Genscript shares surge 13% in Hong Kong on AI drug discovery demand",
+      "ts": "2026-12-21T13:26:48.639964+00:00",
+      "status": "sent"
+    },
+    "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221": {
+      "title": "Study finds the brain knows when its sensory perceptions may be off",
+      "ts": "2026-12-21T13:26:48.639964+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-80790-4": {
+      "title": "Solar-driven arene cleavage with CO 2 consumption for wastewater treatment",
+      "ts": "2026-12-21T13:26:48.639964+00:00",
+      "status": "sent"
+    },
+    "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release": {
+      "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+      "ts": "2026-12-21T13:26:48.639964+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/d41586-026-04135-3": {
+      "title": "Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance",
+      "ts": "2026-12-21T13:26:48.639964+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sTFpnaDlXXy1rTFlhZENUZmdsMnVWdXFxWEF0Q3EtV0NMNWNfU3JUYjlZT2xCYXctbGJhemFTTVZRTkZldEkzTlBoc1ZlRGhDdVRLTkdaMGJ3SV9TamhLNFNaaGFyNGNjUTZ4czRUc09sek1JTlE?oc=5": {
+      "title": "AI Drug Discovery Orders Surge; GenScript Biotech Plans Tenfold Capacity Expansion Next Year, Shares Jump Nearly 9% in Early Trading",
+      "ts": "2026-12-21T13:26:48.639964+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQMlhkZ0JVWDNwTFBCb0NUc094a1Q4WDFVZ0dXeml2TzRVZHRTc2ZsYWc4ZlRLdmh0ZzZqNzVVU1k4NXNwbmYxa0hucGp2b0pBRVJDMWp3Tkl4aWZlVkNsYlBpT2hqQUJYam16OE1RTGJvVDNLcEhz?oc=5": {
+      "title": "Top Neuroscience Stories of 2026",
+      "ts": "2026-12-21T13:26:48.639964+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0tCamliQ09ILVlJUDZrRktWajB3SElEM05jVTR0aUpZSUZpWU4yOGZuWW1CcGdQMUFxTHhkSjlnSE51cXRoU0hEMkhvenI3NklQdVJOQkpudjBsZnNDaGJOV3FiUlphOC16WnZmTVNQNXhMRU9WU3V6TU81Rm9KOVh1Zmhtdw?oc=5": {
+      "title": "'Finding a cure is really hard': AI drug discovery pioneer pushes back claims that chronic diseases will soon be history",
+      "ts": "2026-12-21T13:26:48.639964+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41586-026-11551-y": {
+      "title": "Author Correction: Towards autonomous medical artificial intelligence agents",
+      "ts": "2026-12-21T13:26:48.639964+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "ts": "2026-12-21T13:26:48.639964+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-04045-4": {
+      "title": "Artifical general intelligence is coming: taming it will require democratic reforms",
+      "ts": "2026-12-21T13:26:48.639964+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-qa-genome-architecture-impacts-health.html": {
+      "title": "Q&A: Your genome has its own particular architecture. It impacts your health more than you realize",
+      "ts": "2026-12-21T13:26:48.639964+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-dna-track-contamination-leaky-septic.html": {
+      "title": "DNA could help track water contamination from leaky septic systems",
+      "ts": "2026-12-21T13:26:48.639964+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know": {
+      "title": "When we look at AI all we see is ourselves",
+      "ts": "2026-12-21T13:26:48.639964+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-sugar-key-crop-yields.html": {
+      "title": "Sugar transport in plants is key to crop yields and plant protection",
+      "ts": "2026-12-21T13:26:48.639964+00:00",
       "status": "skipped"
     }
   }
