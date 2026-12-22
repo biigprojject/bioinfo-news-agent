@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-22",
-  "daily_post_count": 7,
+  "daily_post_count": 12,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3025,6 +3025,81 @@
     "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015020": {
       "title": "Comp2GPR: A sequence-driven framework for gene–protein–reaction rule reconstruction",
       "ts": "2026-12-22T12:55:10.528226+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer": {
+      "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
+      "ts": "2026-12-22T20:35:08.550971+00:00",
+      "status": "sent"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261218221246.htm": {
+      "title": "This bacteria-powered computer gets more powerful as it grows",
+      "ts": "2026-12-22T20:35:08.550971+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/amgen-leans-heavily-into-sirnas-with-major-souffle-deal": {
+      "title": "Amgen leans heavily into siRNAs with major Soufflé deal",
+      "ts": "2026-12-22T20:35:08.550971+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/abbvie-expands-its-obesity-pipeline-with-a-150m-upfront-deal-in-china": {
+      "title": "AbbVie expands its obesity pipeline with a $150M upfront deal in China",
+      "ts": "2026-12-22T20:35:08.550971+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy": {
+      "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
+      "ts": "2026-12-22T20:35:08.550971+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.16.773859v1": {
+      "title": "A structural atlas of catalytic-site organisation across the human papain fold",
+      "ts": "2026-12-22T20:35:08.550971+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzNxT05DcTBhYndiNkd2WHdickFEWDdRUkR4QzdmVzNTZUlwVTZCQUZPdlM5SThGQ0Ffa09uaFRhejRHZEVqbERzaW1LQlFRRDhoR0k5TGlKX0NadEZuazJ4Z281ZWgzVVNuU0d6R1l4cTYwaWV2eXBJSmxkTHFYUVJ2cU1tUVpBc2dqaGJvUEVjNzJ0RFZ4dVdqWV8zbktjOGhV?oc=5": {
+      "title": "AI protein design moves from computational teams to the bench",
+      "ts": "2026-12-22T20:35:08.550971+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774147v1": {
+      "title": "An in-silico pipeline for miRNA therapeutic identification, ranking and functional assessment in solid tumour cancers",
+      "ts": "2026-12-22T20:35:08.550971+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.2020748": {
+      "title": "How old is this brain? Interpreting and visualizing the brain-age gap in young adults",
+      "ts": "2026-12-22T20:35:08.550971+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.16.774452v1": {
+      "title": "PeakSig: a web server for genomic interval enrichment and locus-level regulatory annotation",
+      "ts": "2026-12-22T20:35:08.550971+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5": {
+      "title": "Updating Claude’s constitution",
+      "ts": "2026-12-22T20:35:08.550971+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company": {
+      "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
+      "ts": "2026-12-22T20:35:08.550971+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USlZBUy05cU5YOV9ZaUZxQWFEREhpTHdZOHd1NHVHWjFsNXItTVk2dURtSFBkZjRBQ2h0NzMycGVZOTViWGZ0bWhpWERtNHNsOGJTNDdqRHZfdDNyckxSYzJSdEE5bS1oUzkySksxbXhnZzB2dWc?oc=5": {
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "ts": "2026-12-22T20:35:08.550971+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVkVTcnRQZ3FnYTZSanMxMl83am4zYkVqcHlFc2Q2WkxiQTJiMTdvcGxMYzA5NFBSVzItc2g3cmtJM09CTlF2NllQUzFKXy03Mldna1JBUVNYb3hla3JrcXBmUXUwSk9Fa25JTG1ma3JPSHZwci1wTmhWTnM2T1NZeHF0WnVoU3RkR3JSQ1FpWUhnNlY1MlhZb09IeFotQ3VRMk9LblhKMzk?oc=5": {
+      "title": "AstraZeneca pens $440M licensing pact for SpliSense respiratory oligonucleotide",
+      "ts": "2026-12-22T20:35:08.550971+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.2021678": {
+      "title": "Scaling interactive genome visualization in JBrowse 2",
+      "ts": "2026-12-22T20:35:08.550971+00:00",
       "status": "skipped"
     }
   }
