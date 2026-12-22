@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-22",
-  "daily_post_count": 5,
+  "daily_post_count": 7,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -2950,6 +2950,81 @@
     "https://www.nature.com/articles/s41592-026-03381-7": {
       "title": "Precise calcium-to-spike inference using biophysical generative models",
       "ts": "2026-12-21T22:13:03.918804+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.34411v1": {
+      "title": "Universal Brain Model: scaling a single architecture across recording devices",
+      "ts": "2026-12-22T12:55:10.528226+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41592-026-03283-8": {
+      "title": "Cellpose4: improved generalization for biological segmentation",
+      "ts": "2026-12-22T12:55:10.528226+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNDZvU1BJUWtKaTMyZlc5cmtLcGFNVUpUVXdXcF9XR3RETmhkODlMb3hOSEZzRHhEQ0t1Z0puTjhHV3ZVS0F1Tklwd2RnREFrUGR4Q1FFN1FTYjVmejdZeUJvRkFIM3FkOEY0aVZnNDhEcW9tSHRQOGc0VFo2eHJQNmY5LWxqRGxPZXVMQTdB?oc=5": {
+      "title": "DeepMind’s Historic AlphaFold Moment",
+      "ts": "2026-12-22T12:55:10.528226+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02865-8": {
+      "title": "Dissection of core promoter syntax through single-nucleotide-resolution modeling of transcription initiation",
+      "ts": "2026-12-22T12:55:10.528226+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02863-w": {
+      "title": "Dissecting the cis -regulatory syntax of transcription initiation with deep learning",
+      "ts": "2026-12-22T12:55:10.528226+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03363-9": {
+      "title": "mTRACE: modification-enabled tracking of RNA-associated cellular events",
+      "ts": "2026-12-22T12:55:10.528226+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03256-x": {
+      "title": "Evaluating variant effect prediction across viruses",
+      "ts": "2026-12-22T12:55:10.528226+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.34332v1": {
+      "title": "Neuroforecasting Advertising Liking with Predicted Brain Responses",
+      "ts": "2026-12-22T12:55:10.528226+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.34320v1": {
+      "title": "A generalisable foundation model of human electrophysiology with a shared cortical representation",
+      "ts": "2026-12-22T12:55:10.528226+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.35451v1": {
+      "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
+      "ts": "2026-12-22T12:55:10.528226+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015027": {
+      "title": "scHLC: Exploring the compressibility of single-cell foundation models with heterogeneous low-rank compression",
+      "ts": "2026-12-22T12:55:10.528226+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015012": {
+      "title": "Evaluating generative structural models for intrinsically disordered proteins: Lessons from the first transactivation domain of p53",
+      "ts": "2026-12-22T12:55:10.528226+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015028": {
+      "title": "STITCH: Spatial transcriptomics imputation via flow matching with internal learning",
+      "ts": "2026-12-22T12:55:10.528226+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014055": {
+      "title": "Computational modeling with The Virtual Brain derives pharmacodynamics of ketamine",
+      "ts": "2026-12-22T12:55:10.528226+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015020": {
+      "title": "Comp2GPR: A sequence-driven framework for gene–protein–reaction rule reconstruction",
+      "ts": "2026-12-22T12:55:10.528226+00:00",
       "status": "skipped"
     }
   }
