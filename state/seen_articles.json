@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-22",
-  "daily_post_count": 12,
+  "daily_date": "2026-12-23",
+  "daily_post_count": 5,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3100,6 +3100,81 @@
     "https://www.frontiersin.org/articles/10.3389/fbinf.2026.2021678": {
       "title": "Scaling interactive genome visualization in JBrowse 2",
       "ts": "2026-12-22T20:35:08.550971+00:00",
+      "status": "skipped"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261221061308.htm": {
+      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "ts": "2026-12-23T00:45:45.399782+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html": {
+      "title": "Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach",
+      "ts": "2026-12-23T00:45:45.399782+00:00",
+      "status": "sent"
+    },
+    "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead": {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "ts": "2026-12-23T00:45:45.399782+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/nih-testing-addiction-med-naltrexone-as-a-long-covid-remedy": {
+      "title": "NIH testing addiction med naltrexone as a long Covid remedy",
+      "ts": "2026-12-23T00:45:45.399782+00:00",
+      "status": "sent"
+    },
+    "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya": {
+      "title": "STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+      "ts": "2026-12-23T00:45:45.399782+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/gilead-acquires-a-tentarix-drug-and-formation-does-another-licensing-deal": {
+      "title": "Gilead acquires a Tentarix drug and Formation does another licensing deal",
+      "ts": "2026-12-23T00:45:45.399782+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/rhythms-10-1b-deal-spotlights-interest-in-once-blackballed-mc4r": {
+      "title": "Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R",
+      "ts": "2026-12-23T00:45:45.399782+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/a-year-of-ai-doctors": {
+      "title": "A year of ‘AI doctors’",
+      "ts": "2026-12-23T00:45:45.399782+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma": {
+      "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
+      "ts": "2026-12-23T00:45:45.399782+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2ZFo4MVJnZ2x5ZU1Eell1bDktSUhGaVJRMFpGSndaeE1rWDdRUmMwUXUtRlhVUEUwNlk5OFRTRy1TbzktYnpCTGRjdVRUWUs3amc4?oc=5": {
+      "title": "Insilico Medicine rolls out closed-loop AI drug discovery system, setting sights on cyclic peptides",
+      "ts": "2026-12-23T00:45:45.399782+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "ts": "2026-12-23T00:45:45.399782+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCWHUyRmFrMUY3LXg2MVU5M04yeGJXSndZa1pDaHBjTVppeWhTSzhubURma3pLemlFLVhKeGEySmkwdnJtSGtPSXFsSl9taUwzcGNhWXpEOVlJQXE5dFdxTXhyR3R3eG44YzU5c1hR?oc=5": {
+      "title": "Drug Discovery Startups Aim to Show How AI Can Save Lives. Expectations & Valuations Are Sky-High.",
+      "ts": "2026-12-23T00:45:45.399782+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s42256-026-01366-x": {
+      "title": "FLARE enables fine-grained alignment of spectral and molecular representations for enhanced metabolite annotation",
+      "ts": "2026-12-23T00:45:45.399782+00:00",
+      "status": "skipped"
+    },
+    "https://ncbiinsights.ncbi.nlm.nih.gov/2026/12/21/genbank-release-275-0": {
+      "title": "Now Available: GenBank Release 275.0",
+      "ts": "2026-12-23T00:45:45.399782+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80768-2": {
+      "title": "SimMOF: AI agent for automated MOF simulations",
+      "ts": "2026-12-23T00:45:45.399782+00:00",
       "status": "skipped"
     }
   }
