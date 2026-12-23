@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-23",
-  "daily_post_count": 8,
+  "daily_post_count": 12,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3250,6 +3250,81 @@
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFJCb1hPT0I0YjVBbmZmM3VBQjFNZXVTQjJJREozcDg5SlJldG55OFFFLWZnQkw1eDh1UlgyTXdTUW5pTHN0YXdfdUdhUXA1T2ZiZ2RUMFpHY01zc284V2hiWEJXSDhsY0hDSk5XUkM5ZnB5SjNTeUkyZ2tESENpUXpIb1c2RFBJQUY5bmtjTXltbkFRWHpBMzFnZ1JqMTZKU3V3?oc=5": {
       "title": "BioAge answers ‘key question’ in mid-stage NLRP3 trial win",
       "ts": "2026-12-23T12:36:29.329963+00:00",
+      "status": "skipped"
+    },
+    "https://www.drugdiscoverytrends.com/compass-comp360-psilocybin-fda-priority-review": {
+      "title": "Two years after rejecting MDMA, FDA grants priority review to Compass’ psilocybin treatment for depression",
+      "ts": "2026-12-23T20:06:23.990466+00:00",
+      "status": "sent"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "ts": "2026-12-23T20:06:23.990466+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-uncovering-routine-sonication-preferentially-fragments.html": {
+      "title": "Uncovering how routine sonication preferentially fragments disordered proteins in proteomics",
+      "ts": "2026-12-23T20:06:23.990466+00:00",
+      "status": "sent"
+    },
+    "https://endpoints.news/the-fdas-end-of-year-trial-modernization-push": {
+      "title": "The FDA's end-of-year trial modernization push",
+      "ts": "2026-12-23T20:06:23.990466+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFc4V2txZWhUTmJlbndGU0x2bmtlWnBVNmhJOWRDbHdwZXoyLWZCemtPc2NmeXJWNTRvaXFJRHZ2QVM2bXJYRE9NNjBnYzU3cGl4Y1BzNlgyQkdEM0x5aDl0X1phYzNvN2w3c0xzUGpPY3NwUXNZYkZfdkktS0ptYWdMcy1TQldBRV9BYVdkQnBSWXJlU1o2M0Rfcw?oc=5": {
+      "title": "Lab equipment makers add $270B as AI drug discovery bet shifts",
+      "ts": "2026-12-23T20:06:23.990466+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWURZNTNrYzVHbmxuYzZqaDl2ekVXYXNabDJLcExMMHNRaHI5c1pZZFVwc1Ixbl9hVGxQQ0tWaUdvdWdSa1h1UThmRUs0TFBYckZERElmS1lvU2JYXzFsdGtYVnR0Z041ckd3OVBKVTJhRmR3Z0FlU21xa3BSbVYxNFBtZ29KdW1vMklWS3hCVFY1Yk5XMEJhS05IUkZjdnlKV3loSQ?oc=5": {
+      "title": "The Endless Frontier Releases FX-Bio-1215 Bioinformatics Model for DP Technology's Bohrium BioMaster",
+      "ts": "2026-12-23T20:06:23.990466+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases": {
+      "title": "STAT+: AstraZeneca licenses RNA therapy for respiratory diseases",
+      "ts": "2026-12-23T20:06:23.990466+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/astrazeneca-macrogenics-abandon-pd-1xctla-4-bispecifics": {
+      "title": "AstraZeneca, MacroGenics abandon PD-1xCTLA-4 bispecifics",
+      "ts": "2026-12-23T20:06:23.990466+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": {
+      "title": "Claude is refusing to do a ton of math now",
+      "ts": "2026-12-23T20:06:23.990466+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ0NQU0pZZkdLRElQd2MtUHM2d2ppQnNLa0JZUlVSZEhYNkl4bFhucElzcU1HWk5GbFlDQml5cHAtSExOTTFiMld3dkR3U2lva2ZLWjJzb0FiSmVqWVJhTlcwUlhVaEJkVjltZ21LWkM2Y0MtYlJWLTFlQTFpd00wNmsyV2hmRTRTSk9HSTZFTVhtY1hQd2Nz?oc=5": {
+      "title": "Pfizer taps HitGen in $250M-per-program induced-proximity pact",
+      "ts": "2026-12-23T20:06:23.990466+00:00",
+      "status": "skipped"
+    },
+    "https://www.labiotech.eu/in-depth/research-triangle-park-north-carolina-biotech-hub": {
+      "title": "Research Triangle Park: A closer look at North Carolina’s burgeoning biotech hub",
+      "ts": "2026-12-23T20:06:23.990466+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQkVZUDJCbWMyYkkwaFEyR1dja1djd0ZaVHdrOXRMbHg4TDlveHFuZzMwek1RUGRCaG9qMm14VENkZXlWNG90Q0xUZEtSVktIenJqTzZjQkpyd1piZnk0YVdGWlVTdWN0Zm1oVHJfdG1ZQ1RERjdZSFVweTlIOUJXamoySU1JY2d0TXJrZUVjY0o1alNBWkE1aHZkSzM5cENxNENSZkVB?oc=5": {
+      "title": "10x Genomics, Roche Sue Parse Bio, Qiagen for Patent Infringement",
+      "ts": "2026-12-23T20:06:23.990466+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFl0R3Vma2hnUEZ4dVFVRWFSRW9aT0FJMkdCOE8wZVBaaTlGTXEwQndRWFh0UGVSVVZCVVl5dGhWVWFSNVU0TnNjTDVmXzZsblU5cXFRZzJhd1NUQkF5T1pBSk5FRXE5NklTdDBQZWFlVnUyZWJmdVhIRDlzLUYyV3lkeHg4em95OXlmZTU4WU1RaVMxaTF3MFRtb2ttRTFzSjVjZVlJS2dzTGR0cE1Uem00NkhCWTVkazJGNEh2ZjNSZUQy?oc=5": {
+      "title": "Servier halts development of menin inhibitor over ‘unresolved safety concerns’",
+      "ts": "2026-12-23T20:06:23.990466+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.37731v1": {
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "ts": "2026-12-23T20:06:23.990466+00:00",
+      "status": "skipped"
+    },
+    "https://openai.com/index/animating-worlds": {
+      "title": "Animating worlds",
+      "ts": "2026-12-23T20:06:23.990466+00:00",
       "status": "skipped"
     }
   }
