@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-23",
-  "daily_post_count": 5,
+  "daily_post_count": 8,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3175,6 +3175,81 @@
     "https://www.nature.com/articles/s41467-026-80768-2": {
       "title": "SimMOF: AI agent for automated MOF simulations",
       "ts": "2026-12-23T00:45:45.399782+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41592-026-03350-0": {
+      "title": "Comprehensive atomic-scale 3D viral–host protein interactomes dissect key mechanisms of viral pathogenesis",
+      "ts": "2026-12-23T12:36:29.329963+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/d41586-026-04157-x": {
+      "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+      "ts": "2026-12-23T12:36:29.329963+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.37254v1": {
+      "title": "AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning",
+      "ts": "2026-12-23T12:36:29.329963+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s42256-026-01346-1": {
+      "title": "Biologically informed variational inference enables interpretable cell phenotyping and discovery",
+      "ts": "2026-12-23T12:36:29.329963+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41588-026-02876-5": {
+      "title": "Single-cell genetics identifies cell-type-specific effector genes across complex traits and diseases",
+      "ts": "2026-12-23T12:36:29.329963+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.37554v1": {
+      "title": "Computing Each Sequence Context Once: Content-Addressed Convolution for Cohort-Scale Genomic Sequence Models",
+      "ts": "2026-12-23T12:36:29.329963+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.37608v1": {
+      "title": "A witness of nonclassical information integration in artificial and living systems",
+      "ts": "2026-12-23T12:36:29.329963+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.2029839": {
+      "title": "Integrated in vitro and in silico analysis of membrane interaction, insertion, and remodeling by three synthetic chimeric antimicrobial peptides",
+      "ts": "2026-12-23T12:36:29.329963+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.37442v1": {
+      "title": "isoSeqQC: Improving Accuracy of Long Read Isoform Alignment",
+      "ts": "2026-12-23T12:36:29.329963+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.36167v1": {
+      "title": "Inductive Biases in Natural Systems",
+      "ts": "2026-12-23T12:36:29.329963+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.37204v1": {
+      "title": "Probing the Representational Structure of Food and Social Craving in the Human Brain",
+      "ts": "2026-12-23T12:36:29.329963+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.37146v1": {
+      "title": "Scalable Supervised Optimal Transport of Gaussian Mixture Models",
+      "ts": "2026-12-23T12:36:29.329963+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.36894v1": {
+      "title": "A systems-level perspective on C. elegans sensorium through entropy triangles and concept lattices",
+      "ts": "2026-12-23T12:36:29.329963+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLWgzaEk0QXJGOEFDV1FkbmJyQ0FlekJMUU1PZlZIRTRFemNXblVncERCYnVGMUlXVTlOSFhqS1Y0Y19wZlRhNGpVcnY5UDFSeGpLWTFqSUNKZGRVM1M5cC01R241R1NMZnlDam9QX0ZQUlY4Q1R1Rkx0NXlPek1jdklVNUlNYUxsX1FF?oc=5": {
+      "title": "Formation pays up to $397.5M for bone disease drug from Medivir",
+      "ts": "2026-12-23T12:36:29.329963+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFJCb1hPT0I0YjVBbmZmM3VBQjFNZXVTQjJJREozcDg5SlJldG55OFFFLWZnQkw1eDh1UlgyTXdTUW5pTHN0YXdfdUdhUXA1T2ZiZ2RUMFpHY01zc284V2hiWEJXSDhsY0hDSk5XUkM5ZnB5SjNTeUkyZ2tESENpUXpIb1c2RFBJQUY5bmtjTXltbkFRWHpBMzFnZ1JqMTZKU3V3?oc=5": {
+      "title": "BioAge answers ‘key question’ in mid-stage NLRP3 trial win",
+      "ts": "2026-12-23T12:36:29.329963+00:00",
       "status": "skipped"
     }
   }
