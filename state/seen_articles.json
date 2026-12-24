@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-24",
-  "daily_post_count": 10,
+  "daily_post_count": 15,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3475,6 +3475,81 @@
     "https://arxiv.org/abs/2612.38584v1": {
       "title": "Higher-order interactions enable emergent coexistence in microbial communities",
       "ts": "2026-12-24T12:45:40.812707+00:00",
+      "status": "skipped"
+    },
+    "https://www.science.org/doi/abs/10.1126/science.aep2560?af=R": {
+      "title": "U.S. firm aims to fix sickle cell gene inside patients",
+      "ts": "2026-12-24T20:10:21.649608+00:00",
+      "status": "sent"
+    },
+    "https://www.science.org/doi/abs/10.1126/science.ael6556?af=R": {
+      "title": "Abandonment of safe medical advice by large language models under patient resistance",
+      "ts": "2026-12-24T20:10:21.649608+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN2lsV1VMcHdFa1pwcS03OHVNbnNBQzBMN2RHZUpILVhtd1hTRWhGZ0FHVHYyNkVpWmxvanhfcTRtMlJXNWp5eUJZcW5meEdibkhzNXV2aTNjSGRHUEs0Y3hpeEo1V0lMbWs0TWItVEhSQ0dWWTVFVXh6UkZLYjM5Xy1ldE1FdkZERWNac0szakV2aVo1bXcyZWpranM4M3FjamRSLUIzTDlrZkcxRDgtY3RNTHFqRUgySjVYVnl5RDNUMHIya1J0V1NfNTNWam43cW81Z2NPRWJpZlhQ0gHiAUFVX3lxTE1oazlCSGZPMFZ1N05aMnQxcFlES0pEZ1VVNjB3dm1IZVpCVlNHWVVNQUlTemhOZW5zb3hEcEVDMEh5aFhiS0YtOHZwT21Ub2liNWNQam9NZHd1ZU05UWJKLWpxamg1a1VpanhLcXlWREdpQ3RzcFhxVVZPMjRQemhHYldYRUFwYWY4YTZKWnZFRW50RnY3Tks2SXN0MVVZNHNhYWlwRGVuMG9HN2o2M0lvME5uRWNoWEVjUUlHRjhFdlczeGJfVEpjNUFiYi0tYU42bkhUeWJ2em50NThjZlJzNmc?oc=5": {
+      "title": "AI can discover miracle drugs, but it needs monkeys: Why prices have hit $27,000",
+      "ts": "2026-12-24T20:10:21.649608+00:00",
+      "status": "sent"
+    },
+    "https://www.science.org/doi/abs/10.1126/science.aej3009?af=R": {
+      "title": "Zero-shot de novo design of a metalloenzyme",
+      "ts": "2026-12-24T20:10:21.649608+00:00",
+      "status": "sent"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015032": {
+      "title": "Dynamic routing on a static structure: Neuromodulatory gating of cortical wave propagation",
+      "ts": "2026-12-24T20:10:21.649608+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.39413v1": {
+      "title": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
+      "ts": "2026-12-24T20:10:21.649608+00:00",
+      "status": "skipped"
+    },
+    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock": {
+      "title": "AI is giving people an extreme case of future shock",
+      "ts": "2026-12-24T20:10:21.649608+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.39699v1": {
+      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+      "ts": "2026-12-24T20:10:21.649608+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release": {
+      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+      "ts": "2026-12-24T20:10:21.649608+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness": {
+      "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+      "ts": "2026-12-24T20:10:21.649608+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.39731v1": {
+      "title": "Physics-based Simulation and Patient-specific Modeling for Assessment of Candidacy and Device Selection in Transcatheter Closure of Sinus Venosus Defects",
+      "ts": "2026-12-24T20:10:21.649608+00:00",
+      "status": "skipped"
+    },
+    "https://www.science.org/doi/abs/10.1126/science.aef2946?af=R": {
+      "title": "Templating and confining calcium phosphate mineralization within designed protein assemblies",
+      "ts": "2026-12-24T20:10:21.649608+00:00",
+      "status": "skipped"
+    },
+    "https://www.science.org/doi/abs/10.1126/science.aef4193?af=R": {
+      "title": "Programmed mineralization of metal oxides by de novo–designed protein templates",
+      "ts": "2026-12-24T20:10:21.649608+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "ts": "2026-12-24T20:10:21.649608+00:00",
+      "status": "skipped"
+    },
+    "https://www.science.org/doi/abs/10.1126/science.aen8485?af=R": {
+      "title": "Engineered proteins grow minerals",
+      "ts": "2026-12-24T20:10:21.649608+00:00",
       "status": "skipped"
     }
   }
