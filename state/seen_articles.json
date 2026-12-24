@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-23",
-  "daily_post_count": 12,
+  "daily_date": "2026-12-24",
+  "daily_post_count": 5,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3325,6 +3325,81 @@
     "https://openai.com/index/animating-worlds": {
       "title": "Animating worlds",
       "ts": "2026-12-23T20:06:23.990466+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-03946-8": {
+      "title": "Robotic telesurgery brings surgical expertise across continents",
+      "ts": "2026-12-24T00:40:45.663708+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/d41586-026-03871-w": {
+      "title": "AI can use smartwatch signals to detect high blood pressure",
+      "ts": "2026-12-24T00:40:45.663708+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-viruses-crispr-trigger-hidden-defense.html": {
+      "title": "Viruses that switch off CRISPR trigger a hidden defense in bacteria",
+      "ts": "2026-12-24T00:40:45.663708+00:00",
+      "status": "sent"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015034": {
+      "title": "Integrated network pharmacology and transcriptomic meta-analysis identifies Alternaria alternata metabolites and host targets relevant to HIV latency",
+      "ts": "2026-12-24T00:40:45.663708+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.22.776192v1": {
+      "title": "Recurrence as a signal axis enables variant detection from low-pass single-cell genome sequencing",
+      "ts": "2026-12-24T00:40:45.663708+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.21.775730v1": {
+      "title": "Transcriptomic signatures of multiple insecticide resistance genes in a population of Aedes aegypti, arbovirus vector in Douala, Cameroon.",
+      "ts": "2026-12-24T00:40:45.663708+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.21.775791v1": {
+      "title": "The essential detail: complete haplotype sequences of five human immune regions resolve structure, phase and allelic variation",
+      "ts": "2026-12-24T00:40:45.663708+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.21.775390v1": {
+      "title": "An interactive browser for pangenome reference graphs",
+      "ts": "2026-12-24T00:40:45.663708+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43231592/": {
+      "title": "OptimJV3: genetic optimization of JARVIS3 parameters for lossless genomic sequence compression.",
+      "ts": "2026-12-24T00:40:45.663708+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014545": {
+      "title": "Learning complex temporal dependencies via local synaptic plasticity",
+      "ts": "2026-12-24T00:40:45.663708+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80804-1": {
+      "title": "Mcm10 and RecQL4 activate the eukaryotic replicative helicase CMG in metazoa",
+      "ts": "2026-12-24T00:40:45.663708+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/s41467-026-80076-9": {
+      "title": "Structural insights into molecular mechanisms underlying the functional activity of protease-activated receptor 4",
+      "ts": "2026-12-24T00:40:45.663708+00:00",
+      "status": "skipped"
+    },
+    "https://ncbiinsights.ncbi.nlm.nih.gov/2026/12/22/update-clinvar-submission-portal-wizard": {
+      "title": "Update to ClinVar’s Submission Portal Wizard",
+      "ts": "2026-12-24T00:40:45.663708+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-zebra-finches-brain-clock-songs.html": {
+      "title": "Zebra finches use the same brain clock to remember songs and sing them",
+      "ts": "2026-12-24T00:40:45.663708+00:00",
+      "status": "skipped"
+    },
+    "https://www.nature.com/articles/d41586-026-03609-8": {
+      "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
+      "ts": "2026-12-24T00:40:45.663708+00:00",
       "status": "skipped"
     }
   }
