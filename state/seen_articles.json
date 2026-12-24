@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-24",
-  "daily_post_count": 5,
+  "daily_post_count": 10,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3400,6 +3400,81 @@
     "https://www.nature.com/articles/d41586-026-03609-8": {
       "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
       "ts": "2026-12-24T00:40:45.663708+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.38435v1": {
+      "title": "Post-hoc detection of AI-generated proteins from sequence alone",
+      "ts": "2026-12-24T12:45:40.812707+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.38216v1": {
+      "title": "REEF: Self-Configuring Laboratories for Autonomous Scientific Discovery",
+      "ts": "2026-12-24T12:45:40.812707+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.39118v1": {
+      "title": "Bridging-Induced Phase Separation Creates a Physical Memory of Transcriptional States",
+      "ts": "2026-12-24T12:45:40.812707+00:00",
+      "status": "sent"
+    },
+    "https://www.nature.com/articles/s41467-026-80922-w": {
+      "title": "Prioritizing healthcare workers for Lassa fever vaccination in Nigeria",
+      "ts": "2026-12-24T12:45:40.812707+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.38943v1": {
+      "title": "Assessing consciousness during text processing: Neural correlates of the J-space in large language models",
+      "ts": "2026-12-24T12:45:40.812707+00:00",
+      "status": "sent"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.1998776": {
+      "title": "Molecular mechanisms of rheumatoid arthritis using single-cell sequencing combined with scPagwas and transcriptomic sequencing analysis",
+      "ts": "2026-12-24T12:45:40.812707+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.38557v1": {
+      "title": "An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center",
+      "ts": "2026-12-24T12:45:40.812707+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.38860v1": {
+      "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+      "ts": "2026-12-24T12:45:40.812707+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.1903772": {
+      "title": "Advancing FAIR genomic research through NIH-supported cloud platforms",
+      "ts": "2026-12-24T12:45:40.812707+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.39698v1": {
+      "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+      "ts": "2026-12-24T12:45:40.812707+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.39329v1": {
+      "title": "Evaluating Antimicrobial Resistance Prediction Across Bacterial Pathogens and Unseen Lineages",
+      "ts": "2026-12-24T12:45:40.812707+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.39282v1": {
+      "title": "Curvature topological data analysis distinguishes morphological transitions in biology",
+      "ts": "2026-12-24T12:45:40.812707+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.38818v1": {
+      "title": "FlexIK: a fast, flexible, and differentiable solver for whole-body inverse kinematics",
+      "ts": "2026-12-24T12:45:40.812707+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.38794v1": {
+      "title": "Individual-based control of kinetic SIR-type epidemic models: containing infection heterogeneity",
+      "ts": "2026-12-24T12:45:40.812707+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.38584v1": {
+      "title": "Higher-order interactions enable emergent coexistence in microbial communities",
+      "ts": "2026-12-24T12:45:40.812707+00:00",
       "status": "skipped"
     }
   }
