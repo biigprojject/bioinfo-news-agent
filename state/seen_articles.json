@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-24",
-  "daily_post_count": 15,
+  "daily_date": "2026-12-25",
+  "daily_post_count": 4,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3550,6 +3550,81 @@
     "https://www.science.org/doi/abs/10.1126/science.aen8485?af=R": {
       "title": "Engineered proteins grow minerals",
       "ts": "2026-12-24T20:10:21.649608+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.22.776244v1": {
+      "title": "Pre-trained language models broaden Anti-CRISPR discovery and uncover two novel families",
+      "ts": "2026-12-25T00:34:18.615148+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WM29jWlVmSnFFaUVSN19WWEZlR2ZTdGdXeXNTVHM1a1REakpsakZISGpwdlM3bFlYcFVDTEl3c0JTOUZHRmFPWGFvRnF2aTVmUjducG9kWFlsb0F4MXBvODVMdzhGOWpqaTZETGlYbWxSSDZYOUE?oc=5": {
+      "title": "AI Drug Discovery Boom Creates \"Pick-and-Shovel\" Winners as Global Lab Equipment Makers Add Nearly $270 Billion in Market Value This Year",
+      "ts": "2026-12-25T00:34:18.615148+00:00",
+      "status": "sent"
+    },
+    "https://www.science.org/doi/abs/10.1126/science.aen8494?af=R": {
+      "title": "Implantable bioelectronic medicine for spinal cord injury",
+      "ts": "2026-12-25T00:34:18.615148+00:00",
+      "status": "sent"
+    },
+    "https://www.science.org/doi/abs/10.1126/science.aep2563?af=R": {
+      "title": "After AI backlash, U.K. funder returns to human reviewers",
+      "ts": "2026-12-25T00:34:18.615148+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43240068/": {
+      "title": "Deep-GLOC: a knowledge-guided graph framework for resolving cholesterol metabolic programs and quantifying free cholesterol loading.",
+      "ts": "2026-12-25T00:34:18.615148+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43240066/": {
+      "title": "CNNreg: a convolutional neural network-based regression framework for bulk RNA-seq deconvolution.",
+      "ts": "2026-12-25T00:34:18.615148+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZmU0YmpHTTdvclR3Mzk3U2FYOENnazc1aWNtUEZBWUtMdVZHeHM3dVgzN0hnbTdPeGxKY0w5ZndfbXVvaVhPMXhBSHBYWHFpWjBleXJVcnowSFZUMVoteWViNlFQMURiRDZleFBwcF81anJmcFZka3UwTVhObjdVZERaMm1zQXNoaGxpQVBqdzVzU3B1WEJqejBDVQ?oc=5": {
+      "title": "Protein scaffolds herald new era of materials engineering",
+      "ts": "2026-12-25T00:34:18.615148+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html": {
+      "title": "How a parasite rewrites the rules of protein production",
+      "ts": "2026-12-25T00:34:18.615148+00:00",
+      "status": "skipped"
+    },
+    "https://www.science.org/doi/abs/10.1126/science.aee0655?af=R": {
+      "title": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function",
+      "ts": "2026-12-25T00:34:18.615148+00:00",
+      "status": "skipped"
+    },
+    "https://www.science.org/doi/abs/10.1126/science.aeg3532?af=R": {
+      "title": "Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense",
+      "ts": "2026-12-25T00:34:18.615148+00:00",
+      "status": "skipped"
+    },
+    "https://www.science.org/doi/abs/10.1126/science.aej0882?af=R": {
+      "title": "The vigilant ribosome: A molecular rheostat for cell fate decisions",
+      "ts": "2026-12-25T00:34:18.615148+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOFhmNWc1SEZaV29VU0xibnNYdjNSdUkzZV8zTFdsUllNbzRTeVhPRGo2N2RGUXd5UjNLRGxuZnZKdkxrQkhrWXRTMnNqQnFyQUNiNENxQ05MTzZPdTZoT1lTWG0zWjV0bWFHRjZKT00wSUhIcngwVXB6enQ4VzdCa1ZWMUxYdFRtUTJwQU1faTUteGgtYWNjc0xVVTkta2N6?oc=5": {
+      "title": "Bayer, Vanderbilt Health ally to expand trial access",
+      "ts": "2026-12-25T00:34:18.615148+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release": {
+      "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+      "ts": "2026-12-25T00:34:18.615148+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "ts": "2026-12-25T00:34:18.615148+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html": {
+      "title": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
+      "ts": "2026-12-25T00:34:18.615148+00:00",
       "status": "skipped"
     }
   }
