@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-25",
-  "daily_post_count": 4,
+  "daily_post_count": 6,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3625,6 +3625,81 @@
     "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html": {
       "title": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
       "ts": "2026-12-25T00:34:18.615148+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.40309v1": {
+      "title": "Beezy: A Hybrid DNA Storage Architecture for Strand Order Recovery",
+      "ts": "2026-12-25T12:31:23.825247+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.41344v1": {
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "ts": "2026-12-25T12:31:23.825247+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.40173v1": {
+      "title": "Endogenous negative controls resolve missing-control bias in human atlases",
+      "ts": "2026-12-25T12:31:23.825247+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81NEk4cHRuMllMdUZfTC1rUG1FMXJILUtLQV9oLXlscEJ1N2pRbkRzTTZ2eVZ2T05meGwyWWdya0pOV2lNa25CZ1dFX0I0Q2hWdWtr?oc=5": {
+      "title": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold?",
+      "ts": "2026-12-25T12:31:23.825247+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.40632v1": {
+      "title": "Towards Image-Oriented Supervision via Gene Expression Deconvolution",
+      "ts": "2026-12-25T12:31:23.825247+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41316v1": {
+      "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+      "ts": "2026-12-25T12:31:23.825247+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41432v1": {
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "ts": "2026-12-25T12:31:23.825247+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.40120v1": {
+      "title": "Emergent oscillations as a phase code for sequential memory in recurrent networks",
+      "ts": "2026-12-25T12:31:23.825247+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41423v1": {
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "ts": "2026-12-25T12:31:23.825247+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41406v1": {
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "ts": "2026-12-25T12:31:23.825247+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41397v1": {
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "ts": "2026-12-25T12:31:23.825247+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41392v1": {
+      "title": "Waterproof River: An AI Tutor for Waterproof",
+      "ts": "2026-12-25T12:31:23.825247+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "ts": "2026-12-25T12:31:23.825247+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41455v1": {
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "ts": "2026-12-25T12:31:23.825247+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41454v1": {
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "ts": "2026-12-25T12:31:23.825247+00:00",
       "status": "skipped"
     }
   }
