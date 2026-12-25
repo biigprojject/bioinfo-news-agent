@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-25",
-  "daily_post_count": 6,
+  "daily_post_count": 8,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3700,6 +3700,81 @@
     "https://arxiv.org/abs/2612.41454v1": {
       "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
       "ts": "2026-12-25T12:31:23.825247+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html": {
+      "title": "X-rays capture first atomic snapshot of key methane-making enzyme in its active state",
+      "ts": "2026-12-25T20:00:55.848073+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html": {
+      "title": "Bacteria can share defenses against viruses, a potential hurdle for phage therapy",
+      "ts": "2026-12-25T20:00:55.848073+00:00",
+      "status": "sent"
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlaHdRZVFoUnAwUWtjX1VsNThSRl9odkQwMC1sbmhWZVhvRGcwWEZRZ1hhbkdjSkYzWkxjSmpDNXNjQTdMcG5BclhQWXpXY2t2Zkl6TUE5eWk2YW5UNDFsSTZEck9ET0FlMlhGTzVhWFluVmZTZlE?oc=5": {
+      "title": "Behind the Claude Shutdown: Insilico Medicine Hits Record Low, AI Drug Discovery Valuation Logic Shifts",
+      "ts": "2026-12-25T20:00:55.848073+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact": {
+      "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
+      "ts": "2026-12-25T20:00:55.848073+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41242v1": {
+      "title": "Metalign-on-Steroids: Scalable Database Construction and High-Throughput Taxonomic Profiling",
+      "ts": "2026-12-25T20:00:55.848073+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41368v1": {
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "ts": "2026-12-25T20:00:55.848073+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html": {
+      "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
+      "ts": "2026-12-25T20:00:55.848073+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41437v1": {
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "ts": "2026-12-25T20:00:55.848073+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41435v1": {
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "ts": "2026-12-25T20:00:55.848073+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-human-brain-plasticity-maturation-unique.html": {
+      "title": "What makes human brain plasticity and maturation unique?",
+      "ts": "2026-12-25T20:00:55.848073+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-age-predictor-success-guinea-baboons.html": {
+      "title": "Age beats rank as a predictor of mating success in Guinea baboons",
+      "ts": "2026-12-25T20:00:55.848073+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "ts": "2026-12-25T20:00:55.848073+00:00",
+      "status": "skipped"
+    },
+    "https://www.labiotech.eu/podcast/the-best-biotech-conversations-of-2026-highlights-from-a-year-of-beyond-biotech": {
+      "title": "The best biotech conversations of 2026: highlights from a year of Beyond Biotech",
+      "ts": "2026-12-25T20:00:55.848073+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41333v1": {
+      "title": "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music",
+      "ts": "2026-12-25T20:00:55.848073+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41447v1": {
+      "title": "Strongly Language-Centric Causal World Models",
+      "ts": "2026-12-25T20:00:55.848073+00:00",
       "status": "skipped"
     }
   }
