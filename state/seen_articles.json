@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-26",
-  "daily_post_count": 6,
+  "daily_post_count": 7,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3861,6 +3861,11 @@
       "title": "Latest Bio-IT News",
       "ts": "2026-12-26T11:54:30.084930+00:00",
       "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html": {
+      "title": "Honeybees maintain cooling behavior even when some workers are impaired",
+      "ts": "2026-12-26T19:02:53.874829+00:00",
+      "status": "sent"
     }
   }
 }
