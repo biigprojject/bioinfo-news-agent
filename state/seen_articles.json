@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-26",
-  "daily_post_count": 2,
+  "daily_post_count": 6,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3815,6 +3815,51 @@
     "https://arxiv.org/abs/2612.41428v1": {
       "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
       "ts": "2026-12-26T00:27:19.247851+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.774799v1": {
+      "title": "CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance",
+      "ts": "2026-12-26T11:54:30.084930+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.776442v1": {
+      "title": "Sex chromosome variation across 500 million years of vertebrate evolution",
+      "ts": "2026-12-26T11:54:30.084930+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.20.775544v1": {
+      "title": "US-Flexalign: a unified platform for flexible structure alignment of proteins and RNAs",
+      "ts": "2026-12-26T11:54:30.084930+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.776223v1": {
+      "title": "Australia's endangered giant kelp forests face genetic erosion and rising climate exposure",
+      "ts": "2026-12-26T11:54:30.084930+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.18.775061v1": {
+      "title": "PLM-EditBench: Disentangling Where to Edit and How to Updatein LLM-Guided Parameter Modification of Protein Language Models",
+      "ts": "2026-12-26T11:54:30.084930+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SejhoM2g1TUxhZ1I1Y0x5N2YyekRqMGk1M0stWHNGam9zQjNzZVVENWhkNVpvc1MtQzNqaVdzUWhLSnVRMEpoTDcybHdqVEZ5QUNqRUJwWlltYzA?oc=5": {
+      "title": "AI drug discovery market seen reaching $6.9 billion by 2029",
+      "ts": "2026-12-26T11:54:30.084930+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.775040v1": {
+      "title": "Associations between predicted metabolic pathways of gut microbiota and stunting in rural Malawian young children",
+      "ts": "2026-12-26T11:54:30.084930+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026": {
+      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+      "ts": "2026-12-26T11:54:30.084930+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IOF9xY0E3dHpqaHlzdDMyekNZTTBSbWI5dFhPVlJKdlFqVEZGay11aG14SmlaTW1OTzlrX3NZTlFtdllubk9MTVJQQVc?oc=5": {
+      "title": "Latest Bio-IT News",
+      "ts": "2026-12-26T11:54:30.084930+00:00",
       "status": "skipped"
     }
   }
