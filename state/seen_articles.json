@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-26",
-  "daily_post_count": 7,
+  "daily_date": "2026-12-27",
+  "daily_post_count": 3,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3866,6 +3866,26 @@
       "title": "Honeybees maintain cooling behavior even when some workers are impaired",
       "ts": "2026-12-26T19:02:53.874829+00:00",
       "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43242749/": {
+      "title": "DeCoBase: Real-Time Data Readout in DNA Storage System via Decoding-Coupled Basecalling.",
+      "ts": "2026-12-26T23:54:28.278226+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43242729/": {
+      "title": "Matcha: Multi-Stage Riemannian Flow Matching for Accurate and Physically Valid Molecular Docking.",
+      "ts": "2026-12-26T23:54:28.278226+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43242730/": {
+      "title": "Relation-Aware Graph-Hypergraph Networks for Antibody Sequence-Structure Co-Design.",
+      "ts": "2026-12-26T23:54:28.278226+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43242748/": {
+      "title": "The Portable Microhaplotype Object and Tools.",
+      "ts": "2026-12-26T23:54:28.278226+00:00",
+      "status": "skipped"
     }
   }
 }
