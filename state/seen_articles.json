@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-25",
-  "daily_post_count": 8,
+  "daily_date": "2026-12-26",
+  "daily_post_count": 2,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3775,6 +3775,46 @@
     "https://arxiv.org/abs/2612.41447v1": {
       "title": "Strongly Language-Centric Causal World Models",
       "ts": "2026-12-25T20:00:55.848073+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41408v1": {
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "ts": "2026-12-26T00:27:19.247851+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-mosquitoes-dont-humans-reveal-smaller.html": {
+      "title": "Mosquitoes that don't bite humans reveal a smaller hearing gap between males and females",
+      "ts": "2026-12-26T00:27:19.247851+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.41031v1": {
+      "title": "Bringing Back State to State-Space Models",
+      "ts": "2026-12-26T00:27:19.247851+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.40896v1": {
+      "title": "The geometry of behavioural invariance in representational alignment and drift",
+      "ts": "2026-12-26T00:27:19.247851+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41023v1": {
+      "title": "Autocatalytic persistent subspaces as drivers of complexity in chemical flow networks",
+      "ts": "2026-12-26T00:27:19.247851+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.40985v1": {
+      "title": "What Single-Deletion Metabolomics Can and Cannot Validate in a Growth-Coupling Gene-Deletion Database",
+      "ts": "2026-12-26T00:27:19.247851+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41391v1": {
+      "title": "CoreCalc: A Core Sequent Calculus Tool",
+      "ts": "2026-12-26T00:27:19.247851+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.41428v1": {
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "ts": "2026-12-26T00:27:19.247851+00:00",
       "status": "skipped"
     }
   }
