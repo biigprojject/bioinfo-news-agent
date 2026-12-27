@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-27",
-  "daily_post_count": 3,
+  "daily_post_count": 7,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3885,6 +3885,46 @@
     "https://pubmed.ncbi.nlm.nih.gov/43242748/": {
       "title": "The Portable Microhaplotype Object and Tools.",
       "ts": "2026-12-26T23:54:28.278226+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.774302v1": {
+      "title": "Accelerating Enzyme Engineering with EnzymeOS: A Unified AI-Native Platform",
+      "ts": "2026-12-27T12:00:12.835897+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.774723v1": {
+      "title": "DART Reveals Reproducible Associations Across Discordant Parkinson's Disease Proteomics Studies",
+      "ts": "2026-12-27T12:00:12.835897+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.22.775853v1": {
+      "title": "BRPF1 haploinsufficiency disrupts Wnt signaling during human neurodevelopment",
+      "ts": "2026-12-27T12:00:12.835897+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.774895v1": {
+      "title": "MOCKDOCK: A Practical Evaluation of Chemical Language Models in Structure-Based Drug Discovery",
+      "ts": "2026-12-27T12:00:12.835897+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.774932v1": {
+      "title": "Population-level analyses of clinical Coccidioides species from New Mexico causing coccidioidomycosis",
+      "ts": "2026-12-27T12:00:12.835897+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel": {
+      "title": "Meet Orion: A New Superhuman Optimization Software",
+      "ts": "2026-12-27T12:00:12.835897+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release": {
+      "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+      "ts": "2026-12-27T12:00:12.835897+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools": {
+      "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+      "ts": "2026-12-27T12:00:12.835897+00:00",
       "status": "skipped"
     }
   }
