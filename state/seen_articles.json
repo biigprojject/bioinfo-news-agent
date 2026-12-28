@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-28",
-  "daily_post_count": 3,
+  "daily_post_count": 8,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3946,6 +3946,81 @@
       "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
       "ts": "2026-12-28T00:08:53.153398+00:00",
       "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.771069v1": {
+      "title": "ProteomeFlow: Interactive Visual Analysis of Multi-factor Proteomics Data",
+      "ts": "2026-12-28T13:30:07.153298+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.22.776184v1": {
+      "title": "Annotrieve: unified access to eukaryotic genome annotations facilitates biodiversity genomics",
+      "ts": "2026-12-28T13:30:07.153298+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43242742/": {
+      "title": "STIMA: An R Package for Image-based Spatial Transcriptomics Alignment.",
+      "ts": "2026-12-28T13:30:07.153298+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.776306v1": {
+      "title": "Prior-informed molecular representation learning (PRIMOL) for generalizable drug discovery",
+      "ts": "2026-12-28T13:30:07.153298+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.776300v1": {
+      "title": "A standardized multi-species lysine lactylome for leakage-aware benchmarking of lactylation site predictors",
+      "ts": "2026-12-28T13:30:07.153298+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.22.776148v1": {
+      "title": "Calibrated Shrinkage Pooling and Transfer Boundaries for Zero-Shot CRISPRi Perturbation Prediction",
+      "ts": "2026-12-28T13:30:07.153298+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.27.777037v1": {
+      "title": "Development and Evaluation of a Convolutional Neural Network for Binary Classification of Colorectal Cancer Histopathological Images",
+      "ts": "2026-12-28T13:30:07.153298+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43244483/": {
+      "title": "Benchmarking Nanopore Direct RNA Sequencing Tools for RNA Modification Detection Across Species and Chemistries.",
+      "ts": "2026-12-28T13:30:07.153298+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.22.776290v1": {
+      "title": "Non-invasive classification of honey bee crop fullness and nectar concentration using low-cost multispectral sensors",
+      "ts": "2026-12-28T13:30:07.153298+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.776331v1": {
+      "title": "Uncertainty-Aware Discovery of Significant Evolutionary Trajectories in Tumor Multi-Phylogenies",
+      "ts": "2026-12-28T13:30:07.153298+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.22.776253v1": {
+      "title": "Spatial uncertainty in tumor architecture shapes agent-based model predictions",
+      "ts": "2026-12-28T13:30:07.153298+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.774947v1": {
+      "title": "Enhancing High-Dimensional Medical Image Classification via Hybrid Neural Quantum Embedding and Tensor Network Acceleration",
+      "ts": "2026-12-28T13:30:07.153298+00:00",
+      "status": "skipped"
+    },
+    "https://www.frontiersin.org/articles/10.3389/fbinf.2026.2046087": {
+      "title": "Whole-genome sequencing and comparative genomic analysis of Bacillus paralicheniformis S5 isolated from the Five Sisters hot spring in Yellowstone National Park",
+      "ts": "2026-12-28T13:30:07.153298+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.22034/jmpb.2027.372251.2148": {
+      "title": "Bioinformatic Characterization and Molecular Dynamics Simulations of Cliotide U1 Interactions with Model Bacterial Phospholipid Bilayers",
+      "ts": "2026-12-28T13:30:07.153298+00:00",
+      "status": "skipped"
+    },
+    "https://doi.org/10.48309/ajca.2027.585840.2170": {
+      "title": "Network-Based Systems Biology Analysis of Cartilage Oligometric Matrix Protein Interaction with Exercise-Related Molecular Pathways in Osteoarthritis",
+      "ts": "2026-12-28T13:30:07.153298+00:00",
+      "status": "skipped"
     }
   }
 }
