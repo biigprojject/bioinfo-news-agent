@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-27",
-  "daily_post_count": 8,
+  "daily_date": "2026-12-28",
+  "daily_post_count": 3,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -3930,6 +3930,21 @@
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNHg2cFRxVm10Ulh2bG5HQnp1UXZnaXRJUEZmQVBzRVZRb3l4OHFwQ2JWRlFhSncyRjkyNzBhRVNQYjFyZ2xscFA3MlMxaklja3AyUlZYT01wYjZzVGdYZk1zY1lyeTNWLXl4MUZQSno1WjBQYlhLSThWZDVRQUoxbHUyTGtORUV5SUNhdS0wN2JaXzl2Z2tUOU5zcDR0cTV5a3pfMUtUUk0tNHVGM3FpY2Q5UkZ2Mjd0SFljQ1RiaUY?oc=5": {
       "title": "Insilico Medicine Leverages China Clinical Trial Infrastructure to Accelerate AI Drug Discovery",
       "ts": "2026-12-27T19:02:35.054365+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html": {
+      "title": "Kea parrots and dolphins may use play calls to express joy beyond play",
+      "ts": "2026-12-28T00:08:53.153398+00:00",
+      "status": "sent"
+    },
+    "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026": {
+      "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+      "ts": "2026-12-28T00:08:53.153398+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html": {
+      "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
+      "ts": "2026-12-28T00:08:53.153398+00:00",
       "status": "sent"
     }
   }
