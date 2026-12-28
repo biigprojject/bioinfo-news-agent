@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-28",
-  "daily_post_count": 8,
+  "daily_post_count": 10,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -4020,6 +4020,31 @@
     "https://doi.org/10.48309/ajca.2027.585840.2170": {
       "title": "Network-Based Systems Biology Analysis of Cartilage Oligometric Matrix Protein Interaction with Exercise-Related Molecular Pathways in Osteoarthritis",
       "ts": "2026-12-28T13:30:07.153298+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-fungus-zombie-ant-corpses.html": {
+      "title": "'The Last of Us' fungus: Zombie-ant corpses really do last",
+      "ts": "2026-12-28T14:44:34.349142+00:00",
+      "status": "sent"
+    },
+    "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026": {
+      "title": "The year AI broke our faith in the written world",
+      "ts": "2026-12-28T14:44:34.349142+00:00",
+      "status": "sent"
+    },
+    "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model": {
+      "title": "What Is a Decision Model? How It Works, Best Models and Limits",
+      "ts": "2026-12-28T14:44:34.349142+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents": {
+      "title": "I’m ready to hand my inbox over to AI",
+      "ts": "2026-12-28T14:44:34.349142+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win": {
+      "title": "The AI race to where?",
+      "ts": "2026-12-28T14:44:34.349142+00:00",
       "status": "skipped"
     }
   }
