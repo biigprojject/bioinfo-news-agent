@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-29",
-  "daily_post_count": 10,
+  "daily_date": "2026-12-30",
+  "daily_post_count": 5,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -4195,6 +4195,81 @@
     "https://arxiv.org/abs/2612.45373v1": {
       "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
       "ts": "2026-12-29T13:51:48.664345+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.45065v1": {
+      "title": "Platonic Retrieval: Decoding Speech and Video From fMRI Through the Shared Similarity Structure of Pretrained Encoders",
+      "ts": "2026-12-29T21:27:28.934302+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.24.776540v1": {
+      "title": "UTR-CoMap: context-aware joint modeling of translation and stability for rational mRNA design",
+      "ts": "2026-12-29T21:27:28.934302+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.28.777204v1": {
+      "title": "A Structured Agentic AI Workflow for Mechanistic Model Discovery",
+      "ts": "2026-12-29T21:27:28.934302+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.773984v1": {
+      "title": "Treeline: losslessly compressing genetic variation datasets with minimal memory overhead",
+      "ts": "2026-12-29T21:27:28.934302+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.28.777212v1": {
+      "title": "EagleC2 enables genome-wide detection of subkilobase structural variations from chromatin interaction data",
+      "ts": "2026-12-29T21:27:28.934302+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.21.775762v1": {
+      "title": "Detecting local correlation patterns in single-cell data with LoCo",
+      "ts": "2026-12-29T21:27:28.934302+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43252589/": {
+      "title": "scUSALT: A Unified Structure- and Alignment-Aware Framework for scRNA-seq to scATAC-seq Label Transfer.",
+      "ts": "2026-12-29T21:27:28.934302+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774295v1": {
+      "title": "Correctness signals enable scalable human verification for AI-driven science",
+      "ts": "2026-12-29T21:27:28.934302+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43252562/": {
+      "title": "SSRA-MDA: A Multi-View Deep Learning Framework for Microbe-Disease Association Prediction via Structural-Semantic Representation Alignment.",
+      "ts": "2026-12-29T21:27:28.934302+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.25.776583v1": {
+      "title": "Protein function prediction across T2T genomes via self improving multimodal reasoning",
+      "ts": "2026-12-29T21:27:28.934302+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.20.775502v1": {
+      "title": "Peptide sharing limits protein attribution across human proteomics",
+      "ts": "2026-12-29T21:27:28.934302+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.776575v1": {
+      "title": "A congruence transformation enables scalable animal-space genomic evaluation",
+      "ts": "2026-12-29T21:27:28.934302+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.18.775194v1": {
+      "title": "Topology-guided 3D structure modeling of canonical and non-canonical G-quadruplexes",
+      "ts": "2026-12-29T21:27:28.934302+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.776515v1": {
+      "title": "Complete Long Fragment Read (cLFR): A method for analyzing millions of single molecule full-length mRNA transcripts",
+      "ts": "2026-12-29T21:27:28.934302+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43252561/": {
+      "title": "Improving Protein Remote Homology Alignment via Data Smoothing of Embedding Similarity Matrices.",
+      "ts": "2026-12-29T21:27:28.934302+00:00",
       "status": "skipped"
     }
   }
