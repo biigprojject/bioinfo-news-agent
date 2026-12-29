@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-28",
-  "daily_post_count": 10,
+  "daily_date": "2026-12-29",
+  "daily_post_count": 5,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -4045,6 +4045,81 @@
     "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win": {
       "title": "The AI race to where?",
       "ts": "2026-12-28T14:44:34.349142+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html": {
+      "title": "New technology enables gut bacteria to record environmental changes in their DNA",
+      "ts": "2026-12-29T01:14:09.697173+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-protein-early-human-embryonic.html": {
+      "title": "Researchers identify protein switch in early human embryonic development",
+      "ts": "2026-12-29T01:14:09.697173+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-visualize-essential-cellular-machinery-recovers.html": {
+      "title": "Researchers visualize for the first time how essential cellular machinery recovers after stalling",
+      "ts": "2026-12-29T01:14:09.697173+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43245065/": {
+      "title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics.",
+      "ts": "2026-12-29T01:14:09.697173+00:00",
+      "status": "sent"
+    },
+    "https://phys.org/news/2026-12-global-library-captures-mosquito-species.html": {
+      "title": "Open global sound library captures the buzz of 53 mosquito species",
+      "ts": "2026-12-29T01:14:09.697173+00:00",
+      "status": "sent"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43245082/": {
+      "title": "SEMGC: Structural enhancement with multi-group consistency for spatial transcriptomics.",
+      "ts": "2026-12-29T01:14:09.697173+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43245083/": {
+      "title": "PlasChain: an algorithm for improving long plasmid reconstruction from metagenome assemblies.",
+      "ts": "2026-12-29T01:14:09.697173+00:00",
+      "status": "skipped"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43245074/": {
+      "title": "bedder: flexible genome interval intersection with user-defined scripting and index-aware streaming.",
+      "ts": "2026-12-29T01:14:09.697173+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XUHZkVG1FWXN0VUxLb0pOaURvRkwybnl0MFdYOVY0VHRrYXhEb3FvamRhalRDX3JKbmRQRlNWOWMzSzdqUFl5azZWUjZfSlVDd2pWLWJwRURUWFhaRnZBS1VVRW5Sak5TZDBnaU5mNmZMNTN6Ti1TMQ?oc=5": {
+      "title": "Oak Hill Bio Goes Public to Advance ASO Therapy for Angelman Syndrome",
+      "ts": "2026-12-29T01:14:09.697173+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-trna-modification-atlas-reveals-stress.html": {
+      "title": "A complete tRNA modification atlas reveals stress responses in yeast mitochondria",
+      "ts": "2026-12-29T01:14:09.697173+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-lipid-cell-membrane-receptor-quiet.html": {
+      "title": "A lipid in the cell membrane speeds up a receptor that helps quiet nerve cells",
+      "ts": "2026-12-29T01:14:09.697173+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html": {
+      "title": "New bioink balances printing stability and cellular dynamics",
+      "ts": "2026-12-29T01:14:09.697173+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-membrane-insertable-peptide-tool-plasma.html": {
+      "title": "Membrane-insertable peptide: A tool for manipulating plasma membrane lipid asymmetry",
+      "ts": "2026-12-29T01:14:09.697173+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-reveals-reoviruses-hijack-host-autophagy.html": {
+      "title": "New study reveals how reoviruses hijack host autophagy to dismantle antiviral stress granules",
+      "ts": "2026-12-29T01:14:09.697173+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-game-hints-children-pattern-adultlike.html": {
+      "title": "A guessing game hints at when children's pattern predictions become more adultlike",
+      "ts": "2026-12-29T01:14:09.697173+00:00",
       "status": "skipped"
     }
   }
