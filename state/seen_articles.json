@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-29",
-  "daily_post_count": 5,
+  "daily_post_count": 10,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -4120,6 +4120,81 @@
     "https://phys.org/news/2026-12-game-hints-children-pattern-adultlike.html": {
       "title": "A guessing game hints at when children's pattern predictions become more adultlike",
       "ts": "2026-12-29T01:14:09.697173+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.776570v1": {
+      "title": "NetImmuno enables residue-resolved prediction of T-cell recognition",
+      "ts": "2026-12-29T13:51:48.664345+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.776356v1": {
+      "title": "160 million years of Y chromosome evolution in lizards",
+      "ts": "2026-12-29T13:51:48.664345+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.44996v1": {
+      "title": "CryoEmu: From Raw Cryo-EM Particles to All-Atom Biomolecular Ensembles via Pair-Representation Mixtures",
+      "ts": "2026-12-29T13:51:48.664345+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.776256v1": {
+      "title": "Functional Characterization of the Human and Mouse Genome",
+      "ts": "2026-12-29T13:51:48.664345+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.45361v1": {
+      "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
+      "ts": "2026-12-29T13:51:48.664345+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.776539v1": {
+      "title": "How should sub-cellular spatial transcriptomics be quality controlled? A guideline from a benchmark with injected damage",
+      "ts": "2026-12-29T13:51:48.664345+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.776405v1": {
+      "title": "A curated atlas of protein binder candidates, assay labels and predicted interfaces",
+      "ts": "2026-12-29T13:51:48.664345+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.776488v1": {
+      "title": "Unbiased simulations capture low-pH opening and sodium permeation in human ASIC1a",
+      "ts": "2026-12-29T13:51:48.664345+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.23.776396v1": {
+      "title": "Towards a map of the universe of zinc-proteins: a structural classification of the zinc-binding sites of 1.3 million proteins",
+      "ts": "2026-12-29T13:51:48.664345+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.44950v1": {
+      "title": "Sequence-Native Foundation Models for Single-Domain Antibody Representation and Design",
+      "ts": "2026-12-29T13:51:48.664345+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbXF5NVl1UFJyekFGQjJPb3k2WDF4cndBVXVIb0ZwUkpnZERnY1drM1ZTejNmYnNxakdmVk5ZNnhuOHZLSjAxbzZHRXY2Y2pHOFVNY3pTd25oVk81Ym5HNVNqV1IyZkdQM1dOZV9leW12cy1yeFM0cC1CQ0Z0VllhUFg5dV9rLXc0M3pjY25KYmU4QTZl?oc=5": {
+      "title": "Carbix.Bio Raises $500K To Scale AI Protein-Design Carbon Storage",
+      "ts": "2026-12-29T13:51:48.664345+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.45202v1": {
+      "title": "Optimal excitatory fractions in bio-inspired neural network models respecting Dale's principle",
+      "ts": "2026-12-29T13:51:48.664345+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.45134v1": {
+      "title": "Consciousness in the Light of a Theory of Brain Function",
+      "ts": "2026-12-29T13:51:48.664345+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.44391v1": {
+      "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+      "ts": "2026-12-29T13:51:48.664345+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.45373v1": {
+      "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+      "ts": "2026-12-29T13:51:48.664345+00:00",
       "status": "skipped"
     }
   }
