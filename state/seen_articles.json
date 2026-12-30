@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-30",
-  "daily_post_count": 5,
+  "daily_post_count": 8,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -4270,6 +4270,81 @@
     "https://pubmed.ncbi.nlm.nih.gov/43252561/": {
       "title": "Improving Protein Remote Homology Alignment via Data Smoothing of Embedding Similarity Matrices.",
       "ts": "2026-12-29T21:27:28.934302+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.46087v1": {
+      "title": "A high-performance language neuroprosthesis using precentral gyrus activity",
+      "ts": "2026-12-30T13:02:54.552746+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.20.775403v1": {
+      "title": "CycloLM: A Cyclic Peptide Language Model for Sequence Generation and Optimization",
+      "ts": "2026-12-30T13:02:54.552746+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.46350v1": {
+      "title": "EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design",
+      "ts": "2026-12-30T13:02:54.552746+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.20.775671v1": {
+      "title": "Inferring multi-target neuronal projection patterns from spatial transcriptomics with CoProjNet",
+      "ts": "2026-12-30T13:02:54.552746+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.45901v1": {
+      "title": "Fast Algebraic Uniform Design and Data-Driven Inverse-Response Double Sampling for Tetrapeptide and Pentapeptide Property Prediction",
+      "ts": "2026-12-30T13:02:54.552746+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.24.776692v1": {
+      "title": "Antibody language models enable sequence-guided prioritization of antibody candidates from B-cell repertoires",
+      "ts": "2026-12-30T13:02:54.552746+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/moderna-wins-appeal-in-patent-case-against-roivant-arbutus": {
+      "title": "Moderna wins appeal in patent case against Roivant, Arbutus",
+      "ts": "2026-12-30T13:02:54.552746+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NazNPT3NhdFdHWDl0aEVnTFdCY05xbjhaSEM5YTJmYVlycUJrLVVvb0RDRFBUUG9YUXlWTVBKOHFKdEZNN2lkZDdwaGpVejF0NEVkNVVwcjFWaHZpWVBCT1oybk5fa1NCUUdtTkNCdw?oc=5": {
+      "title": "Yuhan targets 2027 for AI drug discovery tool — NBNTV Global",
+      "ts": "2026-12-30T13:02:54.552746+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2X0NSRGlkeUNfYmdFM3pqUkdSOFBwUkg5MjFzU2ZJcXFNUnlqNG9fZk4zV0JESFRqanZobDJIVWlHaHhlcUczYks2aE5WREw0cjZweHA0anNZb1Vmc2JKVWpZMnVmTmxYdVhNbURTbmswbnBLUUE?oc=5": {
+      "title": "South Korea's Yuhan Corporation to Complete AI Drug Discovery Platform Next Year That Evaluates Thousands of Candidate Compounds at Once",
+      "ts": "2026-12-30T13:02:54.552746+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.45825v1": {
+      "title": "TalkFold: Steering Pretrained Co-folding Models with Frontier Language Models",
+      "ts": "2026-12-30T13:02:54.552746+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.47046v1": {
+      "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
+      "ts": "2026-12-30T13:02:54.552746+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards": {
+      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+      "ts": "2026-12-30T13:02:54.552746+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.45780v1": {
+      "title": "SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction",
+      "ts": "2026-12-30T13:02:54.552746+00:00",
+      "status": "skipped"
+    },
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026": {
+      "title": "The latest AI news we announced in December 2026",
+      "ts": "2026-12-30T13:02:54.552746+00:00",
+      "status": "skipped"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "ts": "2026-12-30T13:02:54.552746+00:00",
       "status": "skipped"
     }
   }
