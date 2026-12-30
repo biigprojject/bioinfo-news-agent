@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-30",
-  "daily_post_count": 8,
+  "daily_date": "2026-12-31",
+  "daily_post_count": 5,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -4345,6 +4345,81 @@
     "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": {
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
       "ts": "2026-12-30T13:02:54.552746+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.27.776902v1": {
+      "title": "MicroWorld: a world model for live-cell microscopy dynamics",
+      "ts": "2026-12-30T20:54:51.562641+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.18.775168v1": {
+      "title": "Serum-Derived DNA Methylation-Based Liquid Biopsy Supports Classification Across Multiple Central Nervous System Tumor Types",
+      "ts": "2026-12-30T20:54:51.562641+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.20.775667v1": {
+      "title": "Learning each cells fate from unpaired single-cell snapshots with a self-coupled generative model",
+      "ts": "2026-12-30T20:54:51.562641+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.25.776715v1": {
+      "title": "Three-dimensional genome structure of human and monkey brains reveals dark genome topology",
+      "ts": "2026-12-30T20:54:51.562641+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.17.775026v1": {
+      "title": "A cell-type-resolved expression map of the plasma proteomic signature of frailty",
+      "ts": "2026-12-30T20:54:51.562641+00:00",
+      "status": "sent"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015026": {
+      "title": "SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment",
+      "ts": "2026-12-30T20:54:51.562641+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.29.777346v1": {
+      "title": "AnnoTuneAgent: reliable local-first cell-type annotation with selective cloud escalation",
+      "ts": "2026-12-30T20:54:51.562641+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.29.777335v1": {
+      "title": "How Cell-State Composition Reshapes Transcription Factor Rankings and Inferred Reachability in Kidney and Lung Epithelia",
+      "ts": "2026-12-30T20:54:51.562641+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.25.776781v1": {
+      "title": "S2Q: An integrated platform for single-cell segmentation and quantitative image analysis",
+      "ts": "2026-12-30T20:54:51.562641+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.28.777128v1": {
+      "title": "scPRIME: path-based regulatory inference and multi-entity embedding for single-cell chromatin accessibility",
+      "ts": "2026-12-30T20:54:51.562641+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.15.774348v1": {
+      "title": "Disentangling Disease Signal from Confounding in Adaptive Immune Receptor Repertoire Diagnostics",
+      "ts": "2026-12-30T20:54:51.562641+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.19.775411v1": {
+      "title": "Contextual protein modelling reveals the multiscale organisation of kinase substrate compatibility",
+      "ts": "2026-12-30T20:54:51.562641+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.18.775254v1": {
+      "title": "Spectre: A rapid copy number caller for long reads",
+      "ts": "2026-12-30T20:54:51.562641+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.27.776713v1": {
+      "title": "Single-base mapping of occupancy and cooperativity across plant transcription factor families using deaminase-based CAFE-seq",
+      "ts": "2026-12-30T20:54:51.562641+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.46729v1": {
+      "title": "GHOST: Gene-regulation and Homeostasis in Optimal Single-cell Transport",
+      "ts": "2026-12-30T20:54:51.562641+00:00",
       "status": "skipped"
     }
   }
