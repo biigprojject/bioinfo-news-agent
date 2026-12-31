@@ -1,6 +1,6 @@
 {
   "daily_date": "2026-12-31",
-  "daily_post_count": 5,
+  "daily_post_count": 10,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -4420,6 +4420,81 @@
     "https://arxiv.org/abs/2612.46729v1": {
       "title": "GHOST: Gene-regulation and Homeostasis in Optimal Single-cell Transport",
       "ts": "2026-12-30T20:54:51.562641+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.49156v1": {
+      "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+      "ts": "2026-12-31T13:26:19.368178+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.48313v1": {
+      "title": "CellCodex: An LLM-Based Virtual Cell for Genetic and Pharmacological Perturbations",
+      "ts": "2026-12-31T13:26:19.368178+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.19.775501v1": {
+      "title": "Pathway-grouped attention replaces pretraining scale in a single-cell atlas of endometriosis",
+      "ts": "2026-12-31T13:26:19.368178+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.29.777373v1": {
+      "title": "What Does a Spaceflight-Derived Machine Learning Model Detect in Human Muscle?",
+      "ts": "2026-12-31T13:26:19.368178+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.48764v1": {
+      "title": "Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments",
+      "ts": "2026-12-31T13:26:19.368178+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.30.777652v1": {
+      "title": "When Do Benchmark Rankings Survive Scrutiny? Identifiability, Leakage, and Estimand Sensitivity in Multi-Source siRNA Potency Prediction",
+      "ts": "2026-12-31T13:26:19.368178+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.30.777617v1": {
+      "title": "AlphaGenome-Predicted Molecular Sensitivity Characterizes Human Gene Architecture Beyond Sequence Composition and Evolutionary Conservation",
+      "ts": "2026-12-31T13:26:19.368178+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.29.777394v1": {
+      "title": "An energy-based model of transcript interactions reveals multiscale tissue architecture",
+      "ts": "2026-12-31T13:26:19.368178+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.19.775521v1": {
+      "title": "RustScenic accelerates atlas-scale SCENIC and shows how a scikit-learn update silently truncates GRNBoost2 training",
+      "ts": "2026-12-31T13:26:19.368178+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.21.775852v1": {
+      "title": "TDMDErnie: Motif-Aware RNA Language Modeling with Weak Supervision for Target-Directed miRNA Degradation Prediction",
+      "ts": "2026-12-31T13:26:19.368178+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.48971v1": {
+      "title": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
+      "ts": "2026-12-31T13:26:19.368178+00:00",
+      "status": "skipped"
+    },
+    "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026": {
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "ts": "2026-12-31T13:26:19.368178+00:00",
+      "status": "skipped"
+    },
+    "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation": {
+      "title": "STAT+: 3 key issues to watch at the FDA in 2027",
+      "ts": "2026-12-31T13:26:19.368178+00:00",
+      "status": "skipped"
+    },
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSDdyaUtpSHBKMEtfWnFzY2I1N1NFY2hGSTBPOWdxUWVnR2laMHprQWd0aTduMm1UYVEtZlRualM3ZThfQW9WVTNWaGhFNkZ6dEpqeWFpRzh1cnl6NFpGX2d0TlVUckxyaElXWEo3NE9GYVdwQ3RINGNMZGdiNEl3QTVXMks?oc=5": {
+      "title": "New free tool opens the ‘black box’ of AI protein modelling",
+      "ts": "2026-12-31T13:26:19.368178+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents": {
+      "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+      "ts": "2026-12-31T13:26:19.368178+00:00",
       "status": "skipped"
     }
   }
