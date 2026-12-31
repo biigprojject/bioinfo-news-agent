@@ -1,6 +1,6 @@
 {
-  "daily_date": "2026-12-31",
-  "daily_post_count": 10,
+  "daily_date": "2027-01-01",
+  "daily_post_count": 5,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -4495,6 +4495,61 @@
     "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents": {
       "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
       "ts": "2026-12-31T13:26:19.368178+00:00",
+      "status": "skipped"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261222011751.htm": {
+      "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+      "ts": "2026-12-31T21:00:56.322320+00:00",
+      "status": "sent"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261212075354.htm": {
+      "title": "Scientists solve a 40-year mystery behind the molecular machine that keeps deadly parasites alive",
+      "ts": "2026-12-31T21:00:56.322320+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.29.777457v1": {
+      "title": "Why AI-designed protein binders look so acidic",
+      "ts": "2026-12-31T21:00:56.322320+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.30.777464v1": {
+      "title": "An information-theoretic framework for epigenetic aging",
+      "ts": "2026-12-31T21:00:56.322320+00:00",
+      "status": "sent"
+    },
+    "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231": {
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "ts": "2026-12-31T21:00:56.322320+00:00",
+      "status": "sent"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.25.776728v1": {
+      "title": "GrapeLLM 1.0: A large language model for grapevine science and breeding",
+      "ts": "2026-12-31T21:00:56.322320+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.30.777537v1": {
+      "title": "Structure-informed protein language models for generalizable prediction of protein-protein binding affinity",
+      "ts": "2026-12-31T21:00:56.322320+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics": {
+      "title": "Seres caps 2026 with search for a new home for live biotherapeutics",
+      "ts": "2026-12-31T21:00:56.322320+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.30.777594v1": {
+      "title": "Skope: streaming containment estimation using syncmers",
+      "ts": "2026-12-31T21:00:56.322320+00:00",
+      "status": "skipped"
+    },
+    "https://www.biorxiv.org/content/10.64898/2026.12.30.777473v1": {
+      "title": "Detection of germline and somatic variants from brain tissue using ONT long-read sequencing data",
+      "ts": "2026-12-31T21:00:56.322320+00:00",
+      "status": "skipped"
+    },
+    "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3": {
+      "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+      "ts": "2026-12-31T21:00:56.322320+00:00",
       "status": "skipped"
     }
   }
