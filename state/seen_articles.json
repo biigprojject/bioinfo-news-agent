@@ -1,6 +1,6 @@
 {
   "daily_date": "2027-01-01",
-  "daily_post_count": 5,
+  "daily_post_count": 10,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -4550,6 +4550,81 @@
     "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3": {
       "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
       "ts": "2026-12-31T21:00:56.322320+00:00",
+      "status": "skipped"
+    },
+    "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway": {
+      "title": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
+      "ts": "2027-01-01T13:54:19.612242+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.49822v1": {
+      "title": "Deep generative modeling of protein-ligand induced fit with Riemannian diffusion bridges",
+      "ts": "2027-01-01T13:54:19.612242+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.50374v1": {
+      "title": "A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit",
+      "ts": "2027-01-01T13:54:19.612242+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.49864v1": {
+      "title": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+      "ts": "2027-01-01T13:54:19.612242+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.51184v1": {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "ts": "2027-01-01T13:54:19.612242+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.50359v1": {
+      "title": "A Structure-Aware Pre-trained Language Model Can Improve RNA Secondary Structure Prediction",
+      "ts": "2027-01-01T13:54:19.612242+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.49772v1": {
+      "title": "Toward knowledge-informed dynamics inference: Incorporating lineage knowledge into single-cell dynamics modeling via coupled optimal transport",
+      "ts": "2027-01-01T13:54:19.612242+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.51061v1": {
+      "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+      "ts": "2027-01-01T13:54:19.612242+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.51130v1": {
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "ts": "2027-01-01T13:54:19.612242+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.51084v1": {
+      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "ts": "2027-01-01T13:54:19.612242+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.51000v1": {
+      "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+      "ts": "2027-01-01T13:54:19.612242+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.51103v1": {
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "ts": "2027-01-01T13:54:19.612242+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.51072v1": {
+      "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+      "ts": "2027-01-01T13:54:19.612242+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.51058v1": {
+      "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+      "ts": "2027-01-01T13:54:19.612242+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.51004v1": {
+      "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+      "ts": "2027-01-01T13:54:19.612242+00:00",
       "status": "skipped"
     }
   }
