@@ -1,6 +1,6 @@
 {
-  "daily_date": "2027-01-01",
-  "daily_post_count": 10,
+  "daily_date": "2027-01-02",
+  "daily_post_count": 5,
   "seen": {
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5": {
       "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
@@ -4625,6 +4625,81 @@
     "https://arxiv.org/abs/2612.51004v1": {
       "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
       "ts": "2027-01-01T13:54:19.612242+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html": {
+      "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+      "ts": "2027-01-01T21:26:18.807832+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.51114v1": {
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "ts": "2027-01-01T21:26:18.807832+00:00",
+      "status": "sent"
+    },
+    "https://arxiv.org/abs/2612.50854v1": {
+      "title": "How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans",
+      "ts": "2027-01-01T21:26:18.807832+00:00",
+      "status": "sent"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014988": {
+      "title": "CancerText: A hypergraph enhanced framework for cancer subtyping prediction via semantic representation learning",
+      "ts": "2027-01-01T21:26:18.807832+00:00",
+      "status": "sent"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015043": {
+      "title": "Heritability-informed multi-atlas mapping prioritizes a candidate synovial fibroblast state in knee osteoarthritis",
+      "ts": "2027-01-01T21:26:18.807832+00:00",
+      "status": "sent"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015042": {
+      "title": "circIRESMap: Distance-aware contextual modeling for nucleotide-resolution localization of internal ribosome entry sites in circular RNAs",
+      "ts": "2027-01-01T21:26:18.807832+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015035": {
+      "title": "Low-rank homeostatic plasticity promotes stable activity in recurrent neural networks",
+      "ts": "2027-01-01T21:26:18.807832+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015048": {
+      "title": "Inferring a novel insecticide resistance metric and exposure variability in mosquito bioassays across Africa",
+      "ts": "2027-01-01T21:26:18.807832+00:00",
+      "status": "skipped"
+    },
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015037": {
+      "title": "Metabolites form a globally connected chemical network across protein families",
+      "ts": "2027-01-01T21:26:18.807832+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.50318v1": {
+      "title": "Transposons-endowed chromosome-naive initiation networks delineate transcriptomic identity signatures of development, aging, and aging-associated disorders across 21 human brain regions",
+      "ts": "2027-01-01T21:26:18.807832+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html": {
+      "title": "New imaging technology spots genes that shape soybean roots",
+      "ts": "2027-01-01T21:26:18.807832+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.51117v1": {
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "ts": "2027-01-01T21:26:18.807832+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.51042v1": {
+      "title": "Peacodec: Automatic Compressor Discovery with AI",
+      "ts": "2027-01-01T21:26:18.807832+00:00",
+      "status": "skipped"
+    },
+    "https://arxiv.org/abs/2612.51122v1": {
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "ts": "2027-01-01T21:26:18.807832+00:00",
+      "status": "skipped"
+    },
+    "https://phys.org/news/2026-12-efficient-biofactories.html": {
+      "title": "Turning plants into efficient biofactories",
+      "ts": "2027-01-01T21:26:18.807832+00:00",
       "status": "skipped"
     }
   }
